@@ -1,0 +1,818 @@
+# Translation of Plugins - Code Snippets - Stable (latest release) in Dutch (Belgium)
+# This file is distributed under the same license as the Plugins - Code Snippets - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-08-24 11:28:20+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: nl_BE\n"
+"Project-Id-Version: Plugins - Code Snippets - Stable (latest release)\n"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:61
+msgid "Columns"
+msgstr "Kolommen"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:172
+msgid "Table Options"
+msgstr "Tabel-opties"
+
+#: php/Admin/Menus/Settings_Menu.php:102
+msgid "Refreshing…"
+msgstr "Bezig met vernieuwen..."
+
+#: php/Integration/Admin_Bar.php:234
+msgctxt "snippets"
+msgid "All Snippets"
+msgstr "Alle snippets"
+
+#: php/Integration/Admin_Bar.php:235
+msgctxt "snippets"
+msgid "Active Snippets"
+msgstr "Actieve snippets"
+
+#: php/Integration/Admin_Bar.php:507
+msgid "Page"
+msgstr "Pagina"
+
+#: php/Integration/Admin_Bar.php:512
+msgid "Next"
+msgstr "Volgende"
+
+#: php/Integration/Promotions/Notices/WP_Headers_And_Footers.php:18
+msgid "Insert Headers and Footers"
+msgstr "Insert Headers and Footers"
+
+#: php/REST_API/Snippets/Snippets_REST_Controller.php:87
+msgid "Sort direction."
+msgstr "Sorteerrichting."
+
+#: php/REST_API/Snippets/Snippets_REST_Controller.php:80
+msgid "Sort collection by object attribute."
+msgstr "Sorteer collectie per object attribuut."
+
+#: php/REST_API/Import/File_Import_REST_Controller.php:98
+msgid "Cookie check failed"
+msgstr "Cookie controle is mislukt"
+
+#: php/REST_API/Import/File_Import_REST_Controller.php:108
+msgid "No files were uploaded."
+msgstr "Er zijn geen bestanden geüpload."
+
+#: php/REST_API/Import/File_Import_REST_Controller.php:476
+msgid "No file was uploaded."
+msgstr "Geen bestand geüpload."
+
+#: php/REST_API/Import/File_Import_REST_Controller.php:477
+msgid "Missing a temporary folder."
+msgstr "Een tijdelijke map ontbreekt."
+
+#: php/REST_API/Import/File_Import_REST_Controller.php:478
+msgid "Failed to write file to disk."
+msgstr "Kon bestand niet opslaan."
+
+#: php/REST_API/Import/File_Import_REST_Controller.php:479
+msgid "A PHP extension stopped the file upload."
+msgstr "Een PHP extensie heeft het uploaden van bestanden gestopt."
+
+#: php/REST_API/Import/File_Import_REST_Controller.php:482
+msgid "Unknown upload error."
+msgstr "Onbekende uploadfout."
+
+#: php/Settings/Version_Switch.php:376
+msgid "Current Version:"
+msgstr "Huidige versie:"
+
+#: php/Admin/Menus/Settings_Menu.php:100
+msgid "An error occurred."
+msgstr "Er is een fout opgetreden."
+
+#: php/Settings/Settings_Fields.php:145
+msgid "Version Change"
+msgstr "Versie aanpassing"
+
+#: php/Settings/settings.php:116
+msgid "Version"
+msgstr "Versie"
+
+#: php/Settings/Settings_Fields.php:272
+msgctxt "unit"
+msgid "px"
+msgstr "px"
+
+#: php/Utils/i18n.php:13
+msgid "Ok"
+msgstr "Ok"
+
+#: php/Settings/Version_Switch.php:491 dist/manage.js:2
+msgid "Warning:"
+msgstr "Waarschuwing:"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:62 dist/edit.js:2
+#: dist/manage.js:2
+msgid "Active"
+msgstr "Actief"
+
+#: php/Model/Snippet.php:413
+msgid "Head scripts"
+msgstr "Head scripts"
+
+#: php/Model/Snippet.php:415
+msgid "Footer scripts"
+msgstr "Footer scripts"
+
+#: php/Admin/Menus/Welcome_Menu.php:33
+msgctxt "menu label"
+msgid "What's New"
+msgstr "Wat is er nieuw"
+
+#: php/Admin/Menus/Manage/Manage_Menu.php:93
+msgctxt "top-level menu label"
+msgid "Go Pro"
+msgstr "Ga voor Pro"
+
+#: php/Admin/Bootstrap_Admin.php:194
+msgid "Community"
+msgstr "Community"
+
+#: php/Settings/settings.php:110
+msgid "Debug"
+msgstr "Debug"
+
+#: php/Settings/Editor_Preview.php:27 php/Settings/Settings_Fields.php:318
+msgid "Default"
+msgstr "Standaard"
+
+#: php/Settings/Settings_Fields.php:188
+msgctxt "unit"
+msgid "rows"
+msgstr "rijen"
+
+#: php/Settings/Settings_Fields.php:257 php/Settings/Settings_Fields.php:265
+msgctxt "unit"
+msgid "spaces"
+msgstr "ruimtes"
+
+#: php/Settings/Settings_Fields.php:319
+msgid "Vim"
+msgstr "Vim"
+
+#: php/Utils/i18n.php:10
+msgid "Success"
+msgstr "Gelukt"
+
+#: php/Utils/i18n.php:11
+msgid "Notice"
+msgstr "Melding"
+
+#: php/Utils/i18n.php:12
+msgid "Thanks"
+msgstr "Bedankt"
+
+#: php/Utils/i18n.php:34
+msgid "Processing Options"
+msgstr "Verwerkingsopties"
+
+#: php/Utils/i18n.php:35
+msgid "Alignment"
+msgstr "Uitlijning"
+
+#: php/Utils/i18n.php:36
+msgid "Left"
+msgstr "Links"
+
+#: php/Utils/i18n.php:38
+msgid "Right"
+msgstr "Rechts"
+
+#: php/Utils/i18n.php:39
+msgid "Justified"
+msgstr "Uitgelijnd"
+
+#: php/Utils/i18n.php:40
+msgid "Text Color"
+msgstr "Tekst kleur"
+
+#: php/Utils/i18n.php:50
+msgid "Word Wrap"
+msgstr "Woordomloop"
+
+#: php/Utils/i18n.php:51
+msgid "On"
+msgstr "Aan"
+
+#: php/Utils/i18n.php:52
+msgid "Off"
+msgstr "Af"
+
+#: php/Utils/i18n.php:53
+msgid "Height"
+msgstr "Hoogte"
+
+#: php/Settings/Settings_Fields.php:270 php/Utils/i18n.php:54
+msgid "Font Size"
+msgstr "Lettertypegrootte"
+
+#: php/Flat_Files/Snippet_Files.php:606
+msgid "Learn more."
+msgstr "Leer meer."
+
+#: php/Integration/Promotions/Notices/Promotion_Base.php:277
+#: php/Integration/Promotions/Other/Elementor_Editor.php:76 dist/edit.js:2
+msgid "Learn more"
+msgstr "Meer informatie"
+
+#: php/Admin/Bootstrap_Admin.php:141
+msgid "Change plugin settings"
+msgstr "Wijzig plugin instellingen"
+
+#: php/Admin/Bootstrap_Admin.php:187
+msgid "Find out how to get support with Code Snippets"
+msgstr "Ervaar hoe je ondersteuning krijgt met Code Snippets"
+
+#: php/Admin/Bootstrap_Admin.php:158 dist/edit.js:2
+msgid "Upgrade to Code Snippets Pro"
+msgstr "Upgrade naar Code Snippets Pro"
+
+#: php/Admin/Bootstrap_Admin.php:159 php/Admin/Menus/Manage/Manage_Menu.php:99
+#: dist/edit.js:2 dist/import.js:2 dist/manage.js:2 dist/settings.js:2
+#: dist/welcome.js:2
+msgid "Upgrade to Pro"
+msgstr "Upgraden naar Pro"
+
+#. translators: %s: formatted last modified date
+#: php/Admin/Bootstrap_Admin.php:228
+msgid "Last modified %s"
+msgstr "Laatst gewijzigd %s"
+
+#: php/Admin/Bootstrap_Admin.php:245
+msgid "Active Snippets"
+msgstr "Actieve snippets"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:64 dist/import.js:2
+#: dist/manage.js:2
+msgid "Type"
+msgstr "Type"
+
+#: php/Model/Snippet.php:401 dist/admin-bar.js:2 dist/edit.js:2
+#: dist/manage.js:2
+msgid "Content"
+msgstr "Inhoud"
+
+#: php/Model/Snippet.php:393
+msgid "Global function"
+msgstr "Globale functie"
+
+#: php/Model/Snippet.php:397
+msgid "Front-end function"
+msgstr "Front-end functie"
+
+#: php/Model/Snippet.php:407
+msgid "Footer content"
+msgstr "Footer inhoud"
+
+#: php/Model/Snippet.php:409
+msgid "Admin styles"
+msgstr "Beheerder stijlen"
+
+#: php/Model/Snippet.php:411
+msgid "Front-end styles"
+msgstr "Front-end stijlen"
+
+#: php/Model/Snippet.php:403
+msgid "Head content"
+msgstr "Head inhoud"
+
+#: php/Settings/Settings_Fields.php:197
+msgid "Name (A-Z)"
+msgstr "Naam (A-Z)"
+
+#: php/Settings/Settings_Fields.php:198
+msgid "Name (Z-A)"
+msgstr "Naam (Z-A)"
+
+#: php/Settings/Settings_Fields.php:200
+msgid "Modified (oldest first)"
+msgstr "Gewijzigd (oudste eerst)"
+
+#: php/Settings/Settings_Fields.php:199
+msgid "Modified (latest first)"
+msgstr "Gewijzigd (laatste eerst)"
+
+#: php/Integration/Classic_Editor/mce-strings.php:25
+msgid "Snippet"
+msgstr "Snippet"
+
+#: php/Model/Snippet.php:399
+msgid "Single-use function"
+msgstr "Functie voor eenmalig gebruik"
+
+#: php/Admin/Contextual_Help.php:145
+msgid "If something goes wrong with a snippet, and you can't use WordPress, you can cause all snippets to stop executing by turning on <strong>safe mode</strong>."
+msgstr "Als er iets mis gaat met een snippet, en je kunt WordPress niet gebruiken, dan kan je ervoor zorgen dat alle snippets stoppen met uitvoeren door de <strong>veilige modus</strong> in te schakelen."
+
+#: php/Core/Upgrader.php:229
+msgid "This is a sample snippet. Feel free to use it, edit it, or remove it."
+msgstr "Dit is een voorbeeld snippet. Voel je vrij om het te gebruiken, te bewerken, of te verwijderen."
+
+#: php/Core/Upgrader.php:233
+msgid "Make upload filenames lowercase"
+msgstr "Maak van upload bestandsnamen kleine letters"
+
+#: php/Core/Upgrader.php:235
+msgid "Makes sure that image and file uploads have lowercase filenames."
+msgstr "Zorgt ervoor dat bestandsnamen bij het uploaden van afbeeldingen en bestanden kleine letters hebben."
+
+#: php/Core/Upgrader.php:239
+msgid "Disable admin bar"
+msgstr "Uitschakelen beheerdersbalk"
+
+#: php/Core/Upgrader.php:241
+msgid "Turns off the WordPress admin bar for everyone except administrators."
+msgstr "Schakelt de WordPress beheer balk uit voor iedereen behalve beheerders."
+
+#: php/Core/Upgrader.php:254
+msgid "Shortcode for inserting the current year into a post or page.."
+msgstr "Shortcode voor het invoegen van het huidige jaar in een bericht of pagina..."
+
+#. translators: %d: snippet ID.
+#: php/Integration/Shortcodes.php:92
+msgid "Could not load snippet with an invalid ID: %d."
+msgstr "Kon snippet met een ongeldige ID niet laden: %d."
+
+#: php/Integration/Classic_Editor/mce-strings.php:23
+msgid "Content Snippet"
+msgstr "Inhoud snippet"
+
+#: php/Integration/Classic_Editor/mce-strings.php:24
+msgid "Insert Content Snippet"
+msgstr "Inhoud snippet invoegen"
+
+#: php/Integration/Classic_Editor/mce-strings.php:30
+msgid "Snippet Source Code"
+msgstr "Knipsel source code"
+
+#: php/Integration/Classic_Editor/mce-strings.php:31
+msgid "Insert Snippet Source"
+msgstr "Snippet source invoegen"
+
+#: php/Settings/Settings_Fields.php:192
+msgid "Snippets List Order"
+msgstr "Snippets lijst volgorde"
+
+#: php/Settings/Settings_Fields.php:309
+msgid "Highlight the line that is currently being edited."
+msgstr "Markeer de regel die momenteel wordt bewerkt."
+
+#: php/Settings/Settings_Fields.php:308
+msgid "Highlight Active Line"
+msgstr "Actieve lijn markeren"
+
+#: php/Integration/Classic_Editor/mce-strings.php:32
+msgid "Show line numbers"
+msgstr "Toon regelnummers"
+
+#: php/Integration/Classic_Editor/mce-strings.php:28
+msgid "Enable shortcodes"
+msgstr "Shortcodes inschakelen"
+
+#: php/Integration/Classic_Editor/mce-strings.php:27
+msgid "Apply formatting"
+msgstr "Opmaak toepassen"
+
+#: php/Core/Upgrader.php:248
+msgid "Allows smiley conversion in obscure places."
+msgstr "Maakt smiley conversie mogelijk op onduidelijke plaatsen."
+
+#. translators: %s: Update PHP URL.
+#: php/Core/deactivation-notice.php:44
+msgid "Please <a href=\"%s\">upgrade your server to the latest version of PHP</a> to continue using Code Snippets."
+msgstr "<a href=\"%s\">Upgrade je server naar de laatste versie van PHP</a> om Code Snippets te kunnen blijven gebruiken."
+
+#: php/Core/Upgrader.php:252
+msgid "Current year"
+msgstr "Huidig jaar"
+
+#: php/Settings/Settings_Fields.php:194
+msgid "Default way to order snippets on the All Snippets admin menu."
+msgstr "Standaard manier om snippets te ordenen in het Alle snippets beheerder menu."
+
+#: php/Core/Upgrader.php:246
+msgid "Allow smilies"
+msgstr "Smilies toestaan"
+
+#: php/Integration/Classic_Editor/mce-strings.php:26
+msgid "Run PHP code"
+msgstr "PHP code uitvoeren"
+
+#: php/Model/Snippet.php:395
+msgid "Admin function"
+msgstr "Beheerder functie"
+
+#. translators: %s: required PHP version number.
+#: php/Core/deactivation-notice.php:36
+msgid "Code Snippets requires PHP %s or later."
+msgstr "Code Snippets vereist PHP %s of hoger."
+
+#. translators: 1: snippet name, 2: snippet edit link
+#: php/Integration/Shortcodes.php:280
+msgid "%1$s is currently inactive. You can <a href=\"%2$s\">edit this snippet</a> to activate it and make it visible. This message will not appear in the published post."
+msgstr "%1$s is momenteel inactief. Je kan <a href=\"%2$s\">dit snippet bewerken</a> om het te activeren en zichtbaar te maken. Dit bericht zal niet verschijnen in de gepubliceerde bericht."
+
+#: php/Core/deactivation-notice.php:56
+msgid "Another version of Code Snippets appears to be installed. Deactivating this version."
+msgstr "Een andere versie van Code Snippets lijkt geïnstalleerd te zijn. Deactiveer deze versie."
+
+#: php/Admin/Contextual_Help.php:126
+msgid "Snippets are similar to plugins - they both extend and expand the functionality of WordPress. Snippets are more light-weight, just a few lines of code, and do not put as much load on your server. "
+msgstr "Snippets zijn vergelijkbaar met plugins - ze breiden beide de functionaliteit van WordPress uit. Snippets zijn lichter van gewicht, slechts een paar regels code, en belasten je server niet zo zwaar. "
+
+#: php/Admin/Contextual_Help.php:161
+msgid "Here you can add a new snippet, or edit an existing one."
+msgstr "Hier kun je een nieuwe snippet toevoegen of een bestaande snippet bewerken."
+
+#: php/Admin/Contextual_Help.php:187
+msgid "Here you can load snippets from a code snippets export file into the database alongside existing snippets."
+msgstr "Hier kan je snippets uit een exportbestand van code snippets in de database laden naast bestaande snippets."
+
+#: php/Admin/Contextual_Help.php:137
+msgid "Here you can manage your existing snippets and perform tasks on them such as activating, deactivating, deleting and exporting."
+msgstr "Hier kan je je bestaande snippets beheren en er taken op uitvoeren zoals activeren, deactiveren, verwijderen en exporteren."
+
+#: php/Admin/Menus/Edit_Menu.php:48
+msgctxt "menu label"
+msgid "Edit Snippet"
+msgstr "Snippet bewerken"
+
+#. Author of the plugin
+#: code-snippets.php
+msgid "Code Snippets Pro"
+msgstr "Code Snippets Pro"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: code-snippets.php
+msgid "https://codesnippets.pro"
+msgstr "https://codesnippets.pro"
+
+#. translators: %s: Human-readable time difference.
+#: php/Model/Snippet.php:537
+msgid "%s ago"
+msgstr "%s geleden"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:67 dist/manage.js:2
+msgid "Modified"
+msgstr "Gewijzigd"
+
+#: php/Utils/Validator.php:243 php/Utils/Validator.php:306
+msgid "Parse error: syntax error, unexpected end of snippet."
+msgstr "Parse fout: syntaxisfout, onverwacht einde van snippet."
+
+#. translators: %s: PHP function name
+#: php/Utils/Validator.php:256
+msgid "Cannot redeclare function %s."
+msgstr "Kan functie %s niet opnieuw declareren."
+
+#. translators: %s: PHP class name
+#: php/Utils/Validator.php:260
+msgid "Cannot redeclare class %s."
+msgstr "Kan klasse %s niet opnieuw declareren."
+
+#. translators: %s: PHP interface name
+#: php/Utils/Validator.php:264
+msgid "Cannot redeclare interface %s."
+msgstr "Kan interface %s niet opnieuw declareren."
+
+#. translators: %s: PHP identifier name
+#: php/Utils/Validator.php:268
+msgid "Cannot redeclare %s."
+msgstr "Kan %s niet opnieuw declareren."
+
+#: php/Model/Snippet.php:539
+msgid "Y/m/d"
+msgstr "j F Y"
+
+#. translators: 1: date format, 2: time format.
+#: php/Model/Snippet.php:547
+msgctxt "date and time format"
+msgid "%1$s at %2$s"
+msgstr "%1$s om %2$s"
+
+#: php/Admin/Menus/Settings_Menu.php:212 php/Integration/Admin_Bar.php:291
+#: dist/edit.js:2 dist/import.js:2 dist/manage.js:2 dist/settings.js:2
+#: dist/welcome.js:2
+msgctxt "snippets"
+msgid "Import"
+msgstr "Importeren"
+
+#: php/Admin/Menus/Settings_Menu.php:210 php/Integration/Admin_Bar.php:227
+msgctxt "snippets"
+msgid "Manage"
+msgstr "Beheren"
+
+#: php/Admin/Menus/Manage/Manage_Menu.php:173
+msgctxt "tools submenu label"
+msgid "Snippets"
+msgstr "Snippets"
+
+#: php/Integration/Admin_Bar.php:300
+msgctxt "snippets"
+msgid "Settings"
+msgstr "instellingen"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:68
+#: php/Settings/Settings_Fields.php:196 dist/edit.js:2 dist/manage.js:2
+msgid "Priority"
+msgstr "Prioriteit"
+
+#: php/Settings/Settings_Fields.php:222
+msgid "When the plugin is deleted from the Plugins menu, also delete all snippets and plugin settings."
+msgstr "Als de plugin verwijderd wordt uit het plugin menu, verwijder dan ook alle snippets en plugin instellingen."
+
+#: php/Settings/Settings_Fields.php:220
+msgid "Complete Uninstall"
+msgstr "Volledige deinstallatie"
+
+#: php/Settings/settings.php:288
+msgid "All settings have been reset to their defaults."
+msgstr "Alle instellingen zijn teruggezet naar hun standaardwaarden."
+
+#: php/Admin/Bootstrap_Admin.php:92
+msgid "Snippets &raquo; Settings"
+msgstr "Snippets &raquo; Instellingen"
+
+#: php/Admin/Menus/Settings_Menu.php:245
+msgid "Reset to Default"
+msgstr "Herstel naar standaard"
+
+#: php/Admin/Bootstrap_Admin.php:308
+msgid "<strong>Have feedback on Code Snippets?</strong> Please take the time to answer a short survey on how you use this plugin and what you'd like to see changed or added in the future."
+msgstr "<strong>Heb je feedback over Code Snippets?</strong> Neem de tijd om een ​​korte enquête in te vullen over hoe je deze plugin gebruikt en wat je in de toekomst gewijzigd of toegevoegd zou willen zien."
+
+#: php/Settings/Settings_Fields.php:256
+msgid "The width of a tab character."
+msgstr "De breedte van een tab karakter."
+
+#: php/Settings/Settings_Fields.php:302
+msgid "Highlight Selection Matches"
+msgstr "Markeer selectie overeenkomsten"
+
+#: php/Settings/Settings_Fields.php:262
+msgid "Indent Unit"
+msgstr "Inspring eenheid"
+
+#: php/Settings/Settings_Fields.php:296
+msgid "Auto Close Brackets"
+msgstr "Haakjes automatisch sluiten"
+
+#. translators: %s: URL to Manage Snippets admin menu
+#: php/Admin/Contextual_Help.php:202
+msgid "You can save your snippets to a code snippets export file using the <a href=\"%s\">Manage Snippets</a> page."
+msgstr "Je kan je snippets opslaan in een Code Snippets (.xml) export bestand door van de <a href=\"%s\">Beheer Snippets</a> pagina gebruik te maken."
+
+#: php/Settings/Settings_Fields.php:171
+msgid "Activate by Default"
+msgstr "Als standaard activeren"
+
+#: php/Settings/Settings_Fields.php:248
+msgid "Indent With Tabs"
+msgstr "Inspringing met tabs"
+
+#: php/Admin/Menus/Settings_Menu.php:35 php/Admin/Menus/Settings_Menu.php:204
+msgid "Snippets Settings"
+msgstr "Snippets instellingen"
+
+#: php/Settings/Settings_Fields.php:173
+msgid "Make the 'Save and Activate' button the default action when saving a snippet."
+msgstr "Maak de 'Opslaan en activeer' knop de standaard actie wanneer een snippet opgeslagen wordt."
+
+#: php/Settings/Settings_Fields.php:290
+msgid "Line Numbers"
+msgstr "Lijn nummers"
+
+#: php/Admin/Bootstrap_Admin.php:307
+msgid "Take the survey now"
+msgstr "Vul nu de enquête in"
+
+#: php/Admin/Contextual_Help.php:169
+msgid "Adding Snippets"
+msgstr "Snippets aan het toevoegen"
+
+#: php/Admin/Contextual_Help.php:192
+msgid "Importing"
+msgstr "Aan het importeren"
+
+#: php/Admin/Contextual_Help.php:200
+msgid "Exporting"
+msgstr "Aan het exporteren"
+
+#: php/Settings/Settings_Fields.php:254
+msgid "Tab Size"
+msgstr "Tabgrootte"
+
+#: php/Settings/Settings_Fields.php:278
+msgid "Wrap Lines"
+msgstr "Lijnen omsluiten"
+
+#: php/Admin/Contextual_Help.php:72
+msgid "Support Forum"
+msgstr "Ondersteuningsforum"
+
+#: php/Admin/Contextual_Help.php:193
+msgid "You can load your snippets from a code snippets export file using this page."
+msgstr "Via deze pagina kun je je snippets laden uit een exportbestand voor code snippets."
+
+#: php/Settings/settings.php:109
+msgid "Code Editor"
+msgstr "Code editor"
+
+#: php/Admin/Menus/Settings_Menu.php:211 php/Integration/Admin_Bar.php:253
+#: dist/edit.js:2
+msgctxt "snippet"
+msgid "Add New"
+msgstr "Nieuwe toevoegen"
+
+#: php/Admin/Menus/Import_Menu.php:53
+msgid "Import snippets from a code snippets export file"
+msgstr "Snippets importeren uit een exportbestand voor code snippets"
+
+#: php/Admin/Bootstrap_Admin.php:329
+msgid "Dismiss"
+msgstr "Negeren"
+
+#: php/Admin/Menus/Edit_Menu.php:68
+msgctxt "menu label"
+msgid "Add New"
+msgstr "Nieuwe toevoegen"
+
+#: php/Admin/Bootstrap_Admin.php:147
+msgid "Manage your existing snippets"
+msgstr "Beheer je bestaande snippets"
+
+#: php/Admin/Menus/Manage/Manage_Menu.php:38
+msgctxt "menu label"
+msgid "All Snippets"
+msgstr "Alle snippets"
+
+#: php/Admin/Contextual_Help.php:171
+msgid "You need to fill out the name and code fields for your snippet to be added. While the description field will add more information about how your snippet works, what is does and where you found it, it is completely optional."
+msgstr "Je moet de naam- en codevelden invullen om je snippet toe te voegen. Hoewel het beschrijvingsveld meer informatie zal toevoegen over hoe je snippet werkt, wat het doet en waar je het hebt gevonden, is het volledig optioneel."
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:43
+msgid "Snippets per page"
+msgstr "Snippets per pagina"
+
+#: php/Admin/Menus/Edit_Menu.php:49 dist/edit.js:2
+msgid "Edit Snippet"
+msgstr "Snippet bewerken"
+
+#: php/Admin/Menus/Import_Menu.php:24
+msgctxt "menu label"
+msgid "Import"
+msgstr "Importeren"
+
+#. Plugin Name of the plugin
+#: code-snippets.php php/Admin/Menus/Import_Menu.php:52 dist/edit.js:2
+#: dist/import.js:2 dist/manage.js:2 dist/settings.js:2 dist/welcome.js:2
+msgid "Code Snippets"
+msgstr "Code Snippets"
+
+#: php/Admin/Bootstrap_Admin.php:91 php/Admin/Bootstrap_Admin.php:114
+#: php/Admin/Bootstrap_Admin.php:148 php/Admin/Menus/Manage/Manage_Menu.php:39
+#: php/Admin/Menus/Manage/Manage_Menu.php:60
+#: php/Admin/Menus/Manage/Manage_Menu.php:172 php/Integration/Admin_Bar.php:141
+#: dist/edit.js:2 dist/import.js:2 dist/manage.js:2 dist/settings.js:2
+#: dist/welcome.js:2
+msgid "Snippets"
+msgstr "Snippets"
+
+#: php/Admin/Menus/Settings_Menu.php:34
+msgctxt "menu label"
+msgid "Settings"
+msgstr "Instellingen"
+
+#: php/Admin/Contextual_Help.php:135 php/Admin/Contextual_Help.php:158
+#: php/Admin/Contextual_Help.php:185
+msgid "Overview"
+msgstr "Overzicht"
+
+#: php/Admin/Contextual_Help.php:142 php/Integration/Admin_Bar.php:194
+msgid "Safe Mode"
+msgstr "Veilige modus"
+
+#: php/Admin/Contextual_Help.php:82
+msgid "For more information:"
+msgstr "Voor meer informatie:"
+
+#: php/Settings/settings.php:166
+msgid "Editor Preview"
+msgstr "Editor voorbeeld"
+
+#: php/Admin/Menus/Import_Menu.php:25
+msgid "Import Snippets"
+msgstr "Importeer snippets"
+
+#: php/Admin/Menus/Manage/Manage_Menu.php:61
+msgctxt "top-level menu label"
+msgid "Snippets"
+msgstr "Snippets"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:65 dist/edit.js:2
+#: dist/import.js:2 dist/manage.js:2
+msgid "Description"
+msgstr "Beschrijving"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:66 dist/import.js:2
+#: dist/manage.js:2
+msgid "Tags"
+msgstr "Tags"
+
+#: php/Admin/Bootstrap_Admin.php:142 dist/edit.js:2 dist/import.js:2
+#: dist/manage.js:2 dist/settings.js:2 dist/welcome.js:2
+msgid "Settings"
+msgstr "Instellingen"
+
+#: php/Admin/Contextual_Help.php:71
+msgid "FAQ"
+msgstr "FAQ"
+
+#: php/Admin/Menus/Manage/Manage_Menu_Screen_Options.php:63 dist/import.js:2
+#: dist/manage.js:2
+msgid "Name"
+msgstr "Naam"
+
+#: php/Settings/Settings_Fields.php:326
+msgid "Theme"
+msgstr "Thema"
+
+#: php/Settings/Settings_Fields.php:298
+msgid "Auto-close brackets and quotes when typed."
+msgstr "Sluit haakjes en aanhalingstekens automatisch wanneer ze worden getypt."
+
+#: php/Settings/settings.php:108
+msgid "General"
+msgstr "Algemeen"
+
+#: php/Admin/Menus/Settings_Menu.php:331 php/Settings/settings.php:376
+msgid "Settings saved."
+msgstr "Instellingen opgeslagen."
+
+#: php/Admin/Menus/Admin_Menu.php:159
+msgid "You are not authorized to access this page."
+msgstr "Je bent niet geautoriseerd om deze pagina te openen."
+
+#. translators: %s: URL to Snippets admin menu
+#: php/Admin/Contextual_Help.php:195
+msgid "Imported snippets will be added to the database along with your existing snippets. Regardless of whether the snippets were active on the previous site, imported snippets are always inactive until activated using the <a href=\"%s\">Manage Snippets</a> page."
+msgstr "Geïmporteerde snippets worden samen met je bestaande snippets aan de database toegevoegd. Ongeacht of de snippets actief waren op de vorige website, geïmporteerde snippets zijn altijd inactief totdat ze worden geactiveerd via de pagina <a href=\"%s\">Snippets beheren</a>."
+
+#: php/Admin/Contextual_Help.php:73
+msgid "Plugin Website"
+msgstr "Plugin website"
+
+#: php/Admin/Contextual_Help.php:144
+msgid "Be sure to check your snippets for errors before you activate them, as a faulty snippet could bring your whole blog down. If your site starts doing strange things, deactivate all your snippets and activate them one at a time."
+msgstr "Zorg ervoor dat je je snippets controleert op fouten voordat je ze activeert, aangezien een defect snippet je hele blog kan neerhalen. Als je website vreemde dingen gaat doen, deactiveer je al je snippets en activeer je ze één voor één."
+
+#. Description of the plugin
+#: code-snippets.php
+msgid "An easy, clean, and simple way to run code snippets on your site. No need to edit your theme's functions.php file again!"
+msgstr "Een gemakkelijke, schone en eenvoudige manier om code snippets uit te voeren op je website. Je hoeft niet opnieuw het functions.php bestand van je thema te bewerken!"
+
+#: php/Settings/Settings_Fields.php:303
+msgid "Highlight all instances of a currently selected word."
+msgstr "Markeer alle exemplaren van het momenteel geselecteerde woord."
+
+#: php/Admin/Contextual_Help.php:172
+msgid "Please be sure to check that your snippet is valid PHP code and will not produce errors before adding it through this page. While doing so will not become active straight away, it will help to minimize the chance of a faulty snippet becoming active on your site."
+msgstr "Zorg ervoor dat je controleert of je snippet geldige PHP-code is en geen fouten veroorzaakt voordat je het via deze pagina toevoegt. Hoewel dit niet meteen actief wordt, helpt het de kans te verkleinen dat een defect snippet op je website actief wordt."
+
+#: php/Settings/Settings_Fields.php:181
+msgid "Enable Snippet Descriptions"
+msgstr "Inschakelen snippet beschrijvingen"
+
+#: php/Settings/Settings_Fields.php:176
+msgid "Enable Snippet Tags"
+msgstr "Inschakelen snippet tags"
+
+#: php/Settings/Settings_Fields.php:292
+msgid "Show line numbers to the left of the editor."
+msgstr "Regelnummers tonen aan de linkerkant van de editor."
+
+#: php/Settings/Settings_Fields.php:183
+msgid "Show snippet descriptions on admin pages."
+msgstr "De snippet beschrijving tonen op de beheerder pagina's."
+
+#: php/Settings/Settings_Fields.php:178
+msgid "Show snippet tags on admin pages."
+msgstr "Snippet tags tonen op beheerder pagina's."
+
+#: php/Settings/Settings_Fields.php:250
+msgid "Use hard tabs instead of spaces for indentation."
+msgstr "Gebruik harde tabs in plaats van spaties voor inspringing."
+
+#: php/Admin/Contextual_Help.php:70
+msgid "About Plugin"
+msgstr "Over plugin"

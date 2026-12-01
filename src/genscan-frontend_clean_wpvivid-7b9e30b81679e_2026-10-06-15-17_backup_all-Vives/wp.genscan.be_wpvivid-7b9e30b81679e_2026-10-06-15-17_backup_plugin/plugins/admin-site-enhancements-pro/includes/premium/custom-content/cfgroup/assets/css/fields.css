@@ -1,0 +1,1055 @@
+/*---------------------------------------------------------------------------------------------
+    Conditional logic (field group editor)
+---------------------------------------------------------------------------------------------*/
+
+.field_conditional_logic .cfgroup-cl-builder {
+    margin-top: 8px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 2px;
+    max-width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.field_form tr.field_conditional_logic > td:last-child {
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.widefat td p.cfgroup-cl-intro {
+    margin: 4px 0 8px;
+    font-weight: 600;
+}
+
+.cfgroup-cl-or-label {
+    display: block;
+    margin: 12px 0;
+    font-weight: 600;
+    text-transform: lowercase;
+}
+
+.cfgroup-cl-and-label {
+    display: inline-block;
+    margin: 0;
+    font-weight: 600;
+    text-transform: lowercase;
+    flex: 0 0 auto;
+}
+
+/* Last rule: hide "and" visually but keep layout width so fields/actions align with prior rows. */
+.cfgroup-cl-rule:last-child .cfgroup-cl-and-label {
+    visibility: hidden;
+}
+
+.cfgroup-cl-and-rules {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.cfgroup-cl-rule {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.cfgroup-cl-drag-handle {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #787c82;
+    cursor: move;
+    cursor: grab;
+}
+
+.cfgroup-cl-drag-handle:active {
+    cursor: grabbing;
+}
+
+.cfgroup-cl-drag-handle .dashicons {
+    width: 20px;
+    height: 20px;
+    font-size: 20px;
+}
+
+.cfgroup-cl-rule-inputs {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: nowrap;
+    /* Flex middle column shrinks on narrow rows; max caps width on large metaboxes. Inner selects keep alignment when value is hidden. */
+    max-width: min(538px, 100%);
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Unified 32px baseline for all rule-row controls (select, input, flatpickr fields). */
+#poststuff .postbox .inside .field_form tr.field_conditional_logic .cfgroup-cl-rule-inputs select,
+#poststuff .postbox .inside .field_form tr.field_conditional_logic .cfgroup-cl-rule-inputs input[type="text"],
+#poststuff .postbox .inside .field_form tr.field_conditional_logic .cfgroup-cl-rule-inputs input.cfgroup-cl-date-input {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    height: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    margin: 0;
+    padding: 0 8px;
+    line-height: 30px;
+    min-width: 0;
+    flex: 1 1 0;
+    align-self: center;
+}
+
+#poststuff .postbox .inside .field_form tr.field_conditional_logic .cfgroup-cl-rule-inputs select {
+    padding-right: 24px;
+}
+
+.cfgroup-cl-rule-inputs .cfgroup-cl-value {
+    min-width: 0;
+}
+
+.field_form .cfgroup-cl-rule-inputs .cfgroup-cl-value-slot {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+    align-self: center;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.field_form .cfgroup-cl-rule-inputs .cfgroup-cl-value-slot .cfgroup-cl-date-range {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.field_form .cfgroup-cl-rule-inputs .cfgroup-cl-date-range .cfgroup-cl-date-range-sep {
+    flex: 0 0 auto;
+    user-select: none;
+}
+
+/* Date "is between": one row; narrow selects; range inputs shrink with ellipsis when tight. */
+.field_form .cfgroup-cl-rule-inputs:has(.cfgroup-cl-date-range) {
+    flex-wrap: nowrap;
+    max-width: min(538px, 100%);
+}
+
+.field_form .cfgroup-cl-rule-inputs:has(.cfgroup-cl-date-range) .cfgroup-cl-field-id,
+.field_form .cfgroup-cl-rule-inputs:has(.cfgroup-cl-date-range) .cfgroup-cl-operator {
+    flex: 0 1 auto;
+    max-width: min(28%, 140px);
+    min-width: 72px;
+}
+
+.field_form .cfgroup-cl-rule-inputs:has(.cfgroup-cl-date-range) .cfgroup-cl-value-slot {
+    flex: 1 1 0;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.field_form .cfgroup-cl-rule-inputs:has(.cfgroup-cl-date-range) .cfgroup-cl-date-range input.cfgroup-cl-value {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.cfgroup-cl-rule-actions {
+    display: flex;
+    align-items: center;
+    align-self: center;
+    gap: 6px;
+    flex: 0 0 auto;
+    flex-shrink: 0;
+    margin-left: auto;
+    /* Match gap so "and" has similar space on left (from inputs) and right (before +). */
+    padding-inline-start: 6px;
+}
+
+.field_conditional_logic .cfgroup-cl-add-rule-btn.button,
+.field_conditional_logic .cfgroup-cl-remove-rule-btn.button {
+    box-sizing: border-box;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0;
+    border-radius: 3px;
+    line-height: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    opacity: 0.25;
+    transition: 0.25s;
+}
+
+.field_conditional_logic .cfgroup-cl-builder:hover .cfgroup-cl-add-rule-btn.button,
+.field_conditional_logic .cfgroup-cl-builder:hover .cfgroup-cl-remove-rule-btn.button {
+    opacity: 1;
+}
+
+.field_conditional_logic .cfgroup-cl-add-rule-btn .dashicons,
+.field_conditional_logic .cfgroup-cl-remove-rule-btn .dashicons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+    margin: 0;
+    line-height: 1;
+}
+
+.field_conditional_logic .cfgroup-cl-add-rule-btn .dashicons::before,
+.field_conditional_logic .cfgroup-cl-remove-rule-btn .dashicons::before {
+    line-height: 1;
+}
+
+.cfgroup-cl-rule.ui-sortable-helper {
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.cfgroup-cl-rule-placeholder {
+    height: 40px;
+    margin-bottom: 8px;
+    border: 1px dashed #c3c4c7;
+    border-radius: 2px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.widefat td p.cfgroup-cl-add-or-wrap {
+    margin: 16px 0 10px;
+}
+
+/*---------------------------------------------------------------------------------------------
+    generic
+---------------------------------------------------------------------------------------------*/
+
+.cfgroup_tooltip {
+    display: inline-block;
+    border: 1px solid #999;
+    background: #f5f5f5;
+    border-radius: 50%;
+    cursor: pointer;
+    line-height: 1;
+    width: 13px;
+    height: 13px;
+    font-size: 11px;
+    line-height: 13px;
+    text-align: center;
+    margin-left: 4px;
+}
+
+.tooltip_inner {
+    display: none;
+}
+
+/*---------------------------------------------------------------------------------------------
+    #cfgroup_fields (container)
+---------------------------------------------------------------------------------------------*/
+
+#cfgroup_fields .inside {
+    margin: 0;
+    padding: 0;
+}
+
+.fields-header {
+    width: 100%;
+    display: flex;
+    padding: 10px 0;
+    background: #fafafa;
+    border-bottom: 1px solid #dfdfdf;
+}
+
+.field-header {
+    font-weight: 600;
+    text-align: left;
+}
+
+.field-order,
+.field-toggle {
+    width: 48px;
+}
+
+.field-key {
+    width: 260px;
+}
+
+.field-type {
+    width: 96px;
+    padding-left: 8px;
+}
+
+.field-width {
+    width: 160px;
+    padding-left: 8px;
+}
+
+.field-header.field-key,
+.field-header.field-type,
+.field-header.field-width,
+.field_meta td.field_name,
+.field_meta td.field_type,
+.field_meta td.field_width {
+    box-sizing: border-box;
+}
+
+.field-order {
+    position: relative;
+}
+
+.field-order svg {
+    position: absolute;
+    left: 14px;
+    top: -1px;
+    color: #666;
+}
+
+.field-toggle {
+    display: flex;
+}
+
+.field-toggle a {
+    height: 18px;
+    margin-top: -4px;
+    margin-bottom: -8px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.field-toggle a:hover {
+    background: #eee;
+}
+
+.cfgroup_toggle_fields.icon-rotated svg {
+    transform: rotate(180deg);
+}
+
+.field-label {
+    width: calc(100% - 48px - 48px - 260px - 96px - 160px);
+}
+
+#cfgroup_fields .table_footer {
+    padding: 10px 12px;
+    text-align: right;
+    background: #fafafa;
+}
+
+#cfgroup_fields .field_meta.even td {
+    background-color: #fcfcfc;
+}
+
+#cfgroup_fields .fields {
+    margin: 0;
+    background: #0073aa;
+}
+
+#cfgroup_fields .fields a.cfgroup_edit_field {
+    font-weight: normal;
+    cursor: pointer;
+}
+
+#cfgroup_fields .fields .button-secondary.cfgroup_edit_field {
+    vertical-align: baseline;
+}
+
+.cfgroup_edit_field svg {
+    margin: -4px 0 -11px 0;
+    padding: 4px 8px;
+}
+
+.cfgroup_edit_field svg:hover {
+    background: #eee;
+}
+
+.field.form_open .cfgroup_edit_field svg {
+    transform: rotate(180deg);
+}
+
+.field.form_open .cfgroup_edit_field svg:hover {
+    background: #273da3;
+}
+
+#cfgroup_fields .fields li {
+    margin: 0;
+    background: #fafafa;
+}
+
+.field-type-flag {
+    margin-left: 2px;
+    padding: 2px 6px;
+    font-weight: 500;
+    background: #fff;
+    color: #50575e;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+#cfgroup_fields .field.form_open .field-type-flag {
+    border-color: #0073aa;
+}
+
+/* #cfgroup_fields .fields li.tab, */
+li.tab .field_meta td {
+    border-bottom: 1px solid #90b8d8;
+}
+
+#cfgroup_fields .fields li.tab table.widefat {
+    background: #eff1fc;
+}
+
+/* #cfgroup_fields .fields li.heading table.widefat,
+#cfgroup_fields .fields li.line_break table.widefat {
+    background: #f9f9f9;
+} */
+
+#cfgroup_fields .fields li.tab a.cfgroup_edit_field {
+    font-weight: 600;
+}
+
+#cfgroup_fields .fields li.tab .field_meta .field_name,
+#cfgroup_fields .fields li.heading .field_meta .field_name,
+#cfgroup_fields .fields li.line_break .field_meta .field_name {
+    color: #bbb;    
+}
+
+#cfgroup_fields .fields li.tab .field_meta .field_type,
+#cfgroup_fields .fields li.tab .field_meta .field_width,
+#cfgroup_fields .fields li.heading .field_meta .field_type,
+#cfgroup_fields .fields li.heading .field_meta .field_width,
+#cfgroup_fields .fields li.line_break .field_meta .field_type,
+#cfgroup_fields .fields li.line_break .field_meta .field_width {
+    color: transparent !important;
+}
+
+#cfgroup_fields .fields li.tab tr.field_column_width {
+    display: none;
+}
+
+#cfgroup_fields .fields li.repeater li {
+    margin: 0 0 0 48px;
+}
+
+#cfgroup_fields .fields li.repeater ul {
+    min-height: 4px;
+    border-bottom: 1px solid #dfdfdf;
+    background: #fafafa;
+    padding-bottom: 4px;
+}
+
+#cfgroup_fields .fields li.repeater li {
+    border-left: 1px solid #dfdfdf;
+}
+
+#cfgroup_fields .fields li.repeater li:last-child {
+}
+
+.asenha-repeater-row-label-seq-setting {
+    margin-top: 8px;
+}
+
+#cfgroup_fields .field.form_open {
+    border-bottom: 1px solid #DFDFDF;
+}
+
+#cfgroup_fields .field.form_open .field_meta td {
+    background-color: #3858e9;
+    color: #fff;
+}
+
+#cfgroup_fields .field.form_open .field_meta td a {
+    color: #fff;
+}
+
+/*---------------------------------------------------------------------------------------------
+    #cfgroup_rules (container)
+---------------------------------------------------------------------------------------------*/
+
+#cfgroup_rules .select2 {
+    width: 99.95%;
+}
+
+/*---------------------------------------------------------------------------------------------
+    #asenha_cfgroup_meta_box (container)
+---------------------------------------------------------------------------------------------*/
+
+#asenha_cfgroup_meta_box .select2 {
+    width: 99.95%;
+}
+
+/*---------------------------------------------------------------------------------------------
+    field_meta
+---------------------------------------------------------------------------------------------*/
+
+.field_meta table {
+    border: 0;
+    border-radius: 0;
+    border-spacing: 0;
+}
+
+.field_meta td {
+    border: 0;
+    border-bottom: 1px solid #dfdfdf;
+    padding: 10px 0;
+}
+
+.field_meta td.field_order {
+    width: 48px;
+    cursor: move;
+    position: relative;
+}
+
+.field_meta td.field_order:after {
+    content: '\f333';
+}
+
+.form_open .field_meta td.field_order:after {
+    color: #fff;
+}
+
+.field_meta td.field_name {
+    width: 260px;
+}
+
+.field_meta td.field_type {
+    width: 96px;
+    padding-left: 8px;
+}
+
+.field_meta td.field_width {
+    width: 160px;
+    padding-left: 8px;
+    white-space: nowrap;
+}
+
+.field_meta td.field_toggle {
+    width: 48px;
+}
+
+/*---------------------------------------------------------------------------------------------
+    field_form
+---------------------------------------------------------------------------------------------*/
+
+.field_form {
+    display: none;
+}
+
+.field_form table {
+    width: 100%;
+    border: none;
+    border-radius: 0;
+    border-spacing: 0;
+}
+
+.field_form td {
+    padding: 10px 12px;
+}
+
+.field_form .field_column_width td {
+    padding: 10px 12px 20px;
+}
+
+.field_form td.label {
+    width: 24%;
+    vertical-align: top;
+}
+
+.field_form td.label {
+    padding: 20px 12px;
+}
+
+.field_form td.label.repeater-label,
+.field_form td.label.year-only-label,
+.field_form td.label.validation-label,
+.field_form td.label.select-label {
+    padding: 10px 12px;
+}
+
+.field_form td.label label {
+    color: #333;
+}
+
+.field_form td.label p.description {
+    color: #666;
+    font-style: normal;
+    margin: 6px 0 0 0 !important;
+}
+
+.field_form span.required {
+    margin-right: 5px;
+    color: red;
+}
+
+.field_form tr.field_basics table {
+    padding: 10px 12px;
+    border-bottom: 1px solid #bcc4c6;
+    border-spacing: 0;
+}
+
+.field_form tr.field_basics td {
+    padding: 0 20px 0 0;
+    border: none;
+}
+
+.field_form tr.field_basics td:last-child {
+    padding: 0;
+}
+
+.field_form tr.field_basics td.field_label {
+    width: 24%;
+    padding-right: 18px;
+}
+
+.field_form tr.field_basics td.field_name {
+    width: 40%;
+    padding-left: 2px;
+}
+
+.field_form tr.field_basics td.field_type {
+    width: 17.5%;    
+}
+
+.field_form tr.field_basics td.field_column_width {
+    width: 17.5%;
+}
+
+.field_form tr.field_label td {
+    border-top: 0;
+}
+
+.field.form_open table.widefat,
+.field_form tr.field_actions td {
+    background: #ebeefc;
+}
+
+.field_form tr.field_actions td {
+    border-top: 1px solid #bcc4c6;
+    text-align: right;
+}
+
+.field_form select,
+.field_form textarea,
+.field_form input[type="text"] {
+    width: 99.95%;
+    margin-top: 10px;
+}
+
+.field_form tr.field_conditional_logic select,
+.field_form tr.field_conditional_logic input[type="text"] {
+    margin-top: 0;
+}
+
+/* Map field settings: Center Latitude / Longitude on one 50/50 row */
+.field_form .cfgroup-map-center-inputs {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+}
+
+.field_form .cfgroup-map-center-lat,
+.field_form .cfgroup-map-center-lng {
+    display: inline-flex;
+    flex: 1 1 0;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    min-width: 0;
+    border: 1px solid #8c8f94;
+    border-radius: 3px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.field_form .cfgroup-map-height-input {
+    display: inline-flex;
+    align-items: stretch;
+    border: 1px solid #8c8f94;
+    border-radius: 3px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.field_form .cfgroup-map-center-lat input[type="text"],
+.field_form .cfgroup-map-center-lng input[type="text"] {
+    width: auto;
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-top: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+.field_form .cfgroup-map-height-input input[type="number"] {
+    margin-top: 0;
+    border: 0;
+    box-shadow: none;
+    min-width: 110px;
+}
+
+.field_form .cfgroup-map-input-prefix,
+.field_form .cfgroup-map-input-suffix {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    padding: 0 8px;
+    background: #f0f0f1;
+    color: #50575e;
+    font-size: 12px;
+    line-height: 1;
+    border-right: 1px solid #8c8f94;
+}
+
+.field_form .cfgroup-map-input-suffix {
+    border-right: 0;
+    border-left: 1px solid #8c8f94;
+}
+
+#poststuff .postbox .inside .field_option select {
+    margin-bottom: 0;
+}
+
+.field_form select.multiple {
+    height: 100px;
+}
+
+.ui-sortable-placeholder {
+    height: 40px;
+    background: #cdddd6 !important;
+    border: 1px dashed #508871 !important;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Buttons, links
+---------------------------------------------------------------------------------------------*/
+
+span.cfgroup_delete_field {
+    margin-right: 16px;
+    text-decoration: underline;
+    cursor: pointer;
+    color: red;
+}
+
+span.cfgroup_delete_field:hover {
+    text-decoration: none;
+    background: red;
+    color: #fff;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Options
+---------------------------------------------------------------------------------------------*/
+
+#cfgroup_rules .inside,
+#cfgroup_extras .inside {
+    margin: 0;
+    padding: 0;
+}
+
+.field-group-placement-radio {
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px 16px;
+    border-bottom: 1px solid #dfdfdf;
+}
+
+.field-group-placement-radio div {
+    margin-right: 20px;
+}
+
+.field-group-placement-radio label {
+    font-weight: 600;
+}
+
+#cfgroup_rules table,
+#cfgroup_extras table {
+    width: 100%;
+    border-spacing: 0;
+}
+
+#cfgroup_rules table td,
+#cfgroup_extras table td {
+    padding: 14px 16px;
+    border-top: 1px solid #fff;
+    border-bottom: 1px solid #dfdfdf;
+}
+
+#cfgroup_rules table tr:last-child td,
+#cfgroup_extras table tr:last-child td {
+    border-bottom: none;
+}
+
+#cfgroup_rules table td.label,
+#cfgroup_extras table td.label {
+    width: 120px;
+    background: #fff;
+    vertical-align: top;
+}
+
+#cfgroup_rules table td.label label,
+#cfgroup_extras table td.label label {
+    color: #333;
+    line-height: 1.5em;
+}
+
+#cfgroup_rules table td.label p.description,
+#cfgroup_extras table td.label p.description {
+    color: #666;
+    font-style: normal;
+    margin: 6px 0 0 0 !important;
+}
+
+#cfgroup_rules table select,
+#cfgroup_extras table select,
+#cfgroup_rules table textarea,
+#cfgroup_extras table textarea,
+#cfgroup_rules table input[type="text"],
+#cfgroup_extras table input[type="text"] {
+    width: 99.95%;
+    height: auto;
+    padding: 0 5px;
+    outline: none;
+}
+
+#cfgroup_rules table select {
+    padding: 1px 5px 2px;
+}
+
+input[type="text"].select2-input {
+    min-height: 0;
+}
+
+.select2-container-multi .select2-choices {
+    padding: 2px 5px 1px 0 !important;
+}
+
+#wpcontent #cfgroup_extras table select.multiple {
+    height: 60px;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Checkboxes
+---------------------------------------------------------------------------------------------*/
+
+span.checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    display: inline-block;
+    background: url(../images/checkbox-off.png) no-repeat;
+    vertical-align: bottom;
+    margin-right: 3px;
+}
+
+span.checkbox.active {
+    background: url(../images/checkbox-on.png) no-repeat;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Hide some submit buttons
+---------------------------------------------------------------------------------------------*/
+
+#submitdiv #minor-publishing-actions,
+#submitdiv #misc-publishing-actions {
+    display: none;
+}
+
+#submitdiv #major-publishing-actions {
+    border-top: none;
+}
+
+
+/*---------------------------------------------------------------------------------------------
+    Icons
+---------------------------------------------------------------------------------------------*/
+
+.field_meta td.field_order:after {
+    display: block;
+    /* color: #aaa; */
+
+    /* dashicons */
+    font-size: 20px;
+    font-family: dashicons;
+    width: 100%;
+    height: 20px;
+    line-height: 1;
+    font-weight: 400;
+    text-decoration: inherit;
+    vertical-align: top;
+    text-align: center;
+    -webkit-font-smoothing: antialiased;
+    -mos-osx-font-smoothing: grayscale;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Tips
+---------------------------------------------------------------------------------------------*/
+
+#asenha_cfgroup_tips_meta_box .inside {
+    padding: 0 10px 10px;
+}
+
+.tips-wrapper {
+    /* padding: 0 10px; */
+}
+
+#asenha_cfgroup_tips_meta_box .dashicons {
+    color: #46b450;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Tips
+---------------------------------------------------------------------------------------------*/
+
+#powerTip {
+    max-width: 480px;
+    white-space: normal !important;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Field Instructions editor (Field Group editor screen)
+---------------------------------------------------------------------------------------------*/
+
+.field_form .cfg-field-notes-editor {
+    width: 99.95%;
+    margin-top: 10px;
+}
+
+.field_form .cfg-field-notes-editor .wp-editor-wrap {
+    width: 100%;
+}
+
+.field_form .cfg-field-notes-editor .wp-editor-tools {
+    display: none;
+}
+
+.field_form .cfg-field-notes-editor .wp-editor-wrap iframe {
+    min-height: 120px;
+}
+
+.field_form .cfg-field-notes-editor.cfg-field-notes-initialized .wp-editor-wrap iframe {
+    max-height: unset;
+}
+
+.field_form .cfg-field-notes-editor .mce-toolbar-grp .mce-btn.mce-active button,
+.field_form .cfg-field-notes-editor .mce-toolbar-grp .mce-btn.mce-active i,
+.field_form .cfg-field-notes-editor .mce-toolbar-grp .mce-btn.mce-active:hover button,
+.field_form .cfg-field-notes-editor .mce-toolbar-grp .mce-btn.mce-active:hover i,
+.field_form .cfg-field-notes-editor .mce-toolbar .mce-btn-group .mce-btn.mce-active i,
+.field_form .cfg-field-notes-editor .mce-toolbar .mce-btn-group .mce-btn.mce-active:hover i {
+    color: #1d2327;
+}
+
+/* Fullscreen: drop panel chrome; cfg-field-notes.js sets top/left/width/height to fit admin content area. */
+body.wp-admin .field_form .cfg-field-notes-editor .mce-tinymce.mce-fullscreen {
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+.cfgroup-allowed-mime-mode-radios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding-top: 12px;
+}
+
+.cfgroup-allowed-mime-mode-radios label {
+    margin: 0;
+}
+
+.cfgroup-allowed-extensions-wrap {
+    margin-top: 10px;
+}
+
+.cfgroup-allowed-extensions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px 12px;
+}
+
+.cfgroup-allowed-extensions label {
+    display: block;
+    margin: 0;
+}
+
+.cfgroup-ext-mime {
+    color: #a7aaad;
+}
+
+.cfgroup-wysiwyg-toolbar-mode-radios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
+.cfgroup-wysiwyg-toolbar-mode-radios label {
+    margin: 0;
+}
+
+.field_form .cfgroup-wysiwyg-height-input {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.field_form .cfgroup-wysiwyg-height-input input[type="number"] {
+    width: 5em;
+    margin: 0;
+}
+
+.field_form .cfgroup-wysiwyg-height-suffix {
+    color: #50575e;
+}
+
+.cfgroup-wysiwyg-editor-tabs-radios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
+.cfgroup-wysiwyg-editor-tabs-radios label {
+    margin: 0;
+}
+
+.cfgroup-wysiwyg-toolbar-buttons-wrap {
+    margin-top: 10px;
+}
+
+.cfgroup-wysiwyg-toolbar-buttons {
+    display: flex;
+    gap: 12px 24px;
+}
+
+.cfgroup-wysiwyg-toolbar-buttons-col {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.cfgroup-wysiwyg-toolbar-buttons-col label {
+    display: block;
+    margin: 0 0 6px;
+}

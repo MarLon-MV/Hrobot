@@ -1,0 +1,1324 @@
+# Translation of Plugins - WP Content Copy Protection &amp; No Right Click - Stable (latest release) in Dutch
+# This file is distributed under the same license as the Plugins - WP Content Copy Protection &amp; No Right Click - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-05 06:58:13+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: nl\n"
+"Project-Id-Version: Plugins - WP Content Copy Protection &amp; No Right Click - Stable (latest release)\n"
+
+#: error-monitor.php:283 error-monitor.php:292
+msgid "WordPress core"
+msgstr "WordPress core"
+
+#: error-monitor.php:652
+msgid "WordPress"
+msgstr "WordPress"
+
+#: error-monitor.php:643
+msgid "Warning"
+msgstr "Waarschuwing"
+
+#: activity-panel.php:237 activity-panel.php:287
+msgid "Visits"
+msgstr "Bezoeken"
+
+#: error-monitor.php:694
+msgid "Updated"
+msgstr "Geüpdatet"
+
+#: error-monitor.php:661
+msgid "Total"
+msgstr "Totaal"
+
+#: activity-panel.php:97 admin-core.php:551
+msgid "Time range"
+msgstr "Tijdbereik"
+
+#: error-monitor.php:651
+msgid "Theme"
+msgstr "Thema"
+
+#: activity-panel.php:220 admin-core.php:600
+msgid "Table"
+msgstr "Tafel"
+
+#: error-monitor.php:684
+msgid "Source"
+msgstr "Bron"
+
+#. translators: %s: number of issues.
+#: error-monitor.php:671
+msgid "Show %s more"
+msgstr "Nog %s weergeven"
+
+#: activity-panel.php:554
+msgid "Sending…"
+msgstr "Aan het verzenden..."
+
+#: activity.php:594
+msgid "Search results"
+msgstr "Zoekresultaten"
+
+#: activity-panel.php:551
+msgid "Saving…"
+msgstr "Aan het opslaan..."
+
+#: activity-panel.php:552
+msgid "Saved"
+msgstr "Opgeslagen"
+
+#: admin-core.php:562
+msgid "Refresh"
+msgstr "Verversen"
+
+#: activity.php:226
+msgid "Once a week"
+msgstr "Eens per week"
+
+#: activity-panel.php:443 admin-core.php:654 admin-core.php:663
+#: admin-core.php:681
+msgid "On"
+msgstr "Aan"
+
+#: activity-panel.php:445 admin-core.php:656 admin-core.php:665
+#: admin-core.php:683
+msgid "Off"
+msgstr "Uit"
+
+#: admin-core.php:572 error-monitor.php:687
+msgid "Occurrences"
+msgstr "Voorkomens"
+
+#: error-monitor.php:644
+msgid "Notice"
+msgstr "Bericht"
+
+#: activity-panel.php:404
+msgid "Not now"
+msgstr "Niet nu"
+
+#: error-monitor.php:663
+msgid "None"
+msgstr "Geen"
+
+#: error-monitor.php:682
+msgid "Message"
+msgstr "Bericht"
+
+#: admin-core.php:637 error-monitor.php:688
+msgid "Log files"
+msgstr "Logbestanden"
+
+#: admin-core.php:624
+msgid "Latest"
+msgstr "Nieuwste"
+
+#: error-monitor.php:686
+msgid "Last seen"
+msgstr "Laatst gezien"
+
+#: activity-panel.php:96 activity-panel.php:225 admin-bar-insights.php:514
+msgid "Last 7 days"
+msgstr "Laatste 7 dagen"
+
+#: admin-core.php:621
+msgid "Issues"
+msgstr "Problemen"
+
+#: activity-panel.php:288
+msgid "Interactions"
+msgstr "Interacties"
+
+#: activity-panel.php:341
+msgid "Images"
+msgstr "Afbeeldingen"
+
+#: activity.php:592
+msgid "Homepage"
+msgstr "Homepage"
+
+#: admin-core.php:545
+msgid "Free"
+msgstr "Gratis"
+
+#: error-monitor.php:685
+msgid "First seen"
+msgstr "Eerst gezien"
+
+#: error-monitor.php:683
+msgid "File"
+msgstr "Bestand"
+
+#: error-monitor.php:695
+msgid "Empty"
+msgstr "Leeg"
+
+#: error-monitor.php:691
+msgid "Download"
+msgstr "Download"
+
+#: error-monitor.php:681
+msgid "Details"
+msgstr "Details"
+
+#: error-monitor.php:645
+msgid "Deprecated"
+msgstr "Verouderd"
+
+#: admin-core.php:646
+msgid "Debug settings"
+msgstr "Instellingen voor foutopsporing"
+
+#: activity-panel.php:100 admin-core.php:554
+msgid "90 days"
+msgstr "90 dagen"
+
+#: activity-panel.php:98 admin-core.php:552
+msgid "7 days"
+msgstr "7 dagen"
+
+#: activity-panel.php:99 admin-core.php:553
+msgid "30 days"
+msgstr "30 dagen"
+
+#: activity-panel.php:101
+msgid "12 months"
+msgstr "12 maanden"
+
+#: activity.php:613
+msgid "(no title)"
+msgstr "(geen titel)"
+
+#. translators: %s: number of issues (2 or more).
+#: error-monitor.php:676
+msgid "%s issues"
+msgstr "%s problemen"
+
+#. translators: %s: time span, e.g. "3 days".
+#: activity.php:827
+msgid "%s ago"
+msgstr "%s geleden"
+
+#. translators: 1: day, e.g. "Mon 14 Sep", 2: number of visits.
+#: admin-bar-insights.php:531
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: activity-panel.php:236 error-monitor.php:662
+msgid "Day"
+msgstr "Dag"
+
+#: admin-core.php:694 error-monitor.php:701
+msgid "Copy"
+msgstr "Kopiëren"
+
+#: error-monitor.php:702
+msgid "Copied"
+msgstr "Gekopieerd"
+
+#: activity-panel.php:286 activity-panel.php:422
+msgid "Content"
+msgstr "Content"
+
+#: error-monitor.php:692
+msgid "Clear log"
+msgstr "Log wissen"
+
+#: activity-panel.php:219 admin-core.php:599
+msgid "Chart"
+msgstr "Grafiek"
+
+#: activity-panel.php:416
+msgid "Change settings"
+msgstr "Instellingen wijzigen"
+
+#: error-monitor.php:649
+msgid "Plugin"
+msgstr "Plugin"
+
+#: activity.php:712
+msgid "Pages"
+msgstr "Pagina's"
+
+#: admin-core.php:262 preventer-index.php:963
+msgid "WP Content Copy Protection"
+msgstr "WP Inhoud Copy Protection"
+
+#: admin-core.php:464
+msgid "PRO"
+msgstr "PRO"
+
+#: admin-core.php:1054
+msgid "Subscribe"
+msgstr "Abonneren"
+
+#: admin-core.php:291
+msgid "View Details"
+msgstr "Details bekijken"
+
+#: activity-panel.php:539 admin-core.php:724 admin-core.php:1087
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: admin-core.php:230
+msgid "Email address"
+msgstr "E-mailadres"
+
+#: admin-core.php:279
+msgid "Featured"
+msgstr "Uitgelicht"
+
+#: admin-core.php:1103
+msgid "Get support"
+msgstr "Verkrijg ondersteuning"
+
+#: admin-core.php:1125
+msgid "Leave a review"
+msgstr "Laat een beoordeling achter"
+
+#: admin-core.php:290
+msgid "Live Demo"
+msgstr "Live demo"
+
+#: admin-core.php:954
+msgid "Overlays follow the real rendered image size and position, so responsive and absolutely positioned images stay aligned after a resize."
+msgstr "Overlays volgen de werkelijke weergegeven afbeeldingsgrootte en -positie, zodat responsive en absoluut gepositioneerde afbeeldingen uitgelijnd blijven na het aanpassen van het formaat."
+
+#: admin-core.php:977
+msgid "Save and load watermark presets, stored in a dedicated JSON file with a fallback through the settings form."
+msgstr "Watermerkvoorinstellingen opslaan en laden, opgeslagen in een speciaal JSON bestand met een fallback via het instellingenformulier."
+
+#: admin-core.php:1043
+msgid "Translation ready, with Arabic, Russian and RTL support for watermark text."
+msgstr "Vertaling gereed, met ondersteuning voor Arabisch, Russisch en RTL voor watermerktekst."
+
+#: admin-core.php:1100
+msgid "Need a hand?"
+msgstr "Hulp nodig?"
+
+#: admin-core.php:830 admin-core.php:861
+msgid "one-time"
+msgstr "eenmalig"
+
+#: admin-core.php:947
+msgid "Overlay Protection"
+msgstr "Overlaybescherming"
+
+#: admin-core.php:838
+msgid "Overlay protection & triggers"
+msgstr "Overlaybescherming & triggers"
+
+#: admin-core.php:887
+msgid "Paid plans are lifetime licenses"
+msgstr "Betaalde abonnementen zijn levenslange licenties"
+
+#: admin-core.php:837
+msgid "Per-content protection rules"
+msgstr "Beschermingsregels per content"
+
+#: admin-core.php:971
+msgid "Pick a separate font for the central text, the repeated text and the signature, including bundled Latin and Arabic-capable fonts."
+msgstr "Kies een apart lettertype voor de centrale tekst, de herhaalde tekst en de handtekening, inclusief meegeleverde lettertypen die Latijn en Arabisch ondersteunen."
+
+#: admin-core.php:773
+msgid "Plans"
+msgstr "Abonnementen"
+
+#: admin-core.php:285
+msgid "Post types protection"
+msgstr "Bescherming van berichttypen"
+
+#: admin-core.php:876
+msgid "Premium support & updates"
+msgstr "Premium ondersteuning & updates"
+
+#: admin-core.php:810
+msgid "Prevent text selection"
+msgstr "Tekstselectie voorkomen"
+
+#: admin-core.php:924
+msgid "Preview the alert message straight from the settings page before you save."
+msgstr "Bekijk een voorbeeld van het waarschuwingsbericht rechtstreeks vanaf de instellingenpagina voordat je opslaat."
+
+#: admin-core.php:842
+msgid "Priority email support"
+msgstr "E-mailondersteuning met prioriteit"
+
+#: admin-core.php:466
+msgid "PRO gives you a rule per element - images, links, text boxes, plain text - each with its own alert message."
+msgstr "PRO geeft je een regel per element - afbeeldingen, links, tekstvakken, platte tekst - elk met een eigen waarschuwingsbericht."
+
+#: admin-core.php:770
+msgid "PRO only"
+msgstr "Alleen PRO"
+
+#: admin-core.php:505
+msgid "PRO option, unlocked for free"
+msgstr "PRO-optie, gratis ontgrendeld"
+
+#: admin-core.php:320
+msgid "Protection by CSS"
+msgstr "Bescherming door CSS"
+
+#: admin-core.php:951
+msgid "Put transparent overlays over your images on the public content types you choose."
+msgstr "Plaats transparante overlays over je afbeeldingen op de openbare contenttypen die je kiest."
+
+#: admin-core.php:286 admin-core.php:760
+msgid "Rated 4.9 by hundreds"
+msgstr "Beoordeeld met 4.9 door honderden"
+
+#: admin-core.php:889
+msgid "Rated 4.9/5 by 443 customers"
+msgstr "Beoordeeld met 4.9/5 door 443 klanten"
+
+#: admin-core.php:939
+msgid "Read an active-count indicator for the protected right-click targets inside the control panel."
+msgstr "Lees een indicator met een actieve telling voor de beschermde rechtsklikdoelen in het bedieningspaneel."
+
+#: admin-core.php:1112
+msgid "Read the docs before you switch a layer on."
+msgstr "Lees de documentatie voordat je een laag inschakelt."
+
+#: admin-core.php:1021
+msgid "Remove conflicting CSS or JS files from the control panel by listing file fragments in the Beta tab."
+msgstr "Verwijder conflicterende CSS- of JS-bestanden uit het bedieningspaneel door bestandsfragmenten op te sommen in de Beta-tab."
+
+#: admin-core.php:952
+msgid "Remove image attachment links automatically when they are not needed."
+msgstr "Verwijder links naar afbeeldingsbijlagen automatisch wanneer ze niet nodig zijn."
+
+#: admin-core.php:1018
+msgid "Restore the default settings from the control panel with one click."
+msgstr "Zet de standaardinstellingen terug vanuit het bedieningspaneel met één klik."
+
+#: admin-core.php:1084
+msgid "Restore the default settings?"
+msgstr "De standaardinstellingen terugzetten?"
+
+#: admin-core.php:932
+msgid "Right Click Protection"
+msgstr "Rechtsklikbescherming"
+
+#: admin-core.php:470
+msgid "Right click protection options in the PRO version"
+msgstr "Rechtsklikbeschermingsopties in de PRO versie"
+
+#: admin-core.php:317
+msgid "RightClick Protection"
+msgstr "RightClick-bescherming"
+
+#: admin-core.php:1002
+msgid "Scan Site Images: scan the homepage and blog HTML, review the detected images in a popup grid and click any image to add its file name to the manual exclusion list, without duplicates."
+msgstr "Site-afbeeldingen scannen: de homepage en blog-HTML scannen, de gedetecteerde afbeeldingen bekijken in een pop-upraster en op een afbeelding klikken om de bestandsnaam toe te voegen aan de handmatige uitsluitlijst, zonder duplicaten."
+
+#: admin-core.php:997
+msgid "Search your pages and posts from the URL picker and append their permalinks to the URL exclude list."
+msgstr "Je pagina's en berichten doorzoeken vanuit de URL-kiezer en hun permalinks toevoegen aan de URL-uitsluitlijst."
+
+#: admin-core.php:1017
+msgid "Searchable chip pickers for content types, roles, categories and image sizes, with selected rows kept in view."
+msgstr "Doorzoekbare chipkiezers voor contenttypen, rollen, categorieën en afbeeldingsformaten, waarbij geselecteerde rijen in afbeelding blijven."
+
+#: admin-core.php:1058
+msgid "See the premium plans"
+msgstr "De premiumabonnementen bekijken"
+
+#: admin-core.php:739
+msgid "See what the PRO version adds"
+msgstr "Bekijken wat de PRO versie toevoegt"
+
+#: admin-core.php:913
+msgid "Selection Protection"
+msgstr "Selectiebescherming"
+
+#: admin-core.php:1041
+msgid "Set a different protection level per page or per post, straight from the admin bar."
+msgstr "Een ander beschermingsniveau per pagina of per bericht instellen, rechtstreeks vanuit de toolbar."
+
+#: admin-core.php:307
+msgid "Settings sections"
+msgstr "Instellingensecties"
+
+#: admin-core.php:1019
+msgid "Show or hide the plugin icon in the top admin bar and read the live protection status from its menu, including the blocked shortcut keys."
+msgstr "De plugin icoon in de bovenste toolbar tonen of verbergen en de live beschermingsstatus vanuit het menu lezen, inclusief de geblokkeerde sneltoetsen."
+
+#: admin-core.php:746
+msgid "Smartphone protection in the PRO version"
+msgstr "Smartphonebescherming in de PRO versie"
+
+#: admin-core.php:969
+msgid "Stamp a logo watermark with a percentage-based size and ready-made position presets."
+msgstr "Een logowatermerk stempelen met een op percentage gebaseerde grootte en kant-en-klare positiepresets."
+
+#: admin-core.php:265
+msgid "Stop visitors from selecting, copying, printing or right-clicking your posts, pages and images. Switch a layer on below, save, and it is live on the front end."
+msgstr "Bezoekers ervan weerhouden om je berichten, pagina's en afbeeldingen te selecteren, kopiëren, printen of er met de rechtermuisknop op te klikken. Schakel hieronder een laag in, opslaan, en het staat live op de front-end."
+
+#: admin-core.php:923
+msgid "Style the alert box with ready-made color palettes or manual colors, border width, glow, shadow strength, font size, display time and alert width and height."
+msgstr "Het waarschuwingsvak stylen met kant-en-klare kleurenpaletten of handmatige kleuren, randbreedte, gloed, schaduwsterkte, lettertypegrootte, weergavetijd en waarschuwingsbreedte en -hoogte."
+
+#: admin-core.php:833 admin-core.php:864
+msgid "Support & updates $1 / month, paid as $9 per year."
+msgstr "Ondersteuning & updates $1/maand, betaald als $9 per jaar."
+
+#: admin-core.php:976
+msgid "Test your settings with the live preview on light, medium and dark sample images before saving."
+msgstr "Test je instellingen met het live voorbeeld op lichte, gemiddelde en donkere voorbeeldafbeeldingen voordat je opslaat."
+
+#: admin-core.php:1015
+msgid "The last open tab is reopened for you after a save or after navigation."
+msgstr "De laatst geopende tab wordt voor je heropend na het opslaan of na navigatie."
+
+#: admin-core.php:897
+msgid "The PRO version keeps every free layer running and adds seven modules on top of them. Here is the full list, module by module."
+msgstr "De PRO versie houdt elke gratis laag uitgevoerd en voegt daar zeven modules bovenop toe. Hier is de volledige lijst, module voor module."
+
+#: admin-core.php:1016
+msgid "The tabbar stays on a single row on narrow admin screens by collapsing trailing tabs into icon-only buttons."
+msgstr "De tabbalk blijft op een enkele rij op smalle beheerschermen door de achterste tabs samen te vouwen tot knoppen met alleen een icoon."
+
+#: admin-core.php:281
+msgid "The ultimate defense for your hard work. Full right-click control, image watermarking, aggressive image protection and per-post protection levels - everything the free layers leave on the table."
+msgstr "De ultieme verdediging voor je harde werk. Volledige rechtsklikcontrole, watermerken van afbeeldingen, agressieve afbeeldingsbescherming en beschermingsniveaus per bericht - alles wat de gratis lagen laten liggen."
+
+#: admin-core.php:786
+msgid "These are the full prices, with no discount applied."
+msgstr "Dit zijn de volledige prijzen, zonder toegepaste korting."
+
+#: admin-core.php:780
+msgid "Three ways to run the plugin. You are on the free plan - the paid plans keep everything you already have and add the modules below on top of it."
+msgstr "Drie manieren om de plugin uit te voeren. Je zit op het gratis abonnement - de betaalde abonnementen houden alles wat je al hebt en voegen de onderstaande modules daar bovenop toe."
+
+#: admin-core.php:1020
+msgid "Turn on Developer Mode for debugging."
+msgstr "Ontwikkelaarsmodus inschakelen voor foutopsporing."
+
+#: admin-core.php:1001
+msgid "Turn on Opposite Mode with the URL Included List so protection runs only on the URLs you list."
+msgstr "Tegengestelde modus inschakelen met de URL-inclusielijst zodat bescherming alleen wordt uitgevoerd op de URL's die je opgeeft."
+
+#: admin-core.php:968
+msgid "Turn the watermark image cache on, or clear it, right from the settings page."
+msgstr "De cache voor watermerkafbeeldingen inschakelen of wissen, rechtstreeks vanaf de instellingenpagina."
+
+#: admin-core.php:447
+msgid "Turns off the right-click menu on every static page - your About, Services and landing copy stay yours."
+msgstr "Schakelt het rechtsklikmenu uit op elke statische pagina - je Over, Diensten en landingstekst blijven van jou."
+
+#: admin-core.php:407
+msgid "Unlock more options"
+msgstr "Meer opties ontgrendelen"
+
+#: admin-core.php:522
+msgid "Unlock pages protection"
+msgstr "Paginabescherming ontgrendelen"
+
+#: admin-core.php:879
+msgid "Upgrade to COMPLETE"
+msgstr "Upgraden naar COMPLETE"
+
+#: admin-core.php:845
+msgid "Upgrade to ESSENTIAL"
+msgstr "Upgraden naar ESSENTIAL"
+
+#: preventer-index.php:657
+msgid "Upgrade to PRO version Now"
+msgstr "Nu upgraden naar de PRO versie"
+
+#: admin-core.php:1065
+msgid "Use CTRL+F5 on the front end after saving to clear the cached scripts."
+msgstr "Gebruik CTRL+F5 op de front-end na het opslaan om de gecachte scripts te wissen."
+
+#: admin-core.php:972
+msgid "Use manual text colors, or automatic color mode that adapts to the brightness of every image."
+msgstr "Gebruik handmatige tekstkleuren of automatische kleurmodus die zich aanpast aan de helderheid van elke afbeelding."
+
+#: admin-core.php:980
+msgid "Use the Watermark Testing page to test every common image format, inspect server data and read the generated .htaccess content."
+msgstr "Gebruik de Watermark Testing-pagina om elk gangbaar afbeeldingsformat te testen, serverdata te inspecteren en de gegenereerde .htaccess-content te lezen."
+
+#: admin-core.php:966
+msgid "Watermark hotlinked images, images loaded on your own site, or both, through rewrite rules."
+msgstr "Voorzie hotlinked afbeeldingen, afbeeldingen die op je eigen site worden geladen, of beide, van een watermerk via rewrite-regels."
+
+#: admin-core.php:978
+msgid "Watermark indexed and palette PNG images and single-frame GIF images reliably."
+msgstr "Voorzie geïndexeerde en palette PNG-afbeeldingen en GIF-afbeeldingen met één frame betrouwbaar van een watermerk."
+
+#: admin-core.php:869
+msgid "Watermark presets & custom rules"
+msgstr "Watermerkvoorinstellingen & aangepaste regels"
+
+#: admin-core.php:962
+msgid "Watermark Protection"
+msgstr "Watermerkbeveiliging"
+
+#: admin-core.php:752
+msgid "Watermarking examples from the PRO version"
+msgstr "Voorbeelden van watermerken uit de PRO versie"
+
+#: admin-core.php:981
+msgid "Watermarking is 78% faster, with safe atomic .htaccess writes that never clear the file mid-way."
+msgstr "Watermerken is 78% sneller, met veilige atomische .htaccess-schrijfacties die het bestand nooit halverwege wissen."
+
+#: admin-core.php:1101
+msgid "We reply every working day."
+msgstr "We reageren elke werkdag."
+
+#: admin-core.php:1036
+msgid "Works on smartphones and tablets, including iPhone and iPad."
+msgstr "Werkt op smartphones en tablets, inclusief iPhone en iPad."
+
+#: admin-core.php:813
+msgid "Works on your site content"
+msgstr "Werkt op de content van je site"
+
+#: admin-core.php:403
+msgid "Works with every theme"
+msgstr "Werkt met elk thema"
+
+#: admin-core.php:891
+msgid "Works with major themes and builders"
+msgstr "Werkt met belangrijke thema's en builders"
+
+#: admin-core.php:280
+msgid "WP Content Copy Protection & No Right Click (PRO)"
+msgstr "WP Content Copy Protection & No Right Click (PRO)"
+
+#: admin-core.php:938
+msgid "Write a separate alert message for every protected HTML element type."
+msgstr "Schrijf een apart waarschuwingsbericht voor elk beschermd HTML elementtype."
+
+#: admin-core.php:919
+msgid "Write your own message for blocked selection, blocked shortcuts, special keys and printing."
+msgstr "Schrijf je eigen bericht voor geblokkeerde selectie, geblokkeerde sneltoetsen, speciale sleutels en afdrukken."
+
+#: admin-core.php:1088
+msgid "Yes, restore defaults"
+msgstr "Ja, standaardinstellingen terugzetten"
+
+#: preventer-index.php:122
+msgid "You are not allowed to copy content or view source"
+msgstr "Je hebt geen toestemming om content te kopiëren of de broncode te bekijken"
+
+#: preventer-index.php:100
+msgid "You are not allowed to save images!"
+msgstr "Je hebt geen toestemming om afbeeldingen op te slaan!"
+
+#: admin-core.php:973
+msgid "Control font size, transparency, rotation, repeated-text spacing, signature Y position and signature alignment."
+msgstr "Lettertypegrootte, transparantie, rotering, tussenruimte van herhaalde tekst, Y-positie van handtekening en uitlijning van handtekening beheren."
+
+#. translators: %s: link to the mailing list sign-up page.
+#: admin-core.php:1053
+msgid "%s to our mailing list to get flash discounts"
+msgstr "%s naar onze mailinglijst om flash-kortingen te verkrijgen"
+
+#: admin-core.php:263
+msgid "& No Right Click"
+msgstr "& geen rechtermuisklik"
+
+#: admin-core.php:804
+msgid "/ forever"
+msgstr "/ voor altijd"
+
+#: admin-core.php:990
+msgid "10 features"
+msgstr "10 functies"
+
+#: admin-core.php:1011
+msgid "11 features"
+msgstr "11 functies"
+
+#: admin-core.php:963
+msgid "16 features"
+msgstr "16 functies"
+
+#: admin-core.php:269
+msgid "3 protection layers"
+msgstr "3 beschermingslagen"
+
+#: admin-core.php:292 admin-core.php:758
+msgid "30-Day Money Back"
+msgstr "30 dagen niet-goed-geld-terug"
+
+#: admin-core.php:885
+msgid "30-Day Money Back Guarantee"
+msgstr "30 dagen niet-goed-geld-terug-garantie"
+
+#: admin-core.php:933 admin-core.php:948
+msgid "4 features"
+msgstr "4 functies"
+
+#: admin-core.php:771
+msgid "7 protection modules"
+msgstr "7 beschermingsmodules"
+
+#: admin-core.php:914 admin-core.php:1033
+msgid "8 features"
+msgstr "8 functies"
+
+#: admin-core.php:455
+msgid "<b>PRO</b> unlocks the same right-click lock on <u>any</u> post type you pick - WooCommerce products, listings, portfolios, courses, downloads. Sell on a marketplace? Your product photos and descriptions stop being one right-click away from a competitor."
+msgstr "<b>PRO</b> ontgrendelt dezelfde rechtermuisklik-vergrendeling op <u>elk</u> berichttype dat je kiest - WooCommerce producten, vermeldingen, portfolio's, cursussen, downloads. Verkoop je op een marktplaats? Je productfoto's en beschrijvingen zijn niet langer één rechtermuisklik verwijderd van een concurrent."
+
+#: admin-core.php:787
+msgid "A discount of up to 50% is waiting for you on our website - check the running offer before you buy."
+msgstr "Een korting tot wel 50% wacht op je op onze site - bekijk de uitgevoerde aanbieding voordat je koopt."
+
+#: admin-core.php:922
+msgid "Add a one-click copy button to code blocks without opening selection for the whole page."
+msgstr "Een kopieerknop met één klik toevoegen aan codeblokken zonder de selectie voor de hele pagina te openen."
+
+#: admin-core.php:974
+msgid "Add a signature background band with separate main and top colors and independent transparency values."
+msgstr "Een handtekeningachtergrondband toevoegen met aparte hoofd- en bovenkleuren en onafhankelijke transparantiewaarden."
+
+#: admin-core.php:970
+msgid "Add central text, repeated text and signature text over your images."
+msgstr "Centrale tekst, herhaalde tekst en handtekeningtekst over je afbeeldingen toevoegen."
+
+#: admin-core.php:1010
+msgid "Admin Tools and Workflow"
+msgstr "Beheertools en workflow"
+
+#: admin-core.php:841
+msgid "Admin workflow tools"
+msgstr "Beheerworkflowtools"
+
+#: admin-core.php:824
+msgid "Advanced control and flexibility"
+msgstr "Geavanceerde controle en flexibiliteit"
+
+#: admin-core.php:840
+msgid "Advanced exclusion options"
+msgstr "Geavanceerde uitsluitingsopties"
+
+#: admin-core.php:873
+msgid "Advanced targeting & scheduling"
+msgstr "Geavanceerde targeting en planning"
+
+#: admin-core.php:284
+msgid "Aggressive protection"
+msgstr "Agressieve bescherming"
+
+#: preventer-index.php:325
+msgid "Alert:"
+msgstr "Waarschuwing:"
+
+#: admin-core.php:921
+msgid "Allow selection inside code blocks so visitors can still use your code snippets."
+msgstr "Selectie in codeblokken toestaan zodat bezoekers je codefragmenten nog steeds kunnen gebruiken."
+
+#: admin-core.php:453
+msgid "Any post type"
+msgstr "Elk berichttype"
+
+#: admin-core.php:975
+msgid "Apply image filters to watermarked images: Blur, Grayscale, Negate, Brightness or None."
+msgstr "Afbeeldingsfilters toepassen op afbeeldingen met watermerk: vervagen, grijstinten, negatief, helderheid of geen."
+
+#: admin-core.php:936
+msgid "Apply right-click protection to the content types you pick, using the same dynamic content-type picker."
+msgstr "Rechtermuisknopbescherming toepassen op de contenttypen die je kiest, met dezelfde dynamische contenttypekiezer."
+
+#: admin-core.php:917
+msgid "Apply text-selection protection to any public content type: homepage, archives, categories, tags, taxonomies, author pages, search results, posts, pages, attachments, 404 pages, login pages and WooCommerce pages."
+msgstr "Tekstselectiebescherming toepassen op elk openbaar contenttype: homepage, archieven, categorieën, tags, taxonomieën, auteurspagina's, zoekresultaten, berichten, pagina's, bijlagen, 404-pagina's, loginpagina's en WooCommerce pagina's."
+
+#: admin-core.php:871
+msgid "Automatic watermark colors & image filters"
+msgstr "Automatische watermerkkleuren en afbeeldingsfilters"
+
+#: admin-core.php:811
+msgid "Basic alert messages"
+msgstr "Basiswaarschuwingsberichten"
+
+#: admin-core.php:798
+msgid "Basic protection for your content"
+msgstr "Basisbescherming voor je content"
+
+#: admin-core.php:227
+msgid "Begin your adventure to improve your WordPress website, and win discount codes along the way."
+msgstr "Begin je avontuur om je WordPress site te verbeteren en win onderweg kortingscodes."
+
+#: admin-core.php:874
+msgid "Beta layers: DevTools & extension blocking"
+msgstr "Betalagen: devTools & extensies blokkeren"
+
+#: admin-core.php:1022
+msgid "Beta protections that interrupt open DevTools panels and common copy and paste browser extensions."
+msgstr "Betabeschermingen die geopende DevTools-panelen en veelvoorkomende kopieer- en plakbrowserextensies onderbreken."
+
+#: admin-core.php:918
+msgid "Block Ctrl+A, Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+S, Ctrl+U, Ctrl+P, Print Screen, F12 / DevTools and drag and drop."
+msgstr "Blokkeer Ctrl+A, Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+S, Ctrl+U, Ctrl+P, Print Screen, F12/DevTools en verslepen."
+
+#: admin-core.php:937
+msgid "Block the context menu on images, links, text content, headings, text areas, text fields, empty spaces, videos, code blocks, canvas elements and audio players."
+msgstr "Blokkeer het contextmenu op afbeeldingen, links, tekstcontent, kopteksten, tekstgebieden, tekstvelden, lege ruimtes, video's, codeblokken, canvas-elementen en audiospelers."
+
+#: admin-core.php:839
+msgid "Blocked shortcuts & print protection"
+msgstr "Geblokkeerde sneltoetsen & printbescherming"
+
+#: admin-core.php:772
+msgid "Choose how the premium features are shown"
+msgstr "Hoe de premiumfuncties worden weergegeven kiezen"
+
+#: admin-core.php:1032
+msgid "Compatibility and Platform"
+msgstr "Compatibiliteit en platform"
+
+#: admin-core.php:1038
+msgid "Compatible with all major theme frameworks and all major browsers."
+msgstr "Compatibel met alle grote themaframeworks en alle grote browsers."
+
+#: admin-core.php:1037
+msgid "Compatible with Elementor, SiteOrigin, Beaver Builder, the WordPress preview mode and wpDiscuz."
+msgstr "Compatibel met Elementor, SiteOrigin, beaver Builder, de WordPress voorbeeldmodus en wpDiscuz."
+
+#: admin-core.php:1040
+msgid "Compatible with PHP 8.2 and 8.3, ZeptoJS and the jQuery slim builds."
+msgstr "Compatibel met PHP 8.2 en 8.3, ZeptoJS en de jQuery slim builds."
+
+#: admin-core.php:854
+msgid "COMPLETE"
+msgstr "Afgerond"
+
+#: admin-core.php:1024
+msgid "Contact tab with built-in FAQ, documentation, tutorials and priority support links."
+msgstr "Contacttab met ingebouwde FAQ, documentatie, tutorials en links voor prioriteitsondersteuning."
+
+#: admin-core.php:806 admin-core.php:816
+msgid "Current plan"
+msgstr "Huidig abonnement"
+
+#: preventer-index.php:964
+msgid "Copy Protection"
+msgstr "Kopieerbeveiliging"
+
+#: preventer-index.php:101
+msgid "Context Menu disabled!"
+msgstr "Contextmenu uitgeschakeld!"
+
+#: admin-core.php:812
+msgid "CSS protection layer"
+msgstr "CSS-beschermingslaag"
+
+#: admin-core.php:774
+msgid "Detailed info"
+msgstr "Gedetailleerde info"
+
+#: admin-core.php:809
+msgid "Disable right-click"
+msgstr "Rechtsklikken uitschakelen"
+
+#: admin-core.php:438
+msgid "Disables the right-click pop-up across your homepage so visitors can read, but can't harvest your content."
+msgstr "Schakelt de rechtermuisknop-pop-up op je homepage uit, zodat bezoekers kunnen lezen, maar je content niet kunnen verzamelen."
+
+#: admin-core.php:1122
+msgid "Enjoying the plugin?"
+msgstr "Vind je de plugin leuk?"
+
+#: admin-core.php:392 admin-core.php:397
+msgid "Enter something"
+msgstr "Iets invoeren"
+
+#: preventer-index.php:319
+msgid "error:"
+msgstr "fout:"
+
+#: admin-core.php:823
+msgid "ESSENTIAL"
+msgstr "ESSENTIAL"
+
+#: admin-core.php:1085
+msgid "Every option on this page goes back to its default value. Your current settings will be lost and this cannot be undone."
+msgstr "Elke optie op deze pagina gaat terug naar de standaardwaarde. Je huidige instellingen gaan verloren en dit kan niet ongedaan worden gemaakt."
+
+#: admin-core.php:867
+msgid "Everything in ESSENTIAL"
+msgstr "Alles in ESSENTIAL"
+
+#: admin-core.php:836
+msgid "Everything in FREE"
+msgstr "Alles in FREE"
+
+#: admin-core.php:903
+msgid "Everything in the free version"
+msgstr "Alles in de gratis versie"
+
+#: admin-core.php:1000
+msgid "Exclude CSS classes from selection protection."
+msgstr "CSS-klassen uitsluiten van selectiebeveiliging."
+
+#: admin-core.php:999
+msgid "Exclude images from watermarking by file name or by a fragment of the file name."
+msgstr "Afbeeldingen uitsluiten van watermerken op bestandsnaam of een samenvatting van de bestandsnaam."
+
+#: admin-core.php:998
+msgid "Exclude online services, domains or user agents that must never be blocked."
+msgstr "Onlineservices, domeinen of user agents uitsluiten die nooit geblokkeerd mogen worden."
+
+#: admin-core.php:995
+msgid "Exclude registered WordPress image sizes from watermarking."
+msgstr "Geregistreerde WordPress afbeeldingsformaten uitsluiten van watermerken."
+
+#: admin-core.php:994
+msgid "Exclude selected post types and categories."
+msgstr "Geselecteerde berichttypen en categorieën uitsluiten."
+
+#: admin-core.php:996
+msgid "Exclude single URLs, one per line, including wildcard URLs that end with a slash and a star."
+msgstr "Losse URL's uitsluiten, één per regel, inclusief wildcard-URL's die eindigen op een slash en een sterretje."
+
+#: admin-core.php:993
+msgid "Exclude the user roles you choose from protection."
+msgstr "De gebruikersrollen die je kiest uitsluiten van beveiliging."
+
+#: admin-core.php:989
+msgid "Exclusions and Targeting"
+msgstr "Uitsluitingen en targeting"
+
+#: admin-core.php:1042
+msgid "Extra .htaccess rules block image-grabbing browser extensions and PHP files inside wp-content, except watermark.php."
+msgstr "Extra .htaccess-regels blokkeren browserextensies die afbeeldingen grijpen en PHP bestanden binnen wp-content, behalve watermark.PHP."
+
+#: admin-core.php:967
+msgid "Force watermarking on non-Apache servers when the rewrite rules cannot be applied automatically."
+msgstr "Watermerken forceren op niet-Apache-servers wanneer de rewriteregels niet automatisch toegepast kunnen worden."
+
+#: admin-core.php:797
+msgid "FREE"
+msgstr "GRATIS"
+
+#: admin-core.php:268
+msgid "Free version active"
+msgstr "Gratis versie actief"
+
+#: admin-core.php:855
+msgid "Full protection. Maximum control."
+msgstr "Volledige bescherming. Maximale controle."
+
+#: admin-core.php:868
+msgid "Full watermark protection"
+msgstr "Volledige watermerkbescherming"
+
+#: admin-core.php:478
+msgid "Get the PRO version"
+msgstr "Verkrijg de PRO versie"
+
+#: admin-core.php:1114
+msgid "Help topics"
+msgstr "Helponderwerpen"
+
+#: admin-core.php:872
+msgid "Hotlinked images watermarked too"
+msgstr "Ook hotlinked afbeeldingen krijgen een watermerk"
+
+#: admin-core.php:1111
+msgid "How it works"
+msgstr "Hoe het werkt"
+
+#: admin-core.php:749
+msgid "Image watermarking in the PRO version"
+msgstr "Afbeeldingen watermerken in de PRO versie"
+
+#: admin-core.php:906
+msgid "Included"
+msgstr "Inbegrepen"
+
+#: admin-core.php:1123
+msgid "It takes a minute and helps a lot."
+msgstr "Het kost een minuutje en helpt enorm."
+
+#: admin-core.php:904
+msgid "JavaScript copy protection, right-click protection and CSS protection keep working exactly as they do now. PRO is built on top of them, nothing is taken away."
+msgstr "JavaScript kopieerbeveiliging, rechtsklikbeveiliging en CSS-beveiliging blijven precies zo werken als nu. PRO is er bovenop gebouwd, er wordt niets weggenomen."
+
+#: admin-core.php:979
+msgid "Keep banner-like extreme image sizes out of watermarking with your own ratio and size limits."
+msgstr "Houd bannerachtige extreme afbeeldingsformaten buiten het watermerken met je eigen verhoudings- en groottelimieten."
+
+#: admin-core.php:1023
+msgid "Keep your own custom CSS in the Custom Settings tab."
+msgstr "Behoud je eigen aangepaste CSS in de tab Aangepaste instellingen."
+
+#: admin-core.php:520
+msgid "Keeps working with JavaScript disabled"
+msgstr "Blijft werken met JavaScript uitgeschakeld"
+
+#: admin-core.php:429
+msgid "Kills the right-click context menu on single posts - no \"Save As\", no \"View Source\", no easy theft."
+msgstr "Schakelt het rechtsklikmenu op enkelvoudige berichten uit - geen \"Opslaan als\", geen \"Broncode weergave\", geen makkelijke diefstal."
+
+#: admin-core.php:832 admin-core.php:863
+msgid "Lifetime license"
+msgstr "Levenslange licentie"
+
+#: admin-core.php:1014
+msgid "Light-mode settings interface with tabs for Selection, Right Click, Overlay, Watermark, Exclusion, Custom Settings, Beta and Contact."
+msgstr "Instellingeninterface in lichte modus met tabs voor Selectie, Rechtsklik, Overlay, Watermerk, Uitsluiting, Aangepaste instellingen, Beta en Contact."
+
+#: admin-core.php:740
+msgid "Limited-time discount"
+msgstr "Tijdelijke korting"
+
+#: admin-core.php:870
+msgid "Logo, text and signature watermarking"
+msgstr "Logo, tekst en handtekening watermerken"
+
+#: preventer-index.php:991
+msgid "More Plugins"
+msgstr "Meer plugins"
+
+#: admin-core.php:328
+msgid "More with PRO"
+msgstr "Meer met PRO"
+
+#: admin-core.php:849
+msgid "Most Popular"
+msgstr "Meest populair"
+
+#: admin-core.php:1039
+msgid "Multisite installations are supported."
+msgstr "Multisite-installaties worden ondersteund."
+
+#: admin-core.php:875
+msgid "Multisite support"
+msgstr "Multisite-ondersteuning"
+
+#: admin-core.php:920
+msgid "Custom print-protection output styling with a configurable print-disabled message."
+msgstr "Aangepaste lay-out voor printbeveiligingsuitvoer met een instelbaar bericht voor uitgeschakeld printen."
+
+#: admin-core.php:953
+msgid "Decide what happens when JavaScript is disabled, including hiding the protected content behind your own message."
+msgstr "Bepalen wat er gebeurt als JavaScript is uitgeschakeld, waaronder het verbergen van de beveiligde content achter je eigen bericht."
+
+#: admin-core.php:405
+msgid "Desktop & mobile"
+msgstr "Desktop en mobiel"
+
+#: admin-core.php:16 admin-core.php:28
+msgid "You do not have permission to change these settings."
+msgstr "Je hebt geen toestemming om deze instellingen te wijzigen."
+
+#: activity-panel.php:532 admin-core.php:713 admin-core.php:1080
+#: deactivation-survey.php:215
+msgid "Close"
+msgstr "Sluiten"
+
+#: deactivation-survey.php:242
+msgid "Skip &amp; deactivate"
+msgstr "Overslaan &amp; deactiveren"
+
+#: deactivation-survey.php:239
+msgid "Take the survey &amp; claim my free month"
+msgstr "Doe mee aan de enquête en claim mijn gratis maand"
+
+#. translators: %s: the highlighted "FREE one month subscription to our PRO
+#. version" reward.
+#: deactivation-survey.php:230
+msgid "completing this survey accurately qualifies you to receive a %s, on the house!"
+msgstr "deze enquête nauwkeurig invullen kwalificeert je om een %s te ontvangen, gratis!"
+
+#: deactivation-survey.php:226
+msgid "A thank you from us:"
+msgstr "Bedankt van ons:"
+
+#: deactivation-survey.php:231
+msgid "FREE one month subscription to our PRO version"
+msgstr "GRATIS een maand abonnement op onze Pro versie"
+
+#: deactivation-survey.php:220
+msgid "Before you go, may we ask why?"
+msgstr "Voordat je gaat, mogen we vragen waarom?"
+
+#: deactivation-survey.php:224
+msgid "We are sorry to see you deactivate WP Content Copy Protection. Telling us what went wrong takes less than a minute, and it is the fastest way for us to fix it, for you and for everyone else."
+msgstr "We zien dat je WP Content Copy Protection deactiveert. Ons vertellen wat er mis ging duurt minder dan een minuut, en het is de snelste manier voor ons om het te repareren, voor je en voor iedereen anders."
+
+#: admin-core.php:1068
+msgid "This is a preview message (do not forget to save changes)"
+msgstr "Dit is een voorbeeld bericht (vergeet niet om de wijzigingen op te slaan)"
+
+#: admin-core.php:1068
+msgid "Preview alert message"
+msgstr "Bekijk voorbeeld waarschuwingsbericht"
+
+#: admin-core.php:1067
+msgid "Restore defaults"
+msgstr "Standaardwaarden herstellen"
+
+#: admin-core.php:762
+msgid "See it now"
+msgstr "Bekijk het nu"
+
+#: admin-core.php:742
+msgid "Crazy discount offer is now running for a limited time!! You might love it"
+msgstr "Gekke korting aanbieding loopt nu voor een beperkte tijd!! Je zou er van kun houden"
+
+#: admin-core.php:373
+msgid "Hidden"
+msgstr "Verborgen"
+
+#: admin-core.php:372
+msgid "Visible"
+msgstr "Zichtbaar"
+
+#: admin-core.php:367
+msgid "Plugin icon on top admin bar"
+msgstr "Plugin pictogram boven aan de beheer balk"
+
+#: preventer-index.php:944
+msgid "Copy Protection & No right click"
+msgstr "Kopieerbeveiliging & geen rechtsklikken"
+
+#: preventer-index.php:941
+msgid "Protection"
+msgstr "Bescherming"
+
+#: preventer-index.php:657
+msgid "Go PRO"
+msgstr "PRO gaan"
+
+#: notifications.php:147
+msgid "Hide Forever"
+msgstr "Voor altijd verbergen"
+
+#: notifications.php:146
+msgid "Will Rate Later"
+msgstr "Zal later waarderen"
+
+#: notifications.php:145
+msgid "I've already left a review"
+msgstr "Ik heb al een beoordeling achtergelaten"
+
+#: notifications.php:144
+msgid "Sure! I'd love to!"
+msgstr "Zeker! Ik zou graag!"
+
+#: notifications.php:141
+msgid "Leave A Review?"
+msgstr "Laat een beoordeling achter?"
+
+#: admin-core.php:1069
+msgid "Save Settings"
+msgstr "Instellingen opslaan"
+
+#: admin-core.php:283
+msgid "Full watermarking"
+msgstr "Volledige watermerken"
+
+#: admin-core.php:514
+msgid "Protect your static pages by CSS tricks"
+msgstr "Bescherm je statische pagina's met CSS-trucs"
+
+#: admin-core.php:510
+msgid "<b>Pages</b> Protection by CSS"
+msgstr "<b>Pagina's</b> bescherming door CSS"
+
+#: admin-core.php:504
+msgid "Protect your single posts by CSS tricks"
+msgstr "Bescherm je afzonderlijke berichten met CSS-trucs"
+
+#: admin-core.php:501
+msgid "<b>Posts</b> Protection by CSS"
+msgstr "<b>Berichten</b> bescherming door CSS"
+
+#: admin-core.php:497
+msgid "Protect your Homepage by CSS tricks"
+msgstr "Bescherm je homepagina met CSS-trucs"
+
+#: admin-core.php:495
+msgid "<b>Home Page</b> Protection by CSS"
+msgstr "<b>Homepage</b> bescherming door CSS"
+
+#: admin-core.php:491
+msgid "In this protection layer your website will be protected by some <u>CSS</u> tricks that will word even if <u>JavaScript</u> is disabled from the browser settings"
+msgstr "In deze beschermingslaag wordt je site beschermd door enkele <u> CSS </u> -trucs die een woord zullen geven, zelfs als <u> JavaScript </u> is uitgeschakeld in de browserinstellingen"
+
+#: admin-core.php:489
+msgid "Premium Layer 3"
+msgstr "Premium laag 3"
+
+#: admin-core.php:488
+msgid "Protection by CSS Techniques"
+msgstr "Bescherming door CSS-technieken"
+
+#: admin-core.php:476
+msgid "Preview & Pricing"
+msgstr "Voorbeeld en prijzen"
+
+#: admin-core.php:445
+msgid "Static pages"
+msgstr "Statische pagina's"
+
+#: admin-core.php:436
+msgid "HomePage"
+msgstr "Homepage "
+
+#: activity.php:703 admin-core.php:427
+msgid "Posts"
+msgstr "Berichten"
+
+#: admin-core.php:424 admin-core.php:433 admin-core.php:442 admin-core.php:451
+msgid "Disable <u>RightClick</u> on"
+msgstr "<u> Rechts klikken </u> uitschakelen op"
+
+#: admin-core.php:420
+msgid "In this protection layer your visitors will be able to <u>right click</u> on a specific page elements only (such as Links as an example)"
+msgstr "In deze beschermingslaag kunnen je bezoekers <u> alleen met de rechtermuisknop </u> klikken op specifieke pagina-elementen (zoals links als voorbeeld)"
+
+#: admin-core.php:418
+msgid "Premium Layer 2"
+msgstr "Premium laag 2"
+
+#: admin-core.php:417
+msgid "Copy Protection on RightClick"
+msgstr "Kopieerbeveiliging bij rechtsklikken"
+
+#: admin-core.php:396
+msgid "Print preview message"
+msgstr "Afdruk voorbeeldbericht"
+
+#: admin-core.php:391
+msgid "Selection disabled message"
+msgstr "Selectie uitgeschakeld bericht"
+
+#: admin-core.php:387
+msgid "If <u>Yes</u>, The protection functions will be inactive for the admin when he is logged in"
+msgstr "Indien <u> Ja </u>, zullen de beveiligingsfuncties niet actief zijn voor de admin wanneer hij is ingelogd"
+
+#: admin-core.php:385 admin-core.php:512
+msgid "Premium"
+msgstr "Premium"
+
+#: admin-core.php:383
+msgid "Exclude <u>Admin</u> from protection"
+msgstr "<u> Admin </u> uitsluiten van bescherming"
+
+#: admin-core.php:361
+msgid "Static page's protection"
+msgstr "Bescherming van statische pagina's"
+
+#: admin-core.php:357
+msgid "Don't copy any thing! even from my homepage"
+msgstr "Kopieer niets! zelfs niet vanaf mijn homepage"
+
+#: admin-core.php:355
+msgid "Homepage protection by <u>JavaScript</u>"
+msgstr "Bescherming van de homepage door <u> JavaScript </u>"
+
+#: admin-core.php:351
+msgid "For single posts content"
+msgstr "Voor inhoud met één bericht"
+
+#: admin-core.php:219
+msgid "Disabled"
+msgstr "Uitgeschakeld"
+
+#: admin-core.php:218
+msgid "Enabled"
+msgstr "Ingeschakeld"
+
+#: admin-core.php:349
+msgid "Posts protection by <u>JavaScript</u>"
+msgstr "Beveiliging van berichten door <u> JavaScript </u>"
+
+#: admin-core.php:343
+msgid "Basic Layer"
+msgstr "Basislaag"
+
+#: admin-core.php:342
+msgid "Copy Protection using JavaScript"
+msgstr "Kopieerbeveiliging met JavaScript"
+
+#: admin-core.php:314
+msgid "Main Settings"
+msgstr "Belangrijkste instellingen"
+
+#: admin-core.php:232
+msgid "Start it!"
+msgstr "Begin het!"
+
+#: admin-core.php:226
+msgid "WP Content Protection Plugin Group"
+msgstr "WP Inhoud Protection Plugin Group"
+
+#: admin-core.php:233 preventer-index.php:844 preventer-index.php:846
+#: upgrade-hint.php:150
+msgid "Dismiss"
+msgstr "Sluiten"
+
+#: preventer-index.php:654 preventer-index.php:971
+msgid "Settings"
+msgstr "Instellingen"
+
+#. Author URI of the plugin
+#: preventer-index.php
+msgid "http://www.wp-buy.com/"
+msgstr "http://www.wp-buy.com/"
+
+#. Author of the plugin
+#: preventer-index.php
+msgid "wp-buy"
+msgstr "wp-buy"
+
+#: preventer-index.php:841
+msgid "Upgrade Now"
+msgstr "Nu upgraden"
+
+#. Plugin Name of the plugin
+#: preventer-index.php
+msgid "WP Content Copy Protection & No Right Click"
+msgstr "WP Content Copy Protection & No Right Click"
+
+#: notifications.php:142
+msgid "We hope you've enjoyed using WP copy Protection :) Would you mind taking a few minutes to write a review on WordPress.org?<br>Just writing simple \"thank you\" will make us happy!"
+msgstr "We hopen dat je hebt genoten van het gebruik van WP copy Protection :) Wil je een paar minuten de tijd nemen om een ​​beoordeling te schrijven op WordPress.org? <br> Alleen al het schrijven van \"bedankt\" zal ons gelukkig maken!"
+
+#: admin-core.php:363
+msgid "Use Premium Settings tab to customize more options"
+msgstr "Gebruik de tab Premium instellingen om meer opties aan te passen"
+
+#. Description of the plugin
+#: preventer-index.php
+msgid "This wp plugin protect the posts content from being copied by any other web site author , you dont want your content to spread without your permission!!"
+msgstr "Deze wp plugin beschermt de inhoud van de berichten tegen kopiëren door een andere site auteur, je wil niet dat je inhoud wordt verspreid zonder je toestemming!!"
+
+#: admin-core.php:379
+msgid "Show/Hide the plugin icon on the top admin bar"
+msgstr "Toon/verberg het plugin pictogram boven aan de toolbar"
+
+#: admin-core.php:345
+msgid "This is the basic protection layer that uses <u>JavaScript</u> to protect the posts, home page content from being copied by any other web site author."
+msgstr "Dit is de basisbeveiligingslaag die gebruikmaakt van <u>JavaScript</u> om de berichten en de inhoud van de voorpagina te beschermen tegen kopiëren door andere site-eigenaren."
+
+#: preventer-index.php:683
+msgid "You are running WP Content Copy Protection & No Right Click (free). To get more features, you can "
+msgstr "Je gebruikt WP Content Copy Protection & No Right Click (gratis). Om meer functies te krijgen, kun je "
+
+#. Plugin URI of the plugin
+#: preventer-index.php
+msgid "https://wordpress.org/plugins/wp-content-copy-protector/"
+msgstr "https://wordpress.org/plugins/wp-content-copy-protector/"
+
+#: admin-core.php:769
+msgid "Premium features"
+msgstr "Premium functies"
+
+#: admin-core.php:463
+msgid "Remaining premium options preview"
+msgstr "Voorbeeld van resterende premiumopties"

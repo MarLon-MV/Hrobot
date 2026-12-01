@@ -1,0 +1,9 @@
+	@unlink( $freemius_path );
+}
+
+// Restore target-site backup operation logs and append restore completion row.
+$backup_logs_path = rtrim( $temp_dir, '/\\' ) . DIRECTORY_SEPARATOR . '.backup_logs_preserve.json';
+asenha_restore_preserved_backup_logs( $mysqli, $db_prefix, $backup_logs_path );
+asenha_restore_insert_restore_completed_log( $mysqli, $db_prefix, $state );
+
+// Reset rewrite rules so WordPress regenerates them on next request.

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<wpml-config>
+  <!--
+    ASE keeps its internal definition post types static here.
+    Site-specific ASE Custom Post Types, Custom Taxonomies, and CFG field metadata
+    are auto-synced to wp-content/ase/wpml-config.xml by the WPML bridge.
+  -->
+  <custom-types>
+    <custom-type translate="0">asenha_cpt</custom-type>
+    <custom-type translate="0">asenha_ctax</custom-type>
+    <custom-type translate="0">asenha_cfgroup</custom-type>
+    <custom-type translate="0">options_page_config</custom-type>
+    <custom-type translate="0">asenha_options_page</custom-type>
+  </custom-types>
+  <taxonomies>
+    <taxonomy translate="1">asenha-media-category</taxonomy>
+  </taxonomies>
+</wpml-config>

@@ -1,0 +1,8 @@
+/**
+ * ASE Emergency SQLite DB Runner Script
+ *
+ * Isolated WordPress bootstrap for SQLite database import during emergency restore.
+ * Do not add helpers that collide with WordPress core function names.
+ *
+ * Delete this file after restore. Emergency restore removes it on finish or fail.
+ */

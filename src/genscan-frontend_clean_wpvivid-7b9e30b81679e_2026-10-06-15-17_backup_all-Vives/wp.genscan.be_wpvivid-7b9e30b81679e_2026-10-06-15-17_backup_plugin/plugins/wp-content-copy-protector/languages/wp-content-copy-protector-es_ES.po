@@ -1,0 +1,2218 @@
+# Copyright (C) 2026 wp-buy
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Content Copy Protection & No Right Click 4.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-content-copy-protector\n"
+"POT-Creation-Date: 2026-09-14 20:33+0000\n"
+"PO-Revision-Date: 2026-09-14 14:36+0000\n"
+"Last-Translator: WP Localization Team\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP Content Copy Protection i18n Builder\n"
+
+#: activity-panel.php:41
+msgid "about the same"
+msgstr "más o menos igual"
+
+#: activity-panel.php:50
+msgid "more than the previous period"
+msgstr "más que el periodo anterior"
+
+#: activity-panel.php:50
+msgid "less than the previous period"
+msgstr "menos que el periodo anterior"
+
+#: activity-panel.php:63
+msgid "Protection activity is switched off"
+msgstr "La actividad de protección está desactivada"
+
+#: activity-panel.php:65
+msgid "Switch it on to see how often visitors run into your copy protection, which pages draw the most attention and whether it is your text or your images they reach for. It stores counts only - no personal data."
+msgstr "Actívala para ver con qué frecuencia los visitantes se topan con tu protección de copia, qué páginas atraen más atención y si buscan más tus textos o tus imágenes. Solo guarda recuentos, sin datos personales."
+
+#: activity-panel.php:68
+msgid "Switch on activity insights"
+msgstr "Activar estadísticas de actividad"
+
+#: activity-panel.php:95
+msgid "Protection activity"
+msgstr "Actividad de protección"
+
+#: activity-panel.php:96 activity-panel.php:225 admin-bar-insights.php:514
+msgid "Last 7 days"
+msgstr "Últimos 7 días"
+
+#: activity-panel.php:97 admin-core.php:551
+msgid "Time range"
+msgstr "Periodo"
+
+#: activity-panel.php:98 admin-core.php:552
+msgid "7 days"
+msgstr "7 días"
+
+#: activity-panel.php:99 admin-core.php:553
+msgid "30 days"
+msgstr "30 días"
+
+#: activity-panel.php:100 admin-core.php:554
+msgid "90 days"
+msgstr "90 días"
+
+#: activity-panel.php:101
+msgid "12 months"
+msgstr "12 meses"
+
+#: activity-panel.php:108
+msgid "Your protection is on. Nobody ran into it in the last 7 days."
+msgstr "Tu protección está activa. Nadie se ha topado con ella en los últimos 7 días."
+
+#: activity-panel.php:112
+msgid "%1$s visit ran into your copy protection in the last 7 days - %2$s%% more than the 7 days before."
+msgid_plural "%1$s visits ran into your copy protection in the last 7 days - %2$s%% more than the 7 days before."
+msgstr[0] "%1$s visita se topó con tu protección de copia en los últimos 7 días, un %2$s%% más que los 7 días anteriores."
+msgstr[1] "%1$s visitas se toparon con tu protección de copia en los últimos 7 días, un %2$s%% más que los 7 días anteriores."
+
+#: activity-panel.php:114
+msgid "%1$s visit ran into your copy protection in the last 7 days - %2$s%% less than the 7 days before."
+msgid_plural "%1$s visits ran into your copy protection in the last 7 days - %2$s%% less than the 7 days before."
+msgstr[0] "%1$s visita se topó con tu protección de copia en los últimos 7 días, un %2$s%% menos que los 7 días anteriores."
+msgstr[1] "%1$s visitas se toparon con tu protección de copia en los últimos 7 días, un %2$s%% menos que los 7 días anteriores."
+
+#: activity-panel.php:116
+msgid "%1$s visit ran into your copy protection in the last 7 days - about the same as the 7 days before."
+msgid_plural "%1$s visits ran into your copy protection in the last 7 days - about the same as the 7 days before."
+msgstr[0] "%1$s visita se topó con tu protección de copia en los últimos 7 días, más o menos igual que los 7 días anteriores."
+msgstr[1] "%1$s visitas se toparon con tu protección de copia en los últimos 7 días, más o menos igual que los 7 días anteriores."
+
+#: activity-panel.php:118
+msgid "%1$s visit ran into your copy protection in the last 7 days."
+msgid_plural "%1$s visits ran into your copy protection in the last 7 days."
+msgstr[0] "%1$s visita se topó con tu protección de copia en los últimos 7 días."
+msgstr[1] "%1$s visitas se toparon con tu protección de copia en los últimos 7 días."
+
+#: activity-panel.php:134
+msgid "Since your last visit (%s):"
+msgstr "Desde tu última visita (%s):"
+
+#. translators: 1: number of visits, 2: number of interactions, 3: number of pages.
+#: activity-panel.php:140
+msgid "%1$s new visit with blocked actions - %2$s interactions on %3$s pages."
+msgid_plural "%1$s new visits with blocked actions - %2$s interactions on %3$s pages."
+msgstr[0] "%1$s visita nueva con acciones bloqueadas: %2$s interacciones en %3$s páginas."
+msgstr[1] "%1$s visitas nuevas con acciones bloqueadas: %2$s interacciones en %3$s páginas."
+
+#: activity-panel.php:146
+msgid "nothing new yet."
+msgstr "nada nuevo todavía."
+
+#: activity-panel.php:157
+msgid "Recording started on %s, so this period is not complete yet. Comparisons appear once there are two full weeks to compare."
+msgstr "El registro empezó el %s, así que este periodo aún no está completo. Las comparaciones aparecerán cuando haya dos semanas completas para comparar."
+
+#: activity-panel.php:165
+msgid "Longer history is part of PRO"
+msgstr "El historial ampliado es parte de PRO"
+
+#: activity-panel.php:166
+msgid "See 30 days, 90 days or 12 months of activity, spot seasonal peaks and follow how each page trends over time."
+msgstr "Consulta 30 días, 90 días o 12 meses de actividad, detecta picos estacionales y sigue la evolución de cada página."
+
+#: activity-panel.php:168
+msgid "See PRO"
+msgstr "Ver PRO"
+
+#: activity-panel.php:180
+msgid "Quiet week - your protection is on and watching"
+msgstr "Semana tranquila: tu protección está activa y vigilando"
+
+#: activity-panel.php:181
+msgid "Very few visits ran into your protection in the last 7 days. That is normal for a newer or smaller site: this page fills up as your content gets more visitors, and you will see here the moment it does."
+msgstr "Muy pocas visitas se toparon con tu protección en los últimos 7 días. Es normal en un sitio nuevo o pequeño: esta página se irá llenando a medida que tu contenido reciba más visitantes, y lo verás aquí en cuanto ocurra."
+
+#: activity-panel.php:186
+msgid "Last blocked action: %1$s, on \"%2$s\"."
+msgstr "Última acción bloqueada: %1$s, en «%2$s»."
+
+#: activity-panel.php:198 activity-panel.php:556
+msgid "Visits with blocked actions"
+msgstr "Visitas con acciones bloqueadas"
+
+#: activity-panel.php:203
+msgid "Blocked interactions"
+msgstr "Interacciones bloqueadas"
+
+#: activity-panel.php:207
+msgid "Pages with activity"
+msgstr "Páginas con actividad"
+
+#: activity-panel.php:211
+msgid "One visit counts once, however many times the visitor clicked. A blocked action is not necessarily an attempt to steal."
+msgstr "Una visita cuenta una sola vez, sin importar cuántas veces haga clic el visitante. Una acción bloqueada no es necesariamente un intento de robo."
+
+#: activity-panel.php:217
+msgid "Visits with blocked actions per day"
+msgstr "Visitas con acciones bloqueadas por día"
+
+#: activity-panel.php:218
+msgid "Show the daily activity as"
+msgstr "Mostrar la actividad diaria como"
+
+#: activity-panel.php:219 admin-core.php:599
+msgid "Chart"
+msgstr "Gráfico"
+
+#: activity-panel.php:220 admin-core.php:600
+msgid "Table"
+msgstr "Tabla"
+
+#: activity-panel.php:226
+msgid "The 7 days before"
+msgstr "Los 7 días anteriores"
+
+#: activity-panel.php:236 error-monitor.php:662
+msgid "Day"
+msgstr "Día"
+
+#: activity-panel.php:237 activity-panel.php:287
+msgid "Visits"
+msgstr "Visitas"
+
+#: activity-panel.php:280 activity.php:1100
+msgid "Most interacted-with protected content"
+msgstr "Contenido protegido con más interacciones"
+
+#: activity-panel.php:286 activity-panel.php:422
+msgid "Content"
+msgstr "Contenido"
+
+#: activity-panel.php:288
+msgid "Interactions"
+msgstr "Interacciones"
+
+#. translators: %s: action type, e.g. "Right-clicks".
+#: activity-panel.php:315
+msgid "mostly %s"
+msgstr "sobre todo %s"
+
+#: activity-panel.php:335
+msgid "Text or images?"
+msgstr "¿Textos o imágenes?"
+
+#: activity-panel.php:340
+msgid "Text (selecting & copy shortcuts)"
+msgstr "Texto (selección y atajos de copia)"
+
+#: activity-panel.php:341
+msgid "Images"
+msgstr "Imágenes"
+
+#: activity-panel.php:342
+msgid "Right-clicks elsewhere"
+msgstr "Clics derechos en otros elementos"
+
+#: activity-panel.php:345
+msgid "Printing"
+msgstr "Impresión"
+
+#: activity-panel.php:353
+msgid "Visitors mostly reach for your text."
+msgstr "Los visitantes buscan sobre todo tus textos."
+
+#: activity-panel.php:355
+msgid "Visitors mostly reach for your images."
+msgstr "Los visitantes buscan sobre todo tus imágenes."
+
+#: activity-panel.php:357
+msgid "Your text and your images draw about the same attention."
+msgstr "Tus textos y tus imágenes reciben una atención similar."
+
+#: activity-panel.php:386
+msgid "Busiest day: %1$s, with %2$s visit."
+msgid_plural "Busiest day: %1$s, with %2$s visits."
+msgstr[0] "Día con más actividad: %1$s, con %2$s visita."
+msgstr[1] "Día con más actividad: %1$s, con %2$s visitas."
+
+#: activity-panel.php:398
+msgid "Based on your activity"
+msgstr "Según tu actividad"
+
+#: activity-panel.php:404
+msgid "Not now"
+msgstr "Ahora no"
+
+#: activity-panel.php:415
+msgid "What your protection covers"
+msgstr "Qué cubre tu protección"
+
+#: activity-panel.php:416
+msgid "Change settings"
+msgstr "Cambiar ajustes"
+
+#: activity-panel.php:423
+msgid "Selection & shortcuts"
+msgstr "Selección y atajos"
+
+#: activity-panel.php:424
+msgid "Right-click"
+msgstr "Clic derecho"
+
+#: activity-panel.php:425
+msgid "CSS layer"
+msgstr "Capa CSS"
+
+#: activity-panel.php:436
+msgid "%s published"
+msgstr "%s publicados"
+
+#: activity-panel.php:443 admin-core.php:654 admin-core.php:663 admin-core.php:681
+msgid "On"
+msgstr "Activado"
+
+#: activity-panel.php:445 admin-core.php:656 admin-core.php:665 admin-core.php:683
+msgid "Off"
+msgstr "Desactivado"
+
+#: activity-panel.php:462
+msgid "Activity insights & privacy"
+msgstr "Estadísticas de actividad y privacidad"
+
+#: activity-panel.php:472
+msgid "Record protection activity"
+msgstr "Registrar la actividad de protección"
+
+#: activity-panel.php:473
+msgid "Counts blocked actions on your protected pages."
+msgstr "Cuenta las acciones bloqueadas en tus páginas protegidas."
+
+#: activity-panel.php:480
+msgid "New activity count in the admin menu"
+msgstr "Contador de actividad nueva en el menú de administración"
+
+#: activity-panel.php:481
+msgid "A small number next to \"Copy Protection\" until you open this page."
+msgstr "Un pequeño número junto a «Protección de copia» hasta que abras esta página."
+
+#: activity-panel.php:488
+msgid "Weekly email summary"
+msgstr "Resumen semanal por correo"
+
+#: activity-panel.php:492
+msgid "Every Monday to %s, only in weeks with activity."
+msgstr "Cada lunes a %s, solo en semanas con actividad."
+
+#: activity-panel.php:494
+msgid "Send me a preview"
+msgstr "Enviarme una vista previa"
+
+#: activity-panel.php:502
+msgid "Delete this data when the plugin is deleted"
+msgstr "Eliminar estos datos al borrar el plugin"
+
+#: activity-panel.php:503
+msgid "Off by default: deleting the plugin leaves everything it recorded on your site, so a later install picks the history up again. Switch it on and deleting the plugin also drops the activity table for good."
+msgstr "Desactivado por defecto: al borrar el plugin, todo lo registrado permanece en tu sitio, de modo que una instalación posterior retoma el historial. Si lo activas, borrar el plugin también elimina definitivamente la tabla de actividad."
+
+#: activity-panel.php:509
+msgid "No IP addresses, cookies or personal data are stored - only counts per page and hour."
+msgstr "No se guardan direcciones IP, cookies ni datos personales: solo recuentos por página y por hora."
+
+#: activity-panel.php:510
+msgid "Your own visits are not counted while you are logged in as an editor or admin."
+msgstr "Tus propias visitas no se cuentan mientras hayas iniciado sesión como editor o administrador."
+
+#: activity-panel.php:513
+msgid "A single visit counts each kind of action at most %s times."
+msgstr "Una misma visita cuenta cada tipo de acción como máximo %s veces."
+
+#: activity-panel.php:515
+msgid "Nothing is sent until something is blocked, and then only once per visit - page speed is not affected."
+msgstr "No se envía nada hasta que se bloquea algo, y entonces solo una vez por visita: la velocidad de la página no se ve afectada."
+
+#: activity-panel.php:518
+msgid "Everything stays in your own database and is deleted after %s days."
+msgstr "Todo se queda en tu propia base de datos y se elimina a los %s días."
+
+#: activity-panel.php:524
+msgid "Right-clicks and copy shortcuts are ordinary browser habits too - these numbers show attention to your content, not proof of theft."
+msgstr "Los clics derechos y los atajos de copia también son hábitos normales de navegación: estas cifras muestran interés por tu contenido, no pruebas de robo."
+
+#: activity-panel.php:525
+msgid "Delete recorded activity"
+msgstr "Eliminar la actividad registrada"
+
+#: activity-panel.php:532 admin-core.php:713 admin-core.php:1080 deactivation-survey.php:215
+msgid "Close"
+msgstr "Cerrar"
+
+#: activity-panel.php:536
+msgid "Delete all recorded activity?"
+msgstr "¿Eliminar toda la actividad registrada?"
+
+#: activity-panel.php:537
+msgid "Every count collected so far is removed and the history starts again from today. Your protection settings are not touched. This cannot be undone."
+msgstr "Se eliminan todos los recuentos recopilados hasta ahora y el historial vuelve a empezar desde hoy. Tus ajustes de protección no se modifican. Esta acción no se puede deshacer."
+
+#: activity-panel.php:539 admin-core.php:724 admin-core.php:1087
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: activity-panel.php:540
+msgid "Yes, delete activity"
+msgstr "Sí, eliminar la actividad"
+
+#: activity-panel.php:551
+msgid "Saving…"
+msgstr "Guardando…"
+
+#: activity-panel.php:552
+msgid "Saved"
+msgstr "Guardado"
+
+#: activity-panel.php:553
+msgid "Could not save. Reload the page and try again."
+msgstr "No se pudo guardar. Recarga la página e inténtalo de nuevo."
+
+#: activity-panel.php:554
+msgid "Sending…"
+msgstr "Enviando…"
+
+#: activity-panel.php:555
+msgid "Activity deleted"
+msgstr "Actividad eliminada"
+
+#: activity-panel.php:557
+msgid "7 days before"
+msgstr "7 días antes"
+
+#: activity-panel.php:559
+msgid "Visits with blocked actions per day, last 7 days. Use the arrow keys to read each day."
+msgstr "Visitas con acciones bloqueadas por día, últimos 7 días. Usa las flechas del teclado para leer cada día."
+
+#: activity.php:66
+msgid "Content selections"
+msgstr "Selecciones de contenido"
+
+#: activity.php:67
+msgid "Right-clicks"
+msgstr "Clics derechos"
+
+#: activity.php:68
+msgid "Image interactions"
+msgstr "Interacciones con imágenes"
+
+#: activity.php:69
+msgid "Keyboard copy shortcuts"
+msgstr "Atajos de teclado de copia"
+
+#: activity.php:70
+msgid "Print attempts"
+msgstr "Intentos de impresión"
+
+#: activity.php:226
+msgid "Once a week"
+msgstr "Una vez a la semana"
+
+#: activity.php:592
+msgid "Homepage"
+msgstr "Página de inicio"
+
+#: activity.php:593
+msgid "Archives & listings"
+msgstr "Archivos y listados"
+
+#: activity.php:594
+msgid "Search results"
+msgstr "Resultados de búsqueda"
+
+#: activity.php:595
+msgid "\"Not found\" pages"
+msgstr "Páginas «no encontrado»"
+
+#: activity.php:599
+msgid "Site page"
+msgstr "Página del sitio"
+
+#: activity.php:606
+msgid "Deleted content #%d"
+msgstr "Contenido eliminado #%d"
+
+#: activity.php:613
+msgid "(no title)"
+msgstr "(sin título)"
+
+#: activity.php:703 admin-core.php:427
+msgid "Posts"
+msgstr "Entradas"
+
+#: activity.php:712
+msgid "Pages"
+msgstr "Páginas"
+
+#: activity.php:722
+msgid "Homepage & archives"
+msgstr "Página de inicio y archivos"
+
+#: activity.php:748 admin-bar-insights.php:691
+msgid "Images received %s protected interactions this week"
+msgstr "Las imágenes recibieron %s interacciones protegidas esta semana"
+
+#: activity.php:749
+msgid "Your current protection blocks basic image interactions such as right-click and drag. It cannot stop a screenshot. A watermark keeps your name on your images wherever they end up."
+msgstr "Tu protección actual bloquea las interacciones básicas con imágenes, como el clic derecho y arrastrar. No puede evitar una captura de pantalla. Una marca de agua mantiene tu nombre en tus imágenes, acaben donde acaben."
+
+#: activity.php:750
+msgid "Watermark your images with PRO"
+msgstr "Añade marca de agua a tus imágenes con PRO"
+
+#: activity.php:763
+msgid "\"%1$s\" drew %2$s%% of this week's activity"
+msgstr "«%1$s» concentró el %2$s%% de la actividad de esta semana"
+
+#: activity.php:764
+msgid "In the free version every page gets the same protection. PRO lets you give a single page or post a stronger protection level, straight from the admin bar."
+msgstr "En la versión gratuita todas las páginas reciben la misma protección. PRO te permite dar a una página o entrada concreta un nivel de protección más alto, directamente desde la barra de administración."
+
+#: activity.php:765
+msgid "See per-page protection in PRO"
+msgstr "Ver la protección por página en PRO"
+
+#: activity.php:775 admin-bar-insights.php:695
+msgid "%s copy shortcuts were blocked this week"
+msgstr "Esta semana se bloquearon %s atajos de copia"
+
+#: activity.php:776
+msgid "The free version blocks Ctrl+A, C, X, V, S and U. PRO also covers Ctrl+P, Print Screen and F12 / DevTools, with your own message for each."
+msgstr "La versión gratuita bloquea Ctrl+A, C, X, V, S y U. PRO también cubre Ctrl+P, Impr Pant y F12 / DevTools, con tu propio mensaje para cada uno."
+
+#: activity.php:777
+msgid "See shortcut protection in PRO"
+msgstr "Ver la protección de atajos en PRO"
+
+#: activity.php:827
+msgid "%s ago"
+msgstr "hace %s"
+
+#: activity.php:877
+msgid "%s new visit with blocked actions"
+msgid_plural "%s new visits with blocked actions"
+msgstr[0] "%s visita nueva con acciones bloqueadas"
+msgstr[1] "%s visitas nuevas con acciones bloqueadas"
+
+#: activity.php:915
+msgid "WP Content Copy Protection: your Protection Center is ready"
+msgstr "WP Content Copy Protection: tu Centro de protección está listo"
+
+#. translators: %s: number of visits.
+#: activity.php:920
+msgid "More than %s visits have already run into your copy protection. See which pages draw the most copy attempts, what visitors tried to do and how it changes week by week."
+msgstr "Más de %s visitas ya se han topado con tu protección de copia. Mira qué páginas atraen más intentos de copia, qué intentaron hacer los visitantes y cómo cambia semana a semana."
+
+#: activity.php:925 activity.php:1032 activity.php:1111 admin-bar-insights.php:751
+msgid "Open Protection Center"
+msgstr "Abrir el Protection Center"
+
+#: activity.php:979
+msgid "Content protection activity"
+msgstr "Actividad de protección de contenido"
+
+#: activity.php:1008
+msgid "Protection is on. No blocked copy-related actions in the last 7 days."
+msgstr "La protección está activa. No hubo acciones de copia bloqueadas en los últimos 7 días."
+
+#: activity.php:1012 admin-bar-insights.php:548
+msgid "visits with blocked actions, last 7 days"
+msgstr "visitas con acciones bloqueadas, últimos 7 días"
+
+#: activity.php:1017 activity.php:1085
+msgid "%1$s blocked interactions on %2$s pages"
+msgstr "%1$s interacciones bloqueadas en %2$s páginas"
+
+#: activity.php:1021 activity.php:1073
+msgid "%s%% more than the week before"
+msgstr "un %s%% más que la semana anterior"
+
+#: activity.php:1021 activity.php:1073
+msgid "%s%% less than the week before"
+msgstr "un %s%% menos que la semana anterior"
+
+#. translators: 1: site name, 2: number of visits.
+#: activity.php:1065
+msgid "[%1$s] Content protection this week: %2$s visit with blocked copy actions"
+msgid_plural "[%1$s] Content protection this week: %2$s visits with blocked copy actions"
+msgstr[0] "[%1$s] Protección de contenido esta semana: %2$s visita con acciones de copia bloqueadas"
+msgstr[1] "[%1$s] Protección de contenido esta semana: %2$s visitas con acciones de copia bloqueadas"
+
+#: activity.php:1079
+msgid "Protection activity - last 7 days"
+msgstr "Actividad de protección - últimos 7 días"
+
+#: activity.php:1081
+msgid "visits ran into your copy protection"
+msgstr "visitas se toparon con tu protección de copia"
+
+#: activity.php:1113
+msgid "A blocked action is not necessarily an attempt to steal: it counts a visit where someone right-clicked, tried to select or copy, or tried to print protected content. No personal data about your visitors was collected."
+msgstr "Una acción bloqueada no es necesariamente un intento de robo: cuenta una visita en la que alguien hizo clic derecho, intentó seleccionar o copiar, o intentó imprimir contenido protegido. No se recopilaron datos personales de tus visitantes."
+
+#: activity.php:1114
+msgid "You receive this because the weekly summary is switched on in WP Content Copy Protection. Switch it off in the Protection Center."
+msgstr "Recibes este correo porque el resumen semanal está activado en WP Content Copy Protection. Puedes desactivarlo en el Protection Center."
+
+#: activity.php:1198
+msgid "WordPress could not send the email. Check that this site can send mail."
+msgstr "WordPress no pudo enviar el correo. Comprueba que este sitio puede enviar correos."
+
+#: activity.php:1202
+msgid "A preview was sent to %s."
+msgstr "Se envió una vista previa a %s."
+
+#: admin-bar-insights.php:225
+msgid "Error logging is off - problems on this site go unnoticed"
+msgstr ""
+
+#: admin-bar-insights.php:246
+msgid "Errors today"
+msgstr ""
+
+#: admin-bar-insights.php:247
+msgid "Fatal, 7 days"
+msgstr ""
+
+#: admin-bar-insights.php:248
+msgid "New issues"
+msgstr ""
+
+#: admin-bar-insights.php:253
+msgid "Fatal errors logged today: %s"
+msgstr ""
+
+#: admin-bar-insights.php:259
+msgid "New problems since you last checked the logs: %s"
+msgstr ""
+
+#: admin-bar-insights.php:261
+msgid "New problems in the last 24 hours: %s"
+msgstr ""
+
+#: admin-bar-insights.php:270
+msgid "Errors today are already %s× yesterday's"
+msgstr ""
+
+#: admin-bar-insights.php:272
+msgid "Errors appeared today after an error-free yesterday"
+msgstr ""
+
+#: admin-bar-insights.php:294
+msgid "Your theme is behind %s%% of this week's errors"
+msgstr ""
+
+#: admin-bar-insights.php:296
+msgid "One plugin is behind %s%% of this week's errors"
+msgstr ""
+
+#: admin-bar-insights.php:304
+msgid "One error repeated %s times this week"
+msgstr ""
+
+#: admin-bar-insights.php:308
+msgid "No PHP errors logged in the last 7 days"
+msgstr ""
+
+#: admin-bar-insights.php:509
+msgid "Since your last visit, %s"
+msgstr ""
+
+#: admin-bar-insights.php:512 admin-bar-insights.php:517
+msgid "%1$s blocked actions on %2$s pages"
+msgstr ""
+
+#: admin-bar-insights.php:514
+msgid "Quiet since your last visit"
+msgstr ""
+
+#: admin-bar-insights.php:523
+msgid "%s%% vs last week"
+msgstr ""
+
+#: admin-bar-insights.php:531
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: admin-bar-insights.php:540
+msgid "Last activity: within the last hour"
+msgstr ""
+
+#: admin-bar-insights.php:542
+msgid "Last activity: %s"
+msgstr ""
+
+#: admin-bar-insights.php:548
+msgid "visits ran into your protection"
+msgstr ""
+
+#: admin-bar-insights.php:570
+msgid "Today is already at %s× your usual daily activity"
+msgstr ""
+
+#: admin-bar-insights.php:579
+msgid "%s%% more activity than yesterday at this hour"
+msgstr ""
+
+#: admin-bar-insights.php:582
+msgid "%s%% less activity than yesterday at this hour"
+msgstr ""
+
+#: admin-bar-insights.php:593
+msgid "Today is your busiest day in %s days of records"
+msgstr ""
+
+#: admin-bar-insights.php:596
+msgid "Yesterday was your busiest day in %s days of records"
+msgstr ""
+
+#: admin-bar-insights.php:610
+msgid "Your most targeted page changed this week"
+msgstr ""
+
+#: admin-bar-insights.php:617
+msgid "One page suddenly drew %s%% of this week's activity"
+msgstr ""
+
+#: admin-bar-insights.php:623
+msgid "A page with no activity last week is now in your top 3"
+msgstr ""
+
+#: admin-bar-insights.php:637
+msgid "Activity on one page grew %s× compared to last week"
+msgstr ""
+
+#: admin-bar-insights.php:646
+msgid "Pages with activity this week: %1$s, that is %2$s more than last week"
+msgstr ""
+
+#: admin-bar-insights.php:649
+msgid "Activity was spread across %s different pages this week"
+msgstr ""
+
+#: admin-bar-insights.php:664
+msgid "Most blocked this week: %1$s (%2$s%%)"
+msgstr ""
+
+#: admin-bar-insights.php:672
+msgid "New this week: %s"
+msgstr ""
+
+#: admin-bar-insights.php:683
+msgid "%1$s rose %2$s%% compared to last week"
+msgstr ""
+
+#: admin-bar-insights.php:705
+msgid "Most activity arrives around %s"
+msgstr ""
+
+#: admin-bar-insights.php:718
+msgid "%s drew activity this week, but not all of their protection layers are on"
+msgstr ""
+
+#: admin-bar-insights.php:751
+msgid "See what you missed"
+msgstr ""
+
+#: admin-bar-insights.php:752
+msgid "Open Error Monitor"
+msgstr ""
+
+#: admin-bar-insights.php:753 admin-core.php:324 admin-core.php:544
+msgid "Error Monitor"
+msgstr "Monitor de errores"
+
+#: admin-bar-insights.php:886
+msgid "Loading your numbers…"
+msgstr ""
+
+#: admin-bar-insights.php:887
+msgid "The numbers could not be loaded right now."
+msgstr ""
+
+#: admin-bar-insights.php:888
+msgid "Visits with blocked actions, last 7 days"
+msgstr ""
+
+#: admin-bar-insights.php:889
+msgid "Error logs"
+msgstr ""
+
+#: admin-bar-insights.php:890
+msgid "Activity recording is switched off"
+msgstr ""
+
+#: admin-bar-insights.php:891
+msgid "Switch it on"
+msgstr ""
+
+#: admin-bar-insights.php:892
+msgid "New activity"
+msgstr ""
+
+#: admin-core.php:16 admin-core.php:28
+msgid "You do not have permission to change these settings."
+msgstr "No tienes permiso para modificar estos ajustes."
+
+#: admin-core.php:218
+msgid "Enabled"
+msgstr "Activado"
+
+#: admin-core.php:219
+msgid "Disabled"
+msgstr "Desactivado"
+
+#: admin-core.php:226
+msgid "WP Content Protection Plugin Group"
+msgstr "Grupo de plugins de protección de contenido de WP"
+
+#: admin-core.php:227
+msgid "Begin your adventure to improve your WordPress website, and win discount codes along the way."
+msgstr "Comienza tu aventura para mejorar tu sitio web WordPress y consigue códigos de descuento en el camino."
+
+#: admin-core.php:230
+msgid "Email address"
+msgstr "Dirección de correo electrónico"
+
+#: admin-core.php:232
+msgid "Start it!"
+msgstr "¡Comenzar!"
+
+#: admin-core.php:233 preventer-index.php:844 preventer-index.php:846 upgrade-hint.php:150
+msgid "Dismiss"
+msgstr "Descartar"
+
+#: admin-core.php:260
+msgid "Content Protection Center"
+msgstr "Content Protection Center"
+
+#: admin-core.php:262 preventer-index.php:961 preventer-index.php:963
+msgid "WP Content Copy Protection"
+msgstr "WP Content Copy Protection"
+
+#: admin-core.php:263
+msgid "& No Right Click"
+msgstr "y sin clic derecho"
+
+#: admin-core.php:265
+msgid "Stop visitors from selecting, copying, printing or right-clicking your posts, pages and images. Switch a layer on below, save, and it is live on the front end."
+msgstr "Evita que los visitantes seleccionen, copien, impriman o hagan clic derecho en tus entradas, páginas e imágenes. Activa una capa a continuación, guarda y estará activa de inmediato."
+
+#: admin-core.php:268
+msgid "Free version active"
+msgstr "Versión gratuita activa"
+
+#: admin-core.php:269
+msgid "3 protection layers"
+msgstr "3 capas de protección"
+
+#: admin-core.php:279
+msgid "Featured"
+msgstr "Destacado"
+
+#: admin-core.php:280
+msgid "WP Content Copy Protection & No Right Click (PRO)"
+msgstr "WP Content Copy Protection & No Right Click (PRO)"
+
+#: admin-core.php:281
+msgid "The ultimate defense for your hard work. Full right-click control, image watermarking, aggressive image protection and per-post protection levels - everything the free layers leave on the table."
+msgstr "La máxima defensa para tu trabajo. Control total del clic derecho, marcas de agua en imágenes, protección avanzada de imágenes y niveles de protección por entrada."
+
+#: admin-core.php:283
+msgid "Full watermarking"
+msgstr "Marcas de agua completas"
+
+#: admin-core.php:284
+msgid "Aggressive protection"
+msgstr "Protección avanzada"
+
+#: admin-core.php:285
+msgid "Post types protection"
+msgstr "Protección de tipos de contenido"
+
+#: admin-core.php:286 admin-core.php:760
+msgid "Rated 4.9 by hundreds"
+msgstr "Calificado con 4.9 por cientos de usuarios"
+
+#: admin-core.php:290
+msgid "Live Demo"
+msgstr "Demostración en vivo"
+
+#: admin-core.php:291
+msgid "View Details"
+msgstr "Ver detalles"
+
+#: admin-core.php:292 admin-core.php:758
+msgid "30-Day Money Back"
+msgstr "Garantía de 30 días"
+
+#: admin-core.php:307
+msgid "Settings sections"
+msgstr "Secciones de ajustes"
+
+#: admin-core.php:310
+msgid "Protection Center"
+msgstr "Protection Center"
+
+#: admin-core.php:314
+msgid "Main Settings"
+msgstr "Ajustes principales"
+
+#: admin-core.php:317
+msgid "RightClick Protection"
+msgstr "Protección de clic derecho"
+
+#: admin-core.php:320
+msgid "Protection by CSS"
+msgstr "Protección por CSS"
+
+#: admin-core.php:328
+msgid "More with PRO"
+msgstr "Más con PRO"
+
+#: admin-core.php:342
+msgid "Copy Protection using JavaScript"
+msgstr "Protección de copia mediante JavaScript"
+
+#: admin-core.php:343
+msgid "Basic Layer"
+msgstr "Capa básica"
+
+#: admin-core.php:345
+msgid "This is the basic protection layer that uses <u>JavaScript</u> to protect the posts, home page content from being copied by any other web site author."
+msgstr "Esta es la capa de protección básica que utiliza <u>JavaScript</u> para proteger las entradas y la página de inicio contra copias."
+
+#: admin-core.php:349
+msgid "Posts protection by <u>JavaScript</u>"
+msgstr "Protección de entradas mediante <u>JavaScript</u>"
+
+#: admin-core.php:351
+msgid "For single posts content"
+msgstr "Para el contenido de entradas individuales"
+
+#: admin-core.php:355
+msgid "Homepage protection by <u>JavaScript</u>"
+msgstr "Protección de la página de inicio mediante <u>JavaScript</u>"
+
+#: admin-core.php:357
+msgid "Don't copy any thing! even from my homepage"
+msgstr "¡No copiar nada! Ni siquiera de mi página de inicio"
+
+#: admin-core.php:361
+msgid "Static page's protection"
+msgstr "Protección de páginas estáticas"
+
+#: admin-core.php:363
+msgid "Use Premium Settings tab to customize more options"
+msgstr "Usa la pestaña de Ajustes Premium para personalizar más opciones"
+
+#: admin-core.php:367
+msgid "Plugin icon on top admin bar"
+msgstr "Icono del plugin en la barra de administración superior"
+
+#: admin-core.php:372
+msgid "Visible"
+msgstr "Visible"
+
+#: admin-core.php:373
+msgid "Hidden"
+msgstr "Oculto"
+
+#: admin-core.php:379
+msgid "Show/Hide the plugin icon on the top admin bar"
+msgstr "Mostrar/Ocultar el icono del plugin en la barra de administración"
+
+#: admin-core.php:383
+msgid "Exclude <u>Admin</u> from protection"
+msgstr "Excluir al <u>Administrador</u> de la protección"
+
+#: admin-core.php:385 admin-core.php:512
+msgid "Premium"
+msgstr "Premium"
+
+#: admin-core.php:387
+msgid "If <u>Yes</u>, The protection functions will be inactive for the admin when he is logged in"
+msgstr "Si marcas <u>Sí</u>, las funciones de protección estarán inactivas para el administrador cuando haya iniciado sesión"
+
+#: admin-core.php:391
+msgid "Selection disabled message"
+msgstr "Mensaje de selección desactivada"
+
+#: admin-core.php:392 admin-core.php:397
+msgid "Enter something"
+msgstr "Introduce un texto"
+
+#: admin-core.php:396
+msgid "Print preview message"
+msgstr "Mensaje en vista previa de impresión"
+
+#: admin-core.php:403
+msgid "Works with every theme"
+msgstr "Funciona con cualquier tema"
+
+#: admin-core.php:405
+msgid "Desktop & mobile"
+msgstr "Escritorio y móvil"
+
+#: admin-core.php:407
+msgid "Unlock more options"
+msgstr "Desbloquear más opciones"
+
+#: admin-core.php:417
+msgid "Copy Protection on RightClick"
+msgstr "Protección de copia al hacer clic derecho"
+
+#: admin-core.php:418
+msgid "Premium Layer 2"
+msgstr "Capa Premium 2"
+
+#: admin-core.php:420
+msgid "In this protection layer your visitors will be able to <u>right click</u> on a specific page elements only (such as Links as an example)"
+msgstr "En esta capa de protección tus visitantes solo podrán hacer <u>clic derecho</u> en elementos específicos de la página (como enlaces, por ejemplo)"
+
+#: admin-core.php:424 admin-core.php:433 admin-core.php:442 admin-core.php:451
+msgid "Disable <u>RightClick</u> on"
+msgstr "Desactivar <u>clic derecho</u> en"
+
+#: admin-core.php:429
+msgid "Kills the right-click context menu on single posts - no \"Save As\", no \"View Source\", no easy theft."
+msgstr "Desactiva el menú contextual en entradas individuales: sin \"Guardar como\", sin \"Ver código fuente\", sin robos fáciles."
+
+#: admin-core.php:436
+msgid "HomePage"
+msgstr "Página de inicio"
+
+#: admin-core.php:438
+msgid "Disables the right-click pop-up across your homepage so visitors can read, but can't harvest your content."
+msgstr "Desactiva el menú contextual en tu página de inicio para que los visitantes lean sin apropiarse del contenido."
+
+#: admin-core.php:445
+msgid "Static pages"
+msgstr "Páginas estáticas"
+
+#: admin-core.php:447
+msgid "Turns off the right-click menu on every static page - your About, Services and landing copy stay yours."
+msgstr "Desactiva el menú de clic derecho en todas las páginas estáticas: tu página de contacto, servicios y contenido permanecen seguros."
+
+#: admin-core.php:453
+msgid "Any post type"
+msgstr "Cualquier tipo de contenido"
+
+#: admin-core.php:455
+msgid "<b>PRO</b> unlocks the same right-click lock on <u>any</u> post type you pick - WooCommerce products, listings, portfolios, courses, downloads. Sell on a marketplace? Your product photos and descriptions stop being one right-click away from a competitor."
+msgstr "<b>PRO</b> desbloquea el bloqueo de clic derecho en <u>cualquier</u> tipo de contenido: productos WooCommerce, listados, portafolios, cursos, descargas. ¿Vendes en línea? Tus fotos y descripciones estarán a salvo de la competencia."
+
+#: admin-core.php:463
+msgid "Remaining premium options preview"
+msgstr "Vista previa de opciones premium restantes"
+
+#: admin-core.php:464
+msgid "PRO"
+msgstr "PRO"
+
+#: admin-core.php:466
+msgid "PRO gives you a rule per element - images, links, text boxes, plain text - each with its own alert message."
+msgstr "PRO te ofrece reglas por elemento: imágenes, enlaces, cuadros de texto, texto sin formato, cada uno con su propio mensaje de alerta."
+
+#: admin-core.php:470
+msgid "Right click protection options in the PRO version"
+msgstr "Opciones de protección de clic derecho en la versión PRO"
+
+#: admin-core.php:476
+msgid "Preview & Pricing"
+msgstr "Vista previa y precios"
+
+#: admin-core.php:478
+msgid "Get the PRO version"
+msgstr "Obtener la versión PRO"
+
+#: admin-core.php:488
+msgid "Protection by CSS Techniques"
+msgstr "Protección mediante técnicas CSS"
+
+#: admin-core.php:489
+msgid "Premium Layer 3"
+msgstr "Capa Premium 3"
+
+#: admin-core.php:491
+msgid "In this protection layer your website will be protected by some <u>CSS</u> tricks that will word even if <u>JavaScript</u> is disabled from the browser settings"
+msgstr "En esta capa de protección tu sitio web estará protegido mediante técnicas <u>CSS</u> que funcionarán incluso si <u>JavaScript</u> está desactivado en el navegador"
+
+#: admin-core.php:495
+msgid "<b>Home Page</b> Protection by CSS"
+msgstr "Protección de <b>Página de inicio</b> por CSS"
+
+#: admin-core.php:497
+msgid "Protect your Homepage by CSS tricks"
+msgstr "Protege tu página de inicio con técnicas CSS"
+
+#: admin-core.php:501
+msgid "<b>Posts</b> Protection by CSS"
+msgstr "Protección de <b>Entradas</b> por CSS"
+
+#: admin-core.php:504
+msgid "Protect your single posts by CSS tricks"
+msgstr "Protege tus entradas individuales con técnicas CSS"
+
+#: admin-core.php:505
+msgid "PRO option, unlocked for free"
+msgstr "Opción PRO, desbloqueada gratis"
+
+#: admin-core.php:510
+msgid "<b>Pages</b> Protection by CSS"
+msgstr "Protección de <b>Páginas</b> por CSS"
+
+#: admin-core.php:514
+msgid "Protect your static pages by CSS tricks"
+msgstr "Protege tus páginas estáticas con técnicas CSS"
+
+#: admin-core.php:520
+msgid "Keeps working with JavaScript disabled"
+msgstr "Sigue funcionando con JavaScript desactivado"
+
+#: admin-core.php:522
+msgid "Unlock pages protection"
+msgstr "Desbloquear protección de páginas"
+
+#: admin-core.php:545
+msgid "Free"
+msgstr "Gratis"
+
+#: admin-core.php:547
+msgid "Reads the PHP and WordPress error logs of this site and groups repeated entries into single issues, so you can see what is breaking, how often, and which plugin or theme causes it."
+msgstr "Lee los registros de errores de PHP y WordPress de este sitio y agrupa las entradas repetidas en problemas únicos, para que veas qué falla, con qué frecuencia y qué plugin o tema lo causa."
+
+#: admin-core.php:557
+msgid "Log file"
+msgstr "Archivo de registro"
+
+#: admin-core.php:559
+msgid "All log files"
+msgstr "Todos los archivos de registro"
+
+#: admin-core.php:562
+msgid "Refresh"
+msgstr "Actualizar"
+
+#: admin-core.php:572 error-monitor.php:687
+msgid "Occurrences"
+msgstr "Apariciones"
+
+#: admin-core.php:577
+msgid "Unique issues"
+msgstr "Problemas únicos"
+
+#: admin-core.php:579
+msgid "repeated entries grouped"
+msgstr "entradas repetidas agrupadas"
+
+#: admin-core.php:582
+msgid "Fatal errors"
+msgstr "Errores fatales"
+
+#: admin-core.php:584
+msgid "pages that stopped loading"
+msgstr "páginas que dejaron de cargar"
+
+#: admin-core.php:587
+msgid "Last error"
+msgstr "Último error"
+
+#: admin-core.php:597
+msgid "Errors per day"
+msgstr "Errores por día"
+
+#: admin-core.php:598
+msgid "Show the daily errors as"
+msgstr "Mostrar los errores diarios como"
+
+#: admin-core.php:611
+msgid "Where they come from"
+msgstr "De dónde vienen"
+
+#: admin-core.php:613
+msgid "Occurrences per plugin, theme or part of WordPress."
+msgstr "Apariciones por plugin, tema o parte de WordPress."
+
+#: admin-core.php:621
+msgid "Issues"
+msgstr "Problemas"
+
+#: admin-core.php:622
+msgid "Sort issues by"
+msgstr "Ordenar problemas por"
+
+#: admin-core.php:623
+msgid "Most frequent"
+msgstr "Más frecuentes"
+
+#: admin-core.php:624
+msgid "Latest"
+msgstr "Más recientes"
+
+#: admin-core.php:625
+msgid "Most severe"
+msgstr "Más graves"
+
+#: admin-core.php:628
+msgid "Each issue is one cause: the same message from the same file and line, however many times it was logged. Open an issue for the full message and where it happened."
+msgstr "Cada problema es una causa: el mismo mensaje del mismo archivo y línea, sin importar cuántas veces se haya registrado. Abre un problema para ver el mensaje completo y dónde ocurrió."
+
+#: admin-core.php:637 error-monitor.php:688
+msgid "Log files"
+msgstr "Archivos de registro"
+
+#: admin-core.php:639
+msgid "Every place this site can write errors to. Download a log to send it to a developer, or clear it once the issues are fixed so new errors stand out."
+msgstr "Todos los lugares donde este sitio puede escribir errores. Descarga un registro para enviarlo a un desarrollador, o vacíalo cuando los problemas estén resueltos para que los nuevos errores destaquen."
+
+#: admin-core.php:646
+msgid "Debug settings"
+msgstr "Ajustes de depuración"
+
+#: admin-core.php:648
+msgid "These settings live in wp-config.php and decide whether errors are written to a log at all. This plugin only reads them - it never edits wp-config.php."
+msgstr "Estos ajustes están en wp-config.php y deciden si los errores se escriben en un registro. Este plugin solo los lee: nunca edita wp-config.php."
+
+#: admin-core.php:658
+msgid "WordPress debug mode. The two settings below only work while it is on."
+msgstr "Modo de depuración de WordPress. Los dos ajustes siguientes solo funcionan mientras está activado."
+
+#: admin-core.php:667
+msgid "Writes WordPress errors to wp-content/debug.log (or the path you give it)."
+msgstr "Escribe los errores de WordPress en wp-content/debug.log (o en la ruta que indiques)."
+
+#: admin-core.php:672
+msgid "Shown to visitors"
+msgstr "Visibles para los visitantes"
+
+#: admin-core.php:674
+msgid "Hidden from visitors"
+msgstr "Ocultos para los visitantes"
+
+#: admin-core.php:676
+msgid "When errors are shown, they are printed right on your pages. Keep it off on a live site."
+msgstr "Cuando los errores se muestran, aparecen directamente en tus páginas. Mantenlo desactivado en un sitio en producción."
+
+#: admin-core.php:685
+msgid "PHP setting on the server. When on, PHP keeps its own error log even while WP_DEBUG is off."
+msgstr "Ajuste de PHP en el servidor. Si está activado, PHP mantiene su propio registro de errores aunque WP_DEBUG esté desactivado."
+
+#: admin-core.php:691
+msgid "To log errors <b>without showing them to visitors</b>, add these lines to <u>wp-config.php</u>, just above the line <code>/* That's all, stop editing! */</code> (replace any existing WP_DEBUG lines):"
+msgstr "Para registrar errores <b>sin mostrarlos a los visitantes</b>, añade estas líneas a <u>wp-config.php</u>, justo encima de la línea <code>/* That's all, stop editing! */</code> (sustituye las líneas WP_DEBUG existentes):"
+
+#: admin-core.php:694 error-monitor.php:701
+msgid "Copy"
+msgstr "Copiar"
+
+#: admin-core.php:717
+msgid "Clear this log file?"
+msgstr "¿Vaciar este archivo de registro?"
+
+#: admin-core.php:719
+msgid "Every entry in this file will be deleted and this cannot be undone. Download it first if a developer may still need it."
+msgstr "Se eliminarán todas las entradas de este archivo y no se puede deshacer. Descárgalo antes si un desarrollador aún podría necesitarlo."
+
+#: admin-core.php:721
+msgid "This is a server-wide log, so errors from other sites on this server will be deleted too."
+msgstr "Este es un registro de todo el servidor, así que también se eliminarán los errores de otros sitios de este servidor."
+
+#: admin-core.php:725
+msgid "Yes, clear log"
+msgstr "Sí, vaciar el registro"
+
+#: admin-core.php:739
+msgid "See what the PRO version adds"
+msgstr "Descubre lo que añade la versión PRO"
+
+#: admin-core.php:740
+msgid "Limited-time discount"
+msgstr "Descuento por tiempo limitado"
+
+#: admin-core.php:742
+msgid "Crazy discount offer is now running for a limited time!! You might love it"
+msgstr "¡Oferta de descuento increíble disponible por tiempo limitado! Te encantará"
+
+#: admin-core.php:746
+msgid "Smartphone protection in the PRO version"
+msgstr "Protección para smartphones en la versión PRO"
+
+#: admin-core.php:749
+msgid "Image watermarking in the PRO version"
+msgstr "Marcas de agua en imágenes en la versión PRO"
+
+#: admin-core.php:752
+msgid "Watermarking examples from the PRO version"
+msgstr "Ejemplos de marcas de agua de la versión PRO"
+
+#: admin-core.php:762
+msgid "See it now"
+msgstr "Verlo ahora"
+
+#: admin-core.php:769
+msgid "Premium features"
+msgstr "Características premium"
+
+#: admin-core.php:770
+msgid "PRO only"
+msgstr "Solo en PRO"
+
+#: admin-core.php:771
+msgid "7 protection modules"
+msgstr "7 módulos de protección"
+
+#: admin-core.php:772
+msgid "Choose how the premium features are shown"
+msgstr "Elige cómo mostrar las características premium"
+
+#: admin-core.php:773
+msgid "Plans"
+msgstr "Planes"
+
+#: admin-core.php:774
+msgid "Detailed info"
+msgstr "Información detallada"
+
+#: admin-core.php:780
+msgid "Three ways to run the plugin. You are on the free plan - the paid plans keep everything you already have and add the modules below on top of it."
+msgstr "Tres formas de utilizar el plugin. Estás en el plan gratuito; los planes de pago conservan todo lo que ya tienes y añaden los módulos siguientes."
+
+#: admin-core.php:786
+msgid "These are the full prices, with no discount applied."
+msgstr "Estos son los precios completos sin descuento aplicado."
+
+#: admin-core.php:787
+msgid "A discount of up to 50% is waiting for you on our website - check the running offer before you buy."
+msgstr "Un descuento de hasta el 50% te espera en nuestro sitio web; consulta la oferta antes de comprar."
+
+#: admin-core.php:797
+msgid "FREE"
+msgstr "GRATIS"
+
+#: admin-core.php:798
+msgid "Basic protection for your content"
+msgstr "Protección básica para tu contenido"
+
+#: admin-core.php:804
+msgid "/ forever"
+msgstr "/ para siempre"
+
+#: admin-core.php:806 admin-core.php:816
+msgid "Current plan"
+msgstr "Plan actual"
+
+#: admin-core.php:809
+msgid "Disable right-click"
+msgstr "Desactivar clic derecho"
+
+#: admin-core.php:810
+msgid "Prevent text selection"
+msgstr "Impedir selección de texto"
+
+#: admin-core.php:811
+msgid "Basic alert messages"
+msgstr "Mensajes de alerta básicos"
+
+#: admin-core.php:812
+msgid "CSS protection layer"
+msgstr "Capa de protección CSS"
+
+#: admin-core.php:813
+msgid "Works on your site content"
+msgstr "Funciona en el contenido de tu sitio"
+
+#: admin-core.php:823
+msgid "ESSENTIAL"
+msgstr "ESSENTIAL"
+
+#: admin-core.php:824
+msgid "Advanced control and flexibility"
+msgstr "Control avanzado y flexibilidad"
+
+#: admin-core.php:830 admin-core.php:861
+msgid "one-time"
+msgstr "pago único"
+
+#: admin-core.php:832 admin-core.php:863
+msgid "Lifetime license"
+msgstr "Licencia de por vida"
+
+#: admin-core.php:833 admin-core.php:864
+msgid "Support & updates $1 / month, paid as $9 per year."
+msgstr "Soporte y actualizaciones $1 / mes, facturado como $9 al año."
+
+#: admin-core.php:836
+msgid "Everything in FREE"
+msgstr "Todo lo incluido en GRATIS"
+
+#: admin-core.php:837
+msgid "Per-content protection rules"
+msgstr "Reglas de protección por tipo de contenido"
+
+#: admin-core.php:838
+msgid "Overlay protection & triggers"
+msgstr "Protección por capas superpuestas y activadores"
+
+#: admin-core.php:839
+msgid "Blocked shortcuts & print protection"
+msgstr "Atajos bloqueados y protección de impresión"
+
+#: admin-core.php:840
+msgid "Advanced exclusion options"
+msgstr "Opciones avanzadas de exclusión"
+
+#: admin-core.php:841
+msgid "Admin workflow tools"
+msgstr "Herramientas de flujo de trabajo para administradores"
+
+#: admin-core.php:842
+msgid "Priority email support"
+msgstr "Soporte prioritario por correo electrónico"
+
+#: admin-core.php:845
+msgid "Upgrade to ESSENTIAL"
+msgstr "Actualizar a ESSENTIAL"
+
+#: admin-core.php:849
+msgid "Most Popular"
+msgstr "Más popular"
+
+#: admin-core.php:854
+msgid "COMPLETE"
+msgstr "COMPLETE"
+
+#: admin-core.php:855
+msgid "Full protection. Maximum control."
+msgstr "Protección total. Máximo control."
+
+#: admin-core.php:867
+msgid "Everything in ESSENTIAL"
+msgstr "Todo lo incluido en ESSENTIAL"
+
+#: admin-core.php:868
+msgid "Full watermark protection"
+msgstr "Protección completa con marcas de agua"
+
+#: admin-core.php:869
+msgid "Watermark presets & custom rules"
+msgstr "Ajustes predefinidos de marcas de agua y reglas personalizadas"
+
+#: admin-core.php:870
+msgid "Logo, text and signature watermarking"
+msgstr "Marcas de agua de logotipo, texto y firma"
+
+#: admin-core.php:871
+msgid "Automatic watermark colors & image filters"
+msgstr "Colores automáticos de marca de agua y filtros de imagen"
+
+#: admin-core.php:872
+msgid "Hotlinked images watermarked too"
+msgstr "Marcas de agua también en imágenes enlazadas externamente"
+
+#: admin-core.php:873
+msgid "Advanced targeting & scheduling"
+msgstr "Segmentación avanzada y programación"
+
+#: admin-core.php:874
+msgid "Beta layers: DevTools & extension blocking"
+msgstr "Capas beta: bloqueo de DevTools y extensiones del navegador"
+
+#: admin-core.php:875
+msgid "Multisite support"
+msgstr "Compatibilidad con multisitio"
+
+#: admin-core.php:876
+msgid "Premium support & updates"
+msgstr "Soporte y actualizaciones premium"
+
+#: admin-core.php:879
+msgid "Upgrade to COMPLETE"
+msgstr "Actualizar a COMPLETE"
+
+#: admin-core.php:885
+msgid "30-Day Money Back Guarantee"
+msgstr "Garantía de reembolso de 30 días"
+
+#: admin-core.php:887
+msgid "Paid plans are lifetime licenses"
+msgstr "Los planes de pago son licencias de por vida"
+
+#: admin-core.php:889
+msgid "Rated 4.9/5 by 443 customers"
+msgstr "Calificado 4.9/5 por 443 clientes"
+
+#: admin-core.php:891
+msgid "Works with major themes and builders"
+msgstr "Compatible con los principales temas y constructores visuales"
+
+#: admin-core.php:897
+msgid "The PRO version keeps every free layer running and adds seven modules on top of them. Here is the full list, module by module."
+msgstr "La versión PRO mantiene activas todas las capas gratuitas y añade siete módulos adicionales. Aquí tienes la lista completa módulo por módulo."
+
+#: admin-core.php:903
+msgid "Everything in the free version"
+msgstr "Todo lo de la versión gratuita"
+
+#: admin-core.php:904
+msgid "JavaScript copy protection, right-click protection and CSS protection keep working exactly as they do now. PRO is built on top of them, nothing is taken away."
+msgstr "La protección de copia JavaScript, el bloqueo de clic derecho y la protección CSS siguen funcionando como hasta ahora. PRO se añade sobre ellos sin quitar nada."
+
+#: admin-core.php:906
+msgid "Included"
+msgstr "Incluido"
+
+#: admin-core.php:913
+msgid "Selection Protection"
+msgstr "Protección de selección"
+
+#: admin-core.php:914 admin-core.php:1033
+msgid "8 features"
+msgstr "8 características"
+
+#: admin-core.php:917
+msgid "Apply text-selection protection to any public content type: homepage, archives, categories, tags, taxonomies, author pages, search results, posts, pages, attachments, 404 pages, login pages and WooCommerce pages."
+msgstr "Aplica protección de selección de texto a cualquier contenido público: inicio, archivos, categorías, etiquetas, taxonomías, autores, búsquedas, entradas, páginas, adjuntos, 404, páginas de inicio de sesión y WooCommerce."
+
+#: admin-core.php:918
+msgid "Block Ctrl+A, Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+S, Ctrl+U, Ctrl+P, Print Screen, F12 / DevTools and drag and drop."
+msgstr "Bloquea Ctrl+A, Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+S, Ctrl+U, Ctrl+P, Impr Pant, F12 / Herramientas de desarrollador y arrastrar y soltar."
+
+#: admin-core.php:919
+msgid "Write your own message for blocked selection, blocked shortcuts, special keys and printing."
+msgstr "Escribe tus propios mensajes para selección bloqueada, atajos bloqueados, teclas especiales e impresión."
+
+#: admin-core.php:920
+msgid "Custom print-protection output styling with a configurable print-disabled message."
+msgstr "Estilo personalizado de protección de impresión con mensaje configurable de impresión desactivada."
+
+#: admin-core.php:921
+msgid "Allow selection inside code blocks so visitors can still use your code snippets."
+msgstr "Permite la selección dentro de bloques de código para que los visitantes puedan usar tus fragmentos."
+
+#: admin-core.php:922
+msgid "Add a one-click copy button to code blocks without opening selection for the whole page."
+msgstr "Añade un botón de copia en un clic a los bloques de código sin habilitar la selección en toda la página."
+
+#: admin-core.php:923
+msgid "Style the alert box with ready-made color palettes or manual colors, border width, glow, shadow strength, font size, display time and alert width and height."
+msgstr "Personaliza el cuadro de alerta con paletas listas o colores manuales, borde, brillo, sombra, tamaño de fuente, duración y dimensiones."
+
+#: admin-core.php:924
+msgid "Preview the alert message straight from the settings page before you save."
+msgstr "Previsualiza el mensaje de alerta directamente desde la página de ajustes antes de guardar."
+
+#: admin-core.php:932
+msgid "Right Click Protection"
+msgstr "Protección de clic derecho"
+
+#: admin-core.php:933 admin-core.php:948
+msgid "4 features"
+msgstr "4 características"
+
+#: admin-core.php:936
+msgid "Apply right-click protection to the content types you pick, using the same dynamic content-type picker."
+msgstr "Aplica protección de clic derecho a los tipos de contenido que elijas mediante el selector dinámico."
+
+#: admin-core.php:937
+msgid "Block the context menu on images, links, text content, headings, text areas, text fields, empty spaces, videos, code blocks, canvas elements and audio players."
+msgstr "Bloquea el menú contextual en imágenes, enlaces, texto, encabezados, áreas de texto, campos de entrada, espacios vacíos, vídeos, código, canvas y reproductores de audio."
+
+#: admin-core.php:938
+msgid "Write a separate alert message for every protected HTML element type."
+msgstr "Escribe un mensaje de alerta independiente para cada tipo de elemento HTML protegido."
+
+#: admin-core.php:939
+msgid "Read an active-count indicator for the protected right-click targets inside the control panel."
+msgstr "Consulta un indicador de objetivos protegidos contra clic derecho en el panel de control."
+
+#: admin-core.php:947
+msgid "Overlay Protection"
+msgstr "Protección por capas superpuestas"
+
+#: admin-core.php:951
+msgid "Put transparent overlays over your images on the public content types you choose."
+msgstr "Coloca capas superpuestas transparentes sobre tus imágenes en los contenidos que elijas."
+
+#: admin-core.php:952
+msgid "Remove image attachment links automatically when they are not needed."
+msgstr "Elimina enlaces a archivos adjuntos de imagen automáticamente cuando no sean necesarios."
+
+#: admin-core.php:953
+msgid "Decide what happens when JavaScript is disabled, including hiding the protected content behind your own message."
+msgstr "Decide qué sucede cuando JavaScript está desactivado, incluyendo ocultar el contenido protegido tras tu propio mensaje."
+
+#: admin-core.php:954
+msgid "Overlays follow the real rendered image size and position, so responsive and absolutely positioned images stay aligned after a resize."
+msgstr "Las capas superpuestas siguen el tamaño y la posición reales de la imagen, manteniéndose alineadas tras cambios de tamaño."
+
+#: admin-core.php:962
+msgid "Watermark Protection"
+msgstr "Protección con marca de agua"
+
+#: admin-core.php:963
+msgid "16 features"
+msgstr "16 características"
+
+#: admin-core.php:966
+msgid "Watermark hotlinked images, images loaded on your own site, or both, through rewrite rules."
+msgstr "Añade marcas de agua a imágenes enlazadas externamente, cargadas en tu sitio o ambas mediante reglas de reescritura."
+
+#: admin-core.php:967
+msgid "Force watermarking on non-Apache servers when the rewrite rules cannot be applied automatically."
+msgstr "Fuerza las marcas de agua en servidores no Apache cuando las reglas de reescritura no se aplican automáticamente."
+
+#: admin-core.php:968
+msgid "Turn the watermark image cache on, or clear it, right from the settings page."
+msgstr "Activa o limpia la caché de imágenes con marca de agua directamente desde la página de ajustes."
+
+#: admin-core.php:969
+msgid "Stamp a logo watermark with a percentage-based size and ready-made position presets."
+msgstr "Inserta una marca de agua con logotipo con tamaño porcentual y posiciones predefinidas."
+
+#: admin-core.php:970
+msgid "Add central text, repeated text and signature text over your images."
+msgstr "Añade texto central, texto repetido y texto de firma sobre tus imágenes."
+
+#: admin-core.php:971
+msgid "Pick a separate font for the central text, the repeated text and the signature, including bundled Latin and Arabic-capable fonts."
+msgstr "Elige una fuente distinta para el texto central, el texto repetido y la firma, incluidas fuentes compatibles con caracteres latinos y árabes."
+
+#: admin-core.php:972
+msgid "Use manual text colors, or automatic color mode that adapts to the brightness of every image."
+msgstr "Utiliza colores de texto manuales o el modo automático que se adapta al brillo de cada imagen."
+
+#: admin-core.php:973
+msgid "Control font size, transparency, rotation, repeated-text spacing, signature Y position and signature alignment."
+msgstr "Controla el tamaño de fuente, transparencia, rotación, espaciado de repeticiones y posición de firma."
+
+#: admin-core.php:974
+msgid "Add a signature background band with separate main and top colors and independent transparency values."
+msgstr "Añade una banda de fondo para la firma con colores principales y superiores independientes."
+
+#: admin-core.php:975
+msgid "Apply image filters to watermarked images: Blur, Grayscale, Negate, Brightness or None."
+msgstr "Aplica filtros a imágenes con marca de agua: desenfoque, escala de grises, negativo, brillo o ninguno."
+
+#: admin-core.php:976
+msgid "Test your settings with the live preview on light, medium and dark sample images before saving."
+msgstr "Prueba tus ajustes con la vista previa en imágenes de muestra claras, intermedias y oscuras antes de guardar."
+
+#: admin-core.php:977
+msgid "Save and load watermark presets, stored in a dedicated JSON file with a fallback through the settings form."
+msgstr "Guarda y carga ajustes de marca de agua almacenados en un archivo JSON dedicado."
+
+#: admin-core.php:978
+msgid "Watermark indexed and palette PNG images and single-frame GIF images reliably."
+msgstr "Aplica marcas de agua a imágenes PNG indexadas y GIFs de un solo fotograma con fiabilidad."
+
+#: admin-core.php:979
+msgid "Keep banner-like extreme image sizes out of watermarking with your own ratio and size limits."
+msgstr "Excluye imágenes con formatos extremos tipo banner estableciendo límites personalizados de proporción y tamaño."
+
+#: admin-core.php:980
+msgid "Use the Watermark Testing page to test every common image format, inspect server data and read the generated .htaccess content."
+msgstr "Utiliza la página de prueba para verificar formatos comunes, inspeccionar datos del servidor y revisar el .htaccess generado."
+
+#: admin-core.php:981
+msgid "Watermarking is 78% faster, with safe atomic .htaccess writes that never clear the file mid-way."
+msgstr "La creación de marcas de agua es un 78% más rápida con escrituras atómicas seguras en .htaccess."
+
+#: admin-core.php:989
+msgid "Exclusions and Targeting"
+msgstr "Exclusiones y segmentación"
+
+#: admin-core.php:990
+msgid "10 features"
+msgstr "10 características"
+
+#: admin-core.php:993
+msgid "Exclude the user roles you choose from protection."
+msgstr "Excluye los roles de usuario que elijas de la protección."
+
+#: admin-core.php:994
+msgid "Exclude selected post types and categories."
+msgstr "Excluye tipos de contenido y categorías seleccionados."
+
+#: admin-core.php:995
+msgid "Exclude registered WordPress image sizes from watermarking."
+msgstr "Excluye tamaños de imagen registrados en WordPress de las marcas de agua."
+
+#: admin-core.php:996
+msgid "Exclude single URLs, one per line, including wildcard URLs that end with a slash and a star."
+msgstr "Excluye URLs individuales por línea, incluyendo comodines que terminan en barra y asterisco."
+
+#: admin-core.php:997
+msgid "Search your pages and posts from the URL picker and append their permalinks to the URL exclude list."
+msgstr "Busca páginas y entradas desde el selector de URL y añade sus enlaces a la lista de exclusión."
+
+#: admin-core.php:998
+msgid "Exclude online services, domains or user agents that must never be blocked."
+msgstr "Excluye servicios web, dominios o agentes de usuario que nunca deben bloquearse."
+
+#: admin-core.php:999
+msgid "Exclude images from watermarking by file name or by a fragment of the file name."
+msgstr "Excluye imágenes de marcas de agua por nombre de archivo o fragmento."
+
+#: admin-core.php:1000
+msgid "Exclude CSS classes from selection protection."
+msgstr "Excluye clases CSS de la protección de selección."
+
+#: admin-core.php:1001
+msgid "Turn on Opposite Mode with the URL Included List so protection runs only on the URLs you list."
+msgstr "Activa el modo inverso con la lista de URLs incluidas para aplicar protección únicamente en las URLs indicadas."
+
+#: admin-core.php:1002
+msgid "Scan Site Images: scan the homepage and blog HTML, review the detected images in a popup grid and click any image to add its file name to the manual exclusion list, without duplicates."
+msgstr "Escanear imágenes del sitio: analiza el HTML de inicio y blog, revisa las imágenes detectadas y haz clic para añadirlas a la lista de exclusión sin duplicados."
+
+#: admin-core.php:1010
+msgid "Admin Tools and Workflow"
+msgstr "Herramientas de administración y flujo de trabajo"
+
+#: admin-core.php:1011
+msgid "11 features"
+msgstr "11 características"
+
+#: admin-core.php:1014
+msgid "Light-mode settings interface with tabs for Selection, Right Click, Overlay, Watermark, Exclusion, Custom Settings, Beta and Contact."
+msgstr "Interfaz en modo claro con pestañas para selección, clic derecho, capas superpuestas, marcas de agua, exclusiones, ajustes personalizados, beta y contacto."
+
+#: admin-core.php:1015
+msgid "The last open tab is reopened for you after a save or after navigation."
+msgstr "La última pestaña abierta se restaura automáticamente tras guardar o navegar."
+
+#: admin-core.php:1016
+msgid "The tabbar stays on a single row on narrow admin screens by collapsing trailing tabs into icon-only buttons."
+msgstr "La barra de pestañas se mantiene en una sola fila en pantallas estrechas colapsando las pestañas en iconos."
+
+#: admin-core.php:1017
+msgid "Searchable chip pickers for content types, roles, categories and image sizes, with selected rows kept in view."
+msgstr "Selectores con búsqueda para tipos de contenido, roles, categorías y tamaños de imagen."
+
+#: admin-core.php:1018
+msgid "Restore the default settings from the control panel with one click."
+msgstr "Restaura los ajustes predeterminados desde el panel con un solo clic."
+
+#: admin-core.php:1019
+msgid "Show or hide the plugin icon in the top admin bar and read the live protection status from its menu, including the blocked shortcut keys."
+msgstr "Muestra u oculta el icono en la barra superior y consulta el estado de protección en vivo con los atajos bloqueados."
+
+#: admin-core.php:1020
+msgid "Turn on Developer Mode for debugging."
+msgstr "Activa el modo de desarrollador para depuración."
+
+#: admin-core.php:1021
+msgid "Remove conflicting CSS or JS files from the control panel by listing file fragments in the Beta tab."
+msgstr "Elimina archivos CSS o JS en conflicto indicando fragmentos en la pestaña Beta."
+
+#: admin-core.php:1022
+msgid "Beta protections that interrupt open DevTools panels and common copy and paste browser extensions."
+msgstr "Protecciones beta que interrumpen paneles de DevTools abiertos y extensiones comunes de copiar y pegar."
+
+#: admin-core.php:1023
+msgid "Keep your own custom CSS in the Custom Settings tab."
+msgstr "Conserva tu CSS personalizado en la pestaña de ajustes personalizados."
+
+#: admin-core.php:1024
+msgid "Contact tab with built-in FAQ, documentation, tutorials and priority support links."
+msgstr "Pestaña de contacto con preguntas frecuentes integradas, documentación, tutoriales y enlaces a soporte prioritario."
+
+#: admin-core.php:1032
+msgid "Compatibility and Platform"
+msgstr "Compatibilidad y plataforma"
+
+#: admin-core.php:1036
+msgid "Works on smartphones and tablets, including iPhone and iPad."
+msgstr "Funciona en smartphones y tablets, incluidos iPhone e iPad."
+
+#: admin-core.php:1037
+msgid "Compatible with Elementor, SiteOrigin, Beaver Builder, the WordPress preview mode and wpDiscuz."
+msgstr "Compatible con Elementor, SiteOrigin, Beaver Builder, el modo de vista previa de WordPress y wpDiscuz."
+
+#: admin-core.php:1038
+msgid "Compatible with all major theme frameworks and all major browsers."
+msgstr "Compatible con los principales frameworks de temas y navegadores."
+
+#: admin-core.php:1039
+msgid "Multisite installations are supported."
+msgstr "Instalaciones multisitio compatibles."
+
+#: admin-core.php:1040
+msgid "Compatible with PHP 8.2 and 8.3, ZeptoJS and the jQuery slim builds."
+msgstr "Compatible con PHP 8.2 y 8.3, ZeptoJS y versiones ligeras de jQuery."
+
+#: admin-core.php:1041
+msgid "Set a different protection level per page or per post, straight from the admin bar."
+msgstr "Define un nivel de protección diferente por página o entrada directamente desde la barra de administración."
+
+#: admin-core.php:1042
+msgid "Extra .htaccess rules block image-grabbing browser extensions and PHP files inside wp-content, except watermark.php."
+msgstr "Reglas adicionales en .htaccess bloquean extensiones de captura de imágenes y archivos PHP en wp-content, excepto watermark.php."
+
+#: admin-core.php:1043
+msgid "Translation ready, with Arabic, Russian and RTL support for watermark text."
+msgstr "Listo para traducción, con compatibilidad para árabe, ruso y texto RTL en marcas de agua."
+
+#. translators: %s: link to the mailing list sign-up page.
+#: admin-core.php:1053
+msgid "%s to our mailing list to get flash discounts"
+msgstr "%s a nuestra lista de correo para recibir descuentos exclusivos"
+
+#: admin-core.php:1054
+msgid "Subscribe"
+msgstr "Suscríbete"
+
+#: admin-core.php:1058
+msgid "See the premium plans"
+msgstr "Ver los planes premium"
+
+#: admin-core.php:1065
+msgid "Use CTRL+F5 on the front end after saving to clear the cached scripts."
+msgstr "Usa CTRL+F5 en la parte pública después de guardar para recargar los scripts en caché."
+
+#: admin-core.php:1067
+msgid "Restore defaults"
+msgstr "Restaurar valores predeterminados"
+
+#: admin-core.php:1068
+msgid "Preview alert message"
+msgstr "Previsualizar mensaje de alerta"
+
+#: admin-core.php:1068
+msgid "This is a preview message (do not forget to save changes)"
+msgstr "Este es un mensaje de vista previa (no olvides guardar los cambios)"
+
+#: admin-core.php:1069
+msgid "Save Settings"
+msgstr "Guardar ajustes"
+
+#: admin-core.php:1084
+msgid "Restore the default settings?"
+msgstr "¿Restaurar los ajustes predeterminados?"
+
+#: admin-core.php:1085
+msgid "Every option on this page goes back to its default value. Your current settings will be lost and this cannot be undone."
+msgstr "Todas las opciones de esta página volverán a su valor predeterminado. Tus ajustes actuales se perderán y esto no se puede deshacer."
+
+#: admin-core.php:1088
+msgid "Yes, restore defaults"
+msgstr "Sí, restaurar valores predeterminados"
+
+#: admin-core.php:1100
+msgid "Need a hand?"
+msgstr "¿Necesitas ayuda?"
+
+#: admin-core.php:1101
+msgid "We reply every working day."
+msgstr "Respondemos todos los días laborables."
+
+#: admin-core.php:1103
+msgid "Get support"
+msgstr "Obtener soporte"
+
+#: admin-core.php:1111
+msgid "How it works"
+msgstr "Cómo funciona"
+
+#: admin-core.php:1112
+msgid "Read the docs before you switch a layer on."
+msgstr "Lee la documentación antes de activar una capa de protección."
+
+#: admin-core.php:1114
+msgid "Help topics"
+msgstr "Temas de ayuda"
+
+#: admin-core.php:1122
+msgid "Enjoying the plugin?"
+msgstr "¿Te gusta el plugin?"
+
+#: admin-core.php:1123
+msgid "It takes a minute and helps a lot."
+msgstr "Solo te llevará un minuto y nos ayuda mucho."
+
+#: admin-core.php:1125
+msgid "Leave a review"
+msgstr "Dejar una reseña"
+
+#: deactivation-survey.php:220
+msgid "Before you go, may we ask why?"
+msgstr "Antes de irte, ¿podemos preguntarte por qué?"
+
+#: deactivation-survey.php:224
+msgid "We are sorry to see you deactivate WP Content Copy Protection. Telling us what went wrong takes less than a minute, and it is the fastest way for us to fix it, for you and for everyone else."
+msgstr "Lamentamos que desactives WP Content Copy Protection. Contarnos qué ha fallado lleva menos de un minuto y es la forma más rápida de mejorarlo para ti y para todos."
+
+#: deactivation-survey.php:226
+msgid "A thank you from us:"
+msgstr "Un agradecimiento de nuestra parte:"
+
+#. translators: %s: the highlighted "FREE one month subscription to our PRO version" reward.
+#: deactivation-survey.php:230
+msgid "completing this survey accurately qualifies you to receive a %s, on the house!"
+msgstr "Completar esta encuesta te califica para recibir una %s ¡por cortesía de la casa!"
+
+#: deactivation-survey.php:231
+msgid "FREE one month subscription to our PRO version"
+msgstr "suscripción GRATUITA de un mes a nuestra versión PRO"
+
+#: deactivation-survey.php:239
+msgid "Take the survey &amp; claim my free month"
+msgstr "Completar encuesta y reclamar mi mes gratis"
+
+#: deactivation-survey.php:242
+msgid "Skip &amp; deactivate"
+msgstr "Omitir y desactivar"
+
+#: error-monitor.php:60
+msgid "WordPress debug log (custom path)"
+msgstr "Registro de depuración de WordPress (ruta personalizada)"
+
+#: error-monitor.php:66
+msgid "WordPress debug log"
+msgstr "Registro de depuración de WordPress"
+
+#: error-monitor.php:75
+msgid "PHP error log (server setting)"
+msgstr "Registro de errores de PHP (ajuste del servidor)"
+
+#: error-monitor.php:81
+msgid "error_log in the site root"
+msgstr "error_log en la raíz del sitio"
+
+#: error-monitor.php:85
+msgid "error_log in wp-admin"
+msgstr "error_log en wp-admin"
+
+#: error-monitor.php:89
+msgid "error_log in wp-content"
+msgstr "error_log en wp-content"
+
+#: error-monitor.php:93
+msgid "php_errorlog in the site root"
+msgstr "php_errorlog en la raíz del sitio"
+
+#: error-monitor.php:255
+msgid "Unknown source"
+msgstr "Origen desconocido"
+
+#: error-monitor.php:283 error-monitor.php:292
+msgid "WordPress core"
+msgstr "Núcleo de WordPress"
+
+#: error-monitor.php:295
+msgid "Other site files"
+msgstr "Otros archivos del sitio"
+
+#: error-monitor.php:298
+msgid "Outside this site"
+msgstr "Fuera de este sitio"
+
+#: error-monitor.php:539
+msgid "Unknown log file."
+msgstr "Archivo de registro desconocido."
+
+#: error-monitor.php:545
+msgid "This log file cannot be changed by WordPress. Ask your host to clear it."
+msgstr "WordPress no puede modificar este archivo de registro. Pide a tu proveedor de alojamiento que lo vacíe."
+
+#: error-monitor.php:554
+msgid "The log file could not be cleared."
+msgstr "No se pudo vaciar el archivo de registro."
+
+#: error-monitor.php:579
+msgid "You do not have permission to view the error logs."
+msgstr "No tienes permiso para ver los registros de errores."
+
+#: error-monitor.php:586
+msgid "This log file cannot be read."
+msgstr "No se puede leer este archivo de registro."
+
+#: error-monitor.php:642
+msgid "Fatal error"
+msgstr "Error fatal"
+
+#: error-monitor.php:643
+msgid "Warning"
+msgstr "Advertencia"
+
+#: error-monitor.php:644
+msgid "Notice"
+msgstr "Aviso"
+
+#: error-monitor.php:645
+msgid "Deprecated"
+msgstr "Obsoleto"
+
+#: error-monitor.php:646
+msgid "Other message"
+msgstr "Otro mensaje"
+
+#: error-monitor.php:649
+msgid "Plugin"
+msgstr "Plugin"
+
+#: error-monitor.php:650
+msgid "Must-use plugin"
+msgstr "Plugin imprescindible (must-use)"
+
+#: error-monitor.php:651
+msgid "Theme"
+msgstr "Tema"
+
+#: error-monitor.php:652
+msgid "WordPress"
+msgstr "WordPress"
+
+#: error-monitor.php:653
+msgid "Site files"
+msgstr "Archivos del sitio"
+
+#: error-monitor.php:654
+msgid "Another site on this server"
+msgstr "Otro sitio de este servidor"
+
+#: error-monitor.php:655
+msgid "No file given"
+msgstr "Sin archivo indicado"
+
+#: error-monitor.php:658
+msgid "in the last %s days"
+msgstr "en los últimos %s días"
+
+#: error-monitor.php:659
+msgid "Reading log files…"
+msgstr "Leyendo los archivos de registro…"
+
+#: error-monitor.php:660
+msgid "The logs could not be read. Reload the page and try again."
+msgstr "No se pudieron leer los registros. Recarga la página e inténtalo de nuevo."
+
+#: error-monitor.php:661
+msgid "Total"
+msgstr "Total"
+
+#: error-monitor.php:663
+msgid "None"
+msgstr "Ninguno"
+
+#: error-monitor.php:664
+msgid "No errors logged in this period."
+msgstr "No se registraron errores en este periodo."
+
+#: error-monitor.php:665
+msgid "Nothing to fix - no errors were logged in this period."
+msgstr "Nada que corregir: no se registraron errores en este periodo."
+
+#: error-monitor.php:666
+msgid "No error log was found on this site."
+msgstr "No se encontró ningún registro de errores en este sitio."
+
+#: error-monitor.php:667
+msgid "Either nothing has gone wrong yet, or error logging is switched off. The Debug settings card below shows how to switch it on."
+msgstr "O todavía no ha fallado nada, o el registro de errores está desactivado. La tarjeta Ajustes de depuración de abajo explica cómo activarlo."
+
+#: error-monitor.php:669
+msgid "Errors per day %s, stacked by severity. Use the arrow keys to read each day."
+msgstr "Errores por día %s, apilados por gravedad. Usa las flechas del teclado para leer cada día."
+
+#: error-monitor.php:671
+msgid "Show %s more"
+msgstr "Mostrar %s más"
+
+#: error-monitor.php:673
+msgid "%s other sources"
+msgstr "%s orígenes más"
+
+#: error-monitor.php:674
+msgid "1 issue"
+msgstr "1 problema"
+
+#: error-monitor.php:676
+msgid "%s issues"
+msgstr "%s problemas"
+
+#: error-monitor.php:678
+msgid "%s fatal"
+msgstr "%s fatales"
+
+#: error-monitor.php:680
+msgid "Only the %s most frequent issues are listed."
+msgstr "Solo se listan los %s problemas más frecuentes."
+
+#: error-monitor.php:681
+msgid "Details"
+msgstr "Detalles"
+
+#: error-monitor.php:682
+msgid "Message"
+msgstr "Mensaje"
+
+#: error-monitor.php:683
+msgid "File"
+msgstr "Archivo"
+
+#: error-monitor.php:684
+msgid "Source"
+msgstr "Origen"
+
+#: error-monitor.php:685
+msgid "First seen"
+msgstr "Primera vez"
+
+#: error-monitor.php:686
+msgid "Last seen"
+msgstr "Última vez"
+
+#: error-monitor.php:690
+msgid "%1$s in this period, %2$s in the log"
+msgstr "%1$s en este periodo, %2$s en el registro"
+
+#: error-monitor.php:691
+msgid "Download"
+msgstr "Descargar"
+
+#: error-monitor.php:692
+msgid "Clear log"
+msgstr "Vaciar registro"
+
+#: error-monitor.php:693
+msgid "The log file was cleared."
+msgstr "Se vació el archivo de registro."
+
+#: error-monitor.php:694
+msgid "Updated"
+msgstr "Actualizado"
+
+#: error-monitor.php:695
+msgid "Empty"
+msgstr "Vacío"
+
+#: error-monitor.php:696
+msgid "Found, but WordPress is not allowed to read it"
+msgstr "Encontrado, pero WordPress no tiene permiso para leerlo"
+
+#: error-monitor.php:697
+msgid "Also checked, not found:"
+msgstr "También comprobados, no encontrados:"
+
+#: error-monitor.php:699
+msgid "Large file - only the newest %s is analysed"
+msgstr "Archivo grande: solo se analizan los %s más recientes"
+
+#: error-monitor.php:700
+msgid "Server-wide log - may include other sites"
+msgstr "Registro de todo el servidor: puede incluir otros sitios"
+
+#: error-monitor.php:702
+msgid "Copied"
+msgstr "Copiado"
+
+#: notifications.php:141
+msgid "Leave A Review?"
+msgstr "¿Quieres dejar una valoración?"
+
+#: notifications.php:142
+msgid "We hope you've enjoyed using WP copy Protection :) Would you mind taking a few minutes to write a review on WordPress.org?<br>Just writing simple \"thank you\" will make us happy!"
+msgstr "Esperamos que estés disfrutando de WP Content Copy Protection :) ¿Te importaría dedicar unos minutos a escribir una reseña en WordPress.org?<br>¡Un simple \"gracias\" nos alegrará el día!"
+
+#: notifications.php:144
+msgid "Sure! I'd love to!"
+msgstr "¡Claro, me encantaría!"
+
+#: notifications.php:145
+msgid "I've already left a review"
+msgstr "Ya he dejado una reseña"
+
+#: notifications.php:146
+msgid "Will Rate Later"
+msgstr "Valorar más tarde"
+
+#: notifications.php:147
+msgid "Hide Forever"
+msgstr "Ocultar para siempre"
+
+#: preventer-index.php:100
+msgid "You are not allowed to save images!"
+msgstr "¡No tienes permiso para guardar imágenes!"
+
+#: preventer-index.php:101
+msgid "Context Menu disabled!"
+msgstr "¡Menú contextual desactivado!"
+
+#: preventer-index.php:122
+msgid "You are not allowed to copy content or view source"
+msgstr "No tienes permiso para copiar contenido o ver el código fuente"
+
+#: preventer-index.php:319
+msgid "error:"
+msgstr "error:"
+
+#: preventer-index.php:325
+msgid "Alert:"
+msgstr "Alerta:"
+
+#: preventer-index.php:654 preventer-index.php:971
+msgid "Settings"
+msgstr "Ajustes"
+
+#: preventer-index.php:657
+msgid "Upgrade to PRO version Now"
+msgstr "Actualizar a la versión PRO ahora"
+
+#: preventer-index.php:657
+msgid "Go PRO"
+msgstr "Obtener PRO"
+
+#: preventer-index.php:683
+msgid "You are running WP Content Copy Protection & No Right Click (free). To get more features, you can "
+msgstr "Estás utilizando WP Content Copy Protection & No Right Click (gratuito). Para obtener más funciones, puedes "
+
+#: preventer-index.php:841
+msgid "Upgrade Now"
+msgstr "Actualizar ahora"
+
+#: preventer-index.php:941
+msgid "Protection"
+msgstr "Protección"
+
+#: preventer-index.php:944
+msgid "Copy Protection & No right click"
+msgstr "Protección de copia y sin clic derecho"
+
+#: preventer-index.php:964
+msgid "Copy Protection"
+msgstr "Protección de copia"
+
+#: preventer-index.php:991
+msgid "More Plugins"
+msgstr "Más plugins"
+
+#: upgrade-hint.php:144
+msgid "New in"
+msgstr "Novedades de la versión"
+
+#: upgrade-hint.php:149
+msgid "See & check my settings"
+msgstr "Ver y revisar mis ajustes"
+
+#. Translated through a constant (see upgrade-hint.php), so no static
+#. reference can be extracted for it.
+#: upgrade-hint.php:27
+msgid "Big changes have arrived!"
+msgstr "¡Llegaron grandes cambios!"
+
+#. Translated through a constant (see upgrade-hint.php), so no static
+#. reference can be extracted for it.
+#: upgrade-hint.php:28
+msgid "The Copy Protection settings panel has been completely redesigned. Click to see what is new and check your settings."
+msgstr "El panel de ajustes de Protección de copia se ha rediseñado por completo. Haz clic para ver las novedades y revisar tus ajustes."

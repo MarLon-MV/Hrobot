@@ -1,0 +1,3 @@
+$mysqli->query( 'SET FOREIGN_KEY_CHECKS = 1' );
+$state = asenha_restore_finalize_archive_preservation_invariant( $state, $mysqli, $db_prefix, $backup_dir );
+$mysqli->close();

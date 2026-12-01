@@ -1,0 +1,18 @@
+/**
+ * ASE Emergency Restore Script
+ *
+ * This standalone script can restore backups when the WordPress admin is inaccessible.
+ * Upload this file to your WordPress root folder and access it via browser.
+ *
+ * Designed for low-resource environments:
+ * - Chunked operations with state persistence
+ * - Streaming SQL import (no full file memory load)
+ * - Auto-resume on timeout
+ * - Works with 30-second max_execution_time
+ *
+ * IMPORTANT: Delete this file after use for security!
+ *
+ * @since 8.7.0
+ */
+
+// Prevent direct access without proper token

@@ -1,0 +1,4 @@
+	@unlink( $freemius_path );
+}
+
+// Reset rewrite rules so WordPress regenerates them on next request.

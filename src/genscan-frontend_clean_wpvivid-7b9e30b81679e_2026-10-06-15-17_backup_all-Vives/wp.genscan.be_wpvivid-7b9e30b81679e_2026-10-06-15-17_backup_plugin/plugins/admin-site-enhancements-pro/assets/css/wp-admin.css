@@ -1,0 +1,238 @@
+/* Admin Interface >> Hide Howdy */
+#wp-admin-bar-my-account.no-avatar > .ab-item:before {
+	display: none;
+}
+
+/* Content Duplication */
+.additional-actions {
+	display: flex;
+	flex-wrap: wrap;
+	padding: 6px 10px 8px;
+    clear: both;
+}
+
+.additional-actions #duplication:before,
+.additional-actions #public-preview:before {
+	content: "\f186";
+	position: relative;
+	top: -1px;
+	font: normal 20px / 1 dashicons;
+	color: #8c8f94;
+    speak: never;
+    display: inline-block;
+    margin-left: -1px;
+    padding-right: 6px;
+    vertical-align: top;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.additional-actions #public-preview:before {
+	content: "\f11f";
+}
+
+.asenha-public-preview-row {
+	align-items: center;
+	gap: 2px;
+}
+
+.additional-actions.asenha-public-preview-row {
+	padding: 6px 10px 4px;
+}
+
+.asenha-public-preview-row .asenha-public-preview-reset,
+.asenha-public-preview-row .asenha-copy-preview-link-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 4px;
+	margin: 0;
+	min-height: 0;
+	line-height: 1;
+	vertical-align: middle;
+	text-decoration: none;
+}
+
+.asenha-public-preview-row .asenha-copy-preview-link-button {
+	margin-left: 4px;
+}
+
+.asenha-public-preview-row .asenha-public-preview-reset .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+
+.asenha-public-preview-row .asenha-public-preview-icon-group {
+	display: inline-flex;
+	align-items: center;
+	gap: 0;
+}
+
+#misc-publishing-actions .asenha-public-preview-row .asenha-copy-preview-link-button {
+	color: var(--wp-admin-theme-color, #2271b1);
+}
+
+#misc-publishing-actions .asenha-public-preview-row .asenha-copy-preview-link-button:hover {
+	color: var(--wp-admin-theme-color-darker-10, #135e96);
+}
+
+#misc-publishing-actions .asenha-public-preview-row .asenha-copy-preview-link-button svg {
+	display: block;
+	width: 18px;
+	height: 18px;
+}
+
+#misc-publishing-actions .asenha-public-preview-expiry {
+	margin: 0;
+	padding: 0 10px 8px 35px;
+	font-size: 12px;
+	line-height: 1.4;
+	color: #646970;
+	clear: both;
+}
+
+/* Utilities >> Enable Login Logout */
+.accordion-section #login-logout-links-checklist.categorychecklist {
+	margin: -13px 0 13px 0;
+}
+
+/* Content Management >> Enable External Permalink */
+/* Custom Code >> Custom Body Class */
+.external-permalink-input,
+.custom-body-class-input {
+	padding: 8px 0 0;
+}
+
+.external-permalink-input-description,
+.custom-body-class-input-description {
+	margin-top: 4px;
+}
+
+.external-permalink-new-tab {
+	margin: 4px 0 0;
+}
+
+/* Utilities >> Multiple User Roles */
+#adduser .form-field input[type="checkbox"], #createuser .form-field input[type="checkbox"] {
+	width: 1rem;
+}
+
+/* Utilities >> Display System Summary */
+#dashboard_right_now .sub {
+	color: inherit !important;
+	background: none;
+	border-top: none;
+	margin-top: -8px;
+	padding: 0 12px 12px !important;
+}
+
+#dashboard_right_now .inside .sub > .system-summary {
+	margin-top: 8px;
+	padding: 8px 0 0 0 !important;
+	border-top: 1px solid #ddd;
+}
+
+/* General */
+.asenha-warning-message {
+	font-weight: 500;
+	color: #d63638;
+}
+
+/*! <fs_premium_only> */
+
+/* Hide notice that says "We made a few tweaks to the plugin, Opt in to make "Admin and Site Enhancements (ASE)" better!" */
+div.fs-notice.updated.fs-slug-admin-site-enhancements {
+	display: none !important;
+} 
+
+.site-sizes {
+	margin: 8px 0 0 0 !important;
+	padding: 8px 0 0 0 !important;
+	display: flex;
+	justify-content: space-between;
+    align-items: flex-start;
+	border-top: 1px solid #ddd;
+}
+
+.first-sizes,
+.second-sizes {
+	width: 50%;
+}
+
+.item-heading {
+	display: inline-block;
+	min-width: 74px;
+}
+
+.site-sizes.asenha-dss-calculating .asenha-dss-value {
+	color: #646970;
+	font-style: italic;
+}
+
+.site-sizes.asenha-dss-unavailable .asenha-dss-value {
+	color: #646970;
+}
+/*! </fs_premium_only> */
+
+/* Utilities >> View Admin as Role */
+#role-view-reset {
+	position: fixed;
+	right: 20px;
+	bottom: 20px;
+	z-index: 999999;
+	box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+/*! <fs_premium_only> */
+/* Content Management >> Custom Content Types >> Custom Field Groups */
+/* Hide menubar (File | Edit | View | Insert | Format) in block editor */
+.cfgroup_wysiwyg.ready .mce-container-body .mce-container.mce-menubar {
+	display: none;
+}
+.cfgroup_wysiwyg.ready .mce-toolbar-grp .mce-container-body.mce-stack-layout {
+	display: flex;
+	flex-direction: column;
+    flex-wrap: wrap;
+}
+.cfgroup_wysiwyg.ready .mce-branding {
+	display: none;
+}
+
+/* Keep TinyMCE toolbar icons dark when active/focused (beat lightgray skin cascade). */
+.cfgroup_wysiwyg .mce-toolbar-grp .mce-btn.mce-active button,
+.cfgroup_wysiwyg .mce-toolbar-grp .mce-btn.mce-active i,
+.cfgroup_wysiwyg .mce-toolbar-grp .mce-btn.mce-active:hover button,
+.cfgroup_wysiwyg .mce-toolbar-grp .mce-btn.mce-active:hover i,
+.cfgroup_wysiwyg .mce-toolbar .mce-btn-group .mce-btn.mce-active i,
+.cfgroup_wysiwyg .mce-toolbar .mce-btn-group .mce-btn.mce-active:hover i {
+	color: #1d2327;
+}
+
+/* Hide Update Now button in the update lightbox when viewing a detail about an update */
+/* This is causing error or installation of the free version of ASE as reported by Laurent F.*/
+#plugin-information-footer .button[data-plugin="admin-site-enhancements-pro/admin-site-enhancements.php"] {
+	display: none;
+}
+
+/* Code Snippets Manager error and redirect notice in wp-admin */
+.redirection-counter {
+	font-weight: 600;
+}
+
+.redirection-counter #countdown {
+	color: #cf4944;
+}
+/*! </fs_premium_only> */
+
+/*! <fs_premium_only> */
+/* Freemius mods */
+.fs-license-options-container table .fs-other-license-key-container label {
+	top: 10px !important;
+}
+.fs-license-options-container table .fs-other-license-key-container div {
+	height: 40px !important;
+}
+
+/*! </fs_premium_only> */
+

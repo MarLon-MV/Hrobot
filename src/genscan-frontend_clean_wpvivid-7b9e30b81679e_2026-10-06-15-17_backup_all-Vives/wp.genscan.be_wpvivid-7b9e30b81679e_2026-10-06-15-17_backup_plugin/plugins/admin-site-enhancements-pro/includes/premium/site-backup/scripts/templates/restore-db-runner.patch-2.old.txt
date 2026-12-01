@@ -1,0 +1,2 @@
+$mysqli->query( 'SET FOREIGN_KEY_CHECKS = 1' );
+$mysqli->close();

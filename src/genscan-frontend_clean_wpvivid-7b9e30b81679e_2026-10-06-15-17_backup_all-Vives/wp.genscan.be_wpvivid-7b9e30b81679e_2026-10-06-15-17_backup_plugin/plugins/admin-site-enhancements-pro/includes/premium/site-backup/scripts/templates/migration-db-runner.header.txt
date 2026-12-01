@@ -1,0 +1,13 @@
+/**
+ * ASE Migration DB Runner Script
+ *
+ * Standalone, resumable database importer used by ASE Migration when WordPress may be temporarily
+ * unavailable (e.g. during core table replacement).
+ *
+ * IMPORTANT: Delete this file after use for security!
+ *
+ * @since 8.7.0
+ */
+
+define( 'ASENHA_MIGRATION_DB_RUNNER', true );
+

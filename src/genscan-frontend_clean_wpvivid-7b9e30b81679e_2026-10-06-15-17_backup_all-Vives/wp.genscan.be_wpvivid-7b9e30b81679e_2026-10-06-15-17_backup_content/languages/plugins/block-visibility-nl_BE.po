@@ -1,0 +1,131 @@
+# Translation of Plugins - Block Visibility — Conditional Visibility Control for the Block Editor - Stable (latest release) in Dutch (Belgium)
+# This file is distributed under the same license as the Plugins - Block Visibility — Conditional Visibility Control for the Block Editor - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-08-07 10:10:19+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: nl_BE\n"
+"Project-Id-Version: Plugins - Block Visibility — Conditional Visibility Control for the Block Editor - Stable (latest release)\n"
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:62
+msgid "Search term."
+msgstr "Zoekterm."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:67
+msgid "Saved values."
+msgstr "Opgeslagen waarden."
+
+#: includes/class-block-visibility.php:168
+msgid "Block Visibility Pro is no longer required. All functionality has been moved to Block Visibility, and future enhancements will only be added to the base plugin. It is now safe to deactivate and delete Pro.\t\t\t"
+msgstr "Blok Visibility Pro is niet langer nodig. Alle functionaliteit is verplaatst naar Block Visibility en toekomstige uitbreidingen zullen alleen worden toegevoegd aan de basis plugin. Het is nu veilig om Pro te deactiveren en verwijderen.\t\t\t"
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:57
+msgid "The integration to search."
+msgstr "De integratie om te zoeken."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:528
+msgid "The roles assigned to the current user."
+msgstr "De rollen die zijn toegewezen aan de huidige gebruiker."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:533
+msgid "The available user roles on the site."
+msgstr "De beschikbare gebruikersrollen op de website."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:538
+msgid "An array of plugin variables, such as version number."
+msgstr "Een array van pluginvariabelen, zoals versienummer."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:543
+msgid "An indicator to determine if full control mode is enabled."
+msgstr "Een indicator die aangeeft of de volledige controlemodus is ingeschakeld."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:548
+msgid "An indicator to determine if Block Visibility Pro is enabled."
+msgstr "Een indicator die aangeeft of Block Visibility Pro is ingeschakeld."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-variables-controller.php:553
+msgid "All integration related information."
+msgstr "Alle integratiegerelateerde informatie."
+
+#: includes/presets/register-presets.php:18 build/block-visibility-editor.js:7
+msgid "Presets"
+msgstr "Voorinstellingen"
+
+#: includes/presets/register-presets.php:19
+msgid "Preset"
+msgstr "Voorinstelling"
+
+#. translators: %1$s star rating.
+#: includes/admin/settings.php:129
+msgid "Thank you for using Block Visibility. Please rate the plugin %1$s on %2$sWordPress.org%3$s to help us spread the word."
+msgstr "Bedankt voor het gebruik van Block Visibility. Beoordeel de plugin %1$s op %2$sWordPress.org%3$s om ons te helpen het woord te verspreiden."
+
+#: includes/utils/user-functions.php:53
+msgid "None (Logged-out users)"
+msgstr "Geen (uitgelogde gebruikers)"
+
+#: includes/admin/plugin-action-links.php:29
+msgid "Navigate to the Block Visibility settings."
+msgstr "Navigeer naar de blok zichtbaarheid instellingen."
+
+#: includes/admin/plugin-action-links.php:55
+msgid "Navigate to the Block Visibility Getting Started page."
+msgstr "Navigeer naar de pagina Aan de slag met blokzichtbaarheid."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-settings-controller.php:95
+msgid "Something went wrong, the settings could not be updated."
+msgstr "Er is iets fout gegaan, de instellingen konden niet bijgewerkt worden."
+
+#: includes/register-settings.php:379
+msgid "Settings for the Block Visibility plugin."
+msgstr "Instellingen voor de Block Visibility plugin."
+
+#: includes/rest-api/controllers/class-block-visibility-rest-settings-controller.php:75
+msgid "Something went wrong, the visibility settings could not be found."
+msgstr "Er is iets fout gegaan, de zichtbaarheidsinstellingen konden niet gevonden worden."
+
+#. Plugin URI of the plugin
+#: block-visibility.php
+msgid "https://www.blockvisibilitywp.com/"
+msgstr "https://www.blockvisibilitywp.com/"
+
+#. Description of the plugin
+#: block-visibility.php
+msgid "Provides visibility controls and scheduling functionality to all WordPress blocks."
+msgstr "Biedt zichtbaarheidscontroles en planningsfunctionaliteit voor alle WordPress blokken."
+
+#. Author URI of the plugin
+#: block-visibility.php
+msgid "https://www.nickdiego.com"
+msgstr "https://www.nickdiego.com"
+
+#. Author of the plugin
+#: block-visibility.php
+msgid "Nick Diego"
+msgstr "Nick Diego"
+
+#. Plugin Name of the plugin
+#: block-visibility.php includes/admin/settings.php:31
+#: includes/admin/settings.php:32 build/block-visibility-settings.js:1
+msgid "Block Visibility"
+msgstr "Block Visibility"
+
+#: includes/admin/plugin-action-links.php:30
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/admin/plugin-action-links.php:60
+msgid "Leave a Review"
+msgstr "Laat een beoordeling achter"
+
+#: includes/admin/plugin-action-links.php:59
+msgid "Review Block Visibility on WordPress.org"
+msgstr "Beoordeel Block Visibility op WordPress.org"
+
+#: includes/admin/plugin-action-links.php:56
+msgid "Getting Started"
+msgstr "Aan de slag"
